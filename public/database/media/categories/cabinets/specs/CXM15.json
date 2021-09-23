@@ -1,0 +1,166 @@
+{
+    "data": {
+        "title": "CXM15 COAXIAL MONITOR",
+        "folder_location": "/database/media/categories/cabinets/",
+        "images": [
+            "CXM15.png"
+        ],
+        "features_top": [
+            {
+                "label": "124",
+                "value": "DB SPL"
+            },
+            {
+                "label": "15\"",
+                "value": "LF DRIVER"
+            },
+            {
+                "label": "8 OHMS",
+                "value": "IMPIDANCE"
+            },
+            {
+                "label": "BIRCH ",
+                "value": "PLYWOOD"
+            },
+            {
+                "label": "STONETEX",
+                "value": "COATING"
+            },
+            {
+                "label": "1.5\"",
+                "value": "HF THROAT"
+            },
+            {
+                "label": "IP65",
+                "value": "RATED"
+            }
+        ],
+        "specifications": [
+            {
+                "label": "COAXAIL COMPONET",
+                "value": "SINGLE 15\" NEO DRIVER WITH 3.5\" VC"
+            },
+            {
+                "label": "COAXAIL COMPONET",
+                "value": "SINGLE 1.5\" NEO HF DRIVER WITH 3\" DIAPHRAME"
+            },
+            {
+                "label": "SENSITIVITY @ 1W/1M",
+                "value": "100 DB"
+            },
+            {
+                "label": "Ω",
+                "value": "8"
+            },
+            {
+                "label": "RE Ω",
+                "value": "5.8"
+            },
+            {
+                "label": "SPL PEAK ",
+                "value": "129"
+            },
+            {
+                "label": "FREQ RESPONSE - 10DB",
+                "value": "48 HZ TO 20 KHZ"
+            },
+            {
+                "label": "FREQ RESPONSE  +6 DB",
+                "value": "75 HZ TO 18 KHZ"
+            },
+            {
+                "label": "XOVER POINT",
+                "value": "1800HZ @ 18 DB"
+            },
+            {
+                "label": "RECOMENDED HP FILTER",
+                "value": "60 HZ @ 48DB BW"
+            },
+            {
+                "label": "PEAK VOLTAGE HANDLING ",
+                "value": "90V @ 2 HOURS"
+            },
+            {
+                "label": "NET WEIGHT",
+                "value": "22 KG"
+            },
+            {
+                "label": "COVERAGE  H X V",
+                "value": "160"
+            },
+            {
+                "label": "GRILL",
+                "value": "1.2 MM SS GRILL"
+            },
+            {
+                "label": "FINISH",
+                "value": "STONE TEX WEATHERPROOF FINISH"
+            },
+            {
+                "label": "CONNECTORS",
+                "value": "NEUTRIK  SPEAKON "
+            },
+            {
+                "label": "CONNECTIONS ",
+                "value": "1+1- "
+            },
+            {
+                "label": "PASSIVE / BIAMP SWITCH",
+                "value": "NO"
+            },
+            {
+                "label": "HF PROTECTION",
+                "value": "YES"
+            },
+            {
+                "label": "HANDELS",
+                "value": "1"
+            },
+            {
+                "label": "POLE MOUNT",
+                "value": "YES"
+            },
+            {
+                "label": "WORKING TEMPRATURE",
+                "value": "0°C TO 75° C"
+            },
+            {
+                "label": "RECOMENDED AMPLIFICATION",
+                "value": "X4 / X6 / X5.5D"
+            }
+        ],
+        "applications": [
+            {
+                "label": "LIVE SOUND",
+                "value": "ZERO FEEDBACK ON LIVE STAGE "
+            },
+            {
+                "label": "DJ SYSTEM",
+                "value": "CLEAN BASS OUTPUT FOR DJ MONITORS"
+            },
+            {
+                "label": "PORTABLE AUDIO",
+                "value": "EASY AND LIGHT WEIGHT TO TRANSPORT"
+            },
+            {
+                "label": "INSTALLATIONS",
+                "value": "EASY TO INSTALL AND USE IN ALL YOUR INSTALLATIONS"
+            },
+            {
+                "label": "CENIMA",
+                "value": "IDEALLY SUITED FOR OUTDOOR CENIMAS"
+            }
+        ],
+        "power_title": "POWER OUTPUT",
+        "peak_power": [
+            {
+                "label": "750W RMS",
+                "value": "PASSIVE"
+            },
+            {
+                "label": "1500W PEAK",
+                "value": "PASSIVE"
+            }
+        ]
+    }
+}

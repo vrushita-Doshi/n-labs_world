@@ -1,0 +1,129 @@
+{
+    "data": {
+        "title": "XT152V2 15\" CABINET",
+        "folder_location": "/database/media/categories/cabinets/",
+        "images": [
+            "XT152.png"
+        ],
+        "features_top": [
+            {
+                "label": "137",
+                "value": "DB SPL"
+            },
+            {
+                "label": "15\"",
+                "value": "LF DRIVER"
+            },
+            {
+                "label": "4 OHMS",
+                "value": "IMPIDANCE"
+            },
+            {
+                "label": "BIRCH ",
+                "value": "PLYWOOD"
+            },
+            {
+                "label": "STONETEX",
+                "value": "COATING"
+            },
+            {
+                "label": "1.5\"",
+                "value": "HF THROAT"
+            },
+            {
+                "label": "IP65",
+                "value": "RATED"
+            }
+        ],
+        "specifications": [
+            {
+                "label": "COMPONENTS",
+                "value": "DUAL 15\" NEO DRIVER WITH 3.5\" VC"
+            },
+            {
+                "label": "COMPONENTS",
+                "value": "SINGLE 1.5\" NEO HF DRIVER WITH 3\" DIAPHRAME"
+            },
+            {
+                "label": "SENSITIVITY @ 1W/1M",
+                "value": "101 DB"
+            },
+            {
+                "label": "RMS WATTAGE",
+                "value": "2000W"
+            },
+            {
+                "label": "Ω",
+                "value": "4"
+            },
+            {
+                "label": "SPL PEAK ",
+                "value": "137 DB"
+            },
+            {
+                "label": "FREQ RESPONSE - 10DB",
+                "value": "40 HZ TO 20 KHZ"
+            },
+            {
+                "label": "FREQ RESPONSE  +6 DB",
+                "value": "95HZ TO 18 KHZ"
+            },
+            {
+                "label": "XOVER POINT",
+                "value": "1800HZ @ 18 DB"
+            },
+            {
+                "label": "RECOMENDED HP FILTER",
+                "value": "60 - 120 HZ @ 48DB BW"
+            },
+            {
+                "label": "PEAK VOLTAGE HANDLING ",
+                "value": "110V @ 2 HOURS"
+            },
+            {
+                "label": "NET WEIGHT",
+                "value": "39 KG"
+            },
+            {
+                "label": "GRILL",
+                "value": "1.2 MM SS GRILL WITH 10MM HEX HOLES"
+            },
+            {
+                "label": "FINISH",
+                "value": "STONE TEX WEATHERPROOF FINISH"
+            },
+            {
+                "label": "CONNECTORS",
+                "value": "NEUTRIK  SPEAKON "
+            },
+            {
+                "label": "HF PROTECTION",
+                "value": "YES"
+            },
+            {
+                "label": "HANDELS",
+                "value": "2"
+            },
+            {
+                "label": "RECOMENDED AMPLIFICATION",
+                "value": "1 X5.5D / X5 FOR 2 TOPS"
+            },
+            {
+                "label": "",
+                "value": "1 X3 FOR 2 TOPS"
+            }
+        ],
+        "#applications": [],
+        "power_title": "POWER OUTPUT",
+        "peak_power": [
+            {
+                "label": "2000W RMS",
+                "value": "PASSIVE"
+            },
+            {
+                "label": "4000W PEAK",
+                "value": "PASSIVE"
+            }
+        ]
+    }
+}

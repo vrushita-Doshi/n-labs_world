@@ -1,0 +1,16 @@
+.latest_product_container{
+ 
+    h2{
+        text-align: center;
+    }    
+        
+    @media only screen and (max-width: 768px){
+        // padding: 30px;
+
+        .t-center{
+            text-align: center;
+        }
+
+    }
+    
+}

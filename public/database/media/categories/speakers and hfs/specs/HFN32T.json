@@ -1,0 +1,99 @@
+{
+    "data": {
+        "title": "HFN32T",
+        "folder_location": "/database/media/categories/speakers and hfs/",
+        "images": [
+            "HFN32T.png"
+        ],
+        "features_top": [
+            {
+                "label": "NEO",
+                "value": "MAGNET"
+            },
+            {
+                "label": "3\"",
+                "value": "VOICE COIL"
+            },
+            {
+                "label": "TITANIUM",
+                "value": "DIAPHRAME"
+            },
+            {
+                "label": "2.0 T",
+                "value": "FLUX"
+            },
+            {
+                "label": "160W RMS",
+                "value": "POWER"
+            },
+            {
+                "label": "1.5\"",
+                "value": "THROAT SIZE"
+            }
+        ],
+        "specifications": [
+            {
+                "label": "TYPE",
+                "value": "HF DRIVER"
+            },
+            {
+                "label": "RMS",
+                "value": "160W "
+            },
+            {
+                "label": "MAGNET",
+                "value": "NEO"
+            },
+            {
+                "label": "OVERAL DIAMITER",
+                "value": "5.5 \" "
+            },
+            {
+                "label": "THROAT SIZE",
+                "value": "1.5\""
+            },
+            {
+                "label": "FLUX DENSITY",
+                "value": "2.0 T"
+            },
+            {
+                "label": "IMPIDANCE",
+                "value": "8 Ω"
+            },
+            {
+                "label": "Sensitivity(1w/1m)",
+                "value": "110 DB"
+            },
+            {
+                "label": "Frequency Range",
+                "value": "1000Hz-19000Hz"
+            },
+            {
+                "label": "Voice Coil Diameter",
+                "value": "75 mm/3.0 in"
+            },
+            {
+                "label": "Voice Coil Material",
+                "value": "TITANIUM"
+            }
+        ],
+        "applications": [
+            {
+                "label": "LIVE SOUND",
+                "value": "EXCEPTIONAL PERFROMANCE"
+            },
+            {
+                "label": "DJ SYSTEM",
+                "value": "LONG THROW & OUTPUT"
+            },
+            {
+                "label": "ROAD SHOWS",
+                "value": "EXTREEMLY HIGH SPL"
+            },
+            {
+                "label": "CENIMA",
+                "value": "CRYSTAL CLEAR SOUND REPRODUCTION"
+            }
+        ]
+    }
+}

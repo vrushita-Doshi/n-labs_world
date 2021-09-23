@@ -1,0 +1,59 @@
+.why_nlabs_container{    
+
+    @media only screen and (max-width: 1150px){
+        .col4{
+            grid-template-columns: 1fr 1fr;
+        }
+        
+    }
+
+    @media only screen and (max-width: 768px){
+
+        .col4 > div:last-child{
+            padding-bottom: 0;
+        }
+
+        .col4 > div{
+            padding-bottom: var(--spacing4);
+        }
+
+    }
+    
+    text-align: center;
+    
+    .make-top{
+        align-items: flex-start;
+        grid-gap: 50px;
+    }
+    
+    .title{
+        font-size: 24px;
+        font-family: DM Sans;
+    }
+
+    .col4{
+
+        .fix-img{
+            filter: grayscale(120%)
+        }
+
+        img{
+            width: 50px;
+            height: 50px;
+        }
+
+        p{
+            letter-spacing: 0;
+            text-align: justify;
+            font-family: DM Sans;
+            font-weight: 400;
+            font-size: 16px;            
+        }
+
+        & > div{
+            text-align: center;
+        }        
+
+    }    
+
+}

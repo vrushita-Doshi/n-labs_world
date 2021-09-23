@@ -1,0 +1,25 @@
+.product-category-page{
+
+    text-align: center;
+
+    .product-grid-item:hover{
+        cursor: pointer;        
+
+        img{
+            transition: 500ms;
+            filter: grayscale(0.8);            
+
+            &:hover{
+                filter: none;            
+            }
+
+        }        
+
+    }
+
+    h3{
+        text-align: center;
+        text-transform: uppercase;
+    }
+
+}

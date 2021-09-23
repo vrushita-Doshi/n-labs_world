@@ -1,0 +1,187 @@
+{
+    "data": {
+        "title": "N12",
+        "folder_location": "/database/media/categories/speakers and hfs/",
+        "images": [
+            "N12.png"
+        ],
+        "features_top": [
+            {
+                "label": "6.1 MM",
+                "value": "NEO"
+            },
+            {
+                "label": "NEO",
+                "value": "Mid-bass"
+            },
+            {
+                "label": "3.5 \"",
+                "value": "300 mm/12 in"
+            },
+            {
+                "label": "1 YEAR",
+                "value": "8 Ω"
+            },
+            {
+                "label": "21.6 TM",
+                "value": "750 W"
+            },
+            {
+                "label": "750 W RMS",
+                "value": "1500 W"
+            },
+            {
+                "label": "12\"",
+                "value": "100 dB"
+            }
+        ],
+        "specifications": [
+            {
+                "label": "Frequency",
+                "value": "59Hz-3500Hz"
+            },
+            {
+                "label": "MAGNET",
+                "value": "88 mm/3.5 in"
+            },
+            {
+                "label": "TYPE",
+                "value": "Copper out/in"
+            },
+            {
+                "label": "Nominal Diameter",
+                "value": ""
+            },
+            {
+                "label": "Rated impedance",
+                "value": "59 Hz "
+            },
+            {
+                "label": "Nominal (RMS)",
+                "value": "5.3Ω"
+            },
+            {
+                "label": "Continuous Program",
+                "value": "7.6357 "
+            },
+            {
+                "label": "Sensitivity(1w/1m)",
+                "value": "0.2810 "
+            },
+            {
+                "label": "Frequency Range",
+                "value": "0.2700 "
+            },
+            {
+                "label": "Voice Coil Diameter",
+                "value": "45.4.L"
+            },
+            {
+                "label": "Voice Coil Material",
+                "value": "0.055 m2"
+            },
+            {
+                "label": "Thiele Small Parameters",
+                "value": "65.7 g"
+            },
+            {
+                "label": "Fs",
+                "value": "21.6 TM"
+            },
+            {
+                "label": "Re",
+                "value": "6.1 MM"
+            },
+            {
+                "label": "Qms",
+                "value": ""
+            },
+            {
+                "label": "Qes",
+                "value": "φ317.5 mm/φ12.5in"
+            },
+            {
+                "label": "Qts",
+                "value": "φ299 mm/φ11.8 in"
+            },
+            {
+                "label": "Vas",
+                "value": "φ285mm/φ11.2 in"
+            },
+            {
+                "label": "Sd",
+                "value": "142 mm/5.6 in"
+            },
+            {
+                "label": "Mms",
+                "value": "8-7mm/8-0.28 in"
+            },
+            {
+                "label": "BL",
+                "value": ""
+            },
+            {
+                "label": "XMAX",
+                "value": "5.1 kg"
+            },
+            {
+                "label": "Mounting lnformation",
+                "value": "6.3 kg"
+            },
+            {
+                "label": "Overall Diameter (A)",
+                "value": "34x34x18 cm"
+            },
+            {
+                "label": "Bolt Circle Diameter (B)",
+                "value": "φ374 mm/φ14.7 in"
+            },
+            {
+                "label": "Mount Baffle Cut-out (C)",
+                "value": "φ358 mm/φ14.1 in"
+            },
+            {
+                "label": "Depth (D)",
+                "value": "169 mm/6.65 in"
+            },
+            {
+                "label": "Bolt Hole Diameter (E)",
+                "value": "8-7mm/8-0.28 in"
+            },
+            {
+                "label": "Shipping   lnformation",
+                "value": ""
+            },
+            {
+                "label": "Net Weight         ( 1unit)",
+                "value": "5.9 kg"
+            },
+            {
+                "label": "Shipping Weight ( 1unit)",
+                "value": "7.3 kg"
+            },
+            {
+                "label": "Package Size      ( 1unit)",
+                "value": "42x42x20 CM"
+            }
+        ],        
+        "applications": [
+            {
+                "label": "LIVE SOUND",
+                "value": "100% WEATHER PROOF COAN"
+            },
+            {
+                "label": "DJ SYSTEM",
+                "value": "CRYSTAL CLEAR PUNCH "
+            },
+            {
+                "label": "ROAD SHOWS",
+                "value": "LONG THROW"
+            },
+            {
+                "label": "CENIMA",
+                "value": "CRISP AND CLEAR SOUND"
+            }
+        ]        
+    }
+}

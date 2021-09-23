@@ -1,0 +1,186 @@
+{
+    "data": {
+        "title": "XLA102",
+        "folder_location": "/database/media/categories/line array/",
+        "images": [
+            "XLA102.png"
+        ],
+        "features_top": [
+            {
+                "label": "132",
+                "value": "DB SPL"
+            },
+            {
+                "label": "10\"",
+                "value": "LF DRIVER"
+            },
+            {
+                "label": "8 OHMS",
+                "value": "IMPIDANCE"
+            },
+            {
+                "label": "BIRCH ",
+                "value": "PLYWOOD"
+            },
+            {
+                "label": "STONETEX",
+                "value": "COATING"
+            },
+            {
+                "label": "1.5\"",
+                "value": "HF THROAT"
+            },
+            {
+                "label": "IP65",
+                "value": "RATED"
+            }
+        ],
+        "specifications": [
+            {
+                "label": "LF DRIVER",
+                "value": "DUAL 10\" NEO DRIVER WITH 3\" VC"
+            },
+            {
+                "label": "HF DRIVER",
+                "value": "SINGLE 1.5\" NEO HF DRIVER WITH 3\" DIAPHRAME"
+            },
+            {
+                "label": "SENSITIVITY @ 1W/1M",
+                "value": "101 DB"
+            },
+            {
+                "label": "Ω",
+                "value": "8"
+            },
+            {
+                "label": "RE Ω",
+                "value": "6.2"
+            },
+            {
+                "label": "SPL PEAK ",
+                "value": "133"
+            },
+            {
+                "label": "FREQ RESPONSE - 10DB",
+                "value": "75HZ TO 20 KHZ"
+            },
+            {
+                "label": "FREQ RESPONSE  +6 DB",
+                "value": "110 HZ TO 18 KHZ"
+            },
+            {
+                "label": "XOVER POINT",
+                "value": "1800HZ @ 18 DB"
+            },
+            {
+                "label": "RECOMENDED HP FILTER",
+                "value": "90 - 120 HZ @ 48DB BW"
+            },
+            {
+                "label": "PEAK VOLTAGE HANDLING ",
+                "value": "145V @ 2 HOURS"
+            },
+            {
+                "label": "NET WEIGHT",
+                "value": "21 KG"
+            },
+            {
+                "label": "COVERAGE  H X V",
+                "value": "90 / 110"
+            },
+            {
+                "label": "GRILL",
+                "value": "1.2 MM SS GRILL WITH 10MM HEX HOLES"
+            },
+            {
+                "label": "FINISH",
+                "value": "STONE TEX WEATHERPROOF FINISH"
+            },
+            {
+                "label": "HARDWARE",
+                "value": "STAINLESS STILL HARDWARE WITH 40 MM PINS"
+            },
+            {
+                "label": "FLY ANGLES",
+                "value": "9"
+            },
+            {
+                "label": "CONNECTORS",
+                "value": "NEUTRIK  SPEAKON "
+            },
+            {
+                "label": "CONNECTIONS ",
+                "value": "1+1- "
+            },
+            {
+                "label": "PASSIVE / BIAMP SWITCH",
+                "value": "YES"
+            },
+            {
+                "label": "HF PROTECTION",
+                "value": "YES"
+            },
+            {
+                "label": "MAX ARRAY PER FRAME",
+                "value": "32"
+            },
+            {
+                "label": "WORKING TEMPRATURE",
+                "value": "0°C TO 75° C"
+            },
+            {
+                "label": "HANDELS",
+                "value": "2"
+            },
+            {
+                "label": "RECOMENDED AMPLIFICATION",
+                "value": "1 X5.5D / X5 FOR 4 TOPS"
+            },
+            {
+                "label": "RECOMENDED AMPLIFICATION",
+                "value": "1 X4 FOR 2 TOPS"
+            }
+        ],
+        "applications": [
+            {
+                "label": "LIVE SOUND",
+                "value": "IDEALLY SUITED FOR OPEN AIR CONCERTS"
+            },
+            {
+                "label": "DJ SYSTEM",
+                "value": "CRYSTAL CLEAR MIDS & HIGHS FOR YOUR MUSICS"
+            },
+            {
+                "label": "ROAD SHOWS",
+                "value": "CAPACITY TO PERFORM IN EVERY VENUE "
+            },
+            {
+                "label": "PORTABLE AUDIO",
+                "value": "EASY TO FLY THANKS TO OUR OWN MADE RIGGING"
+            },
+            {
+                "label": "INSTALLATIONS",
+                "value": "FAIL SAFE HARD DESIGNED FOR USER SAFETY "
+            },
+            {
+                "label": "CENIMA",
+                "value": "IDEALLY SUITED FOR OPEN THEATERS AND DRIVE IN CENIMAS"
+            }
+        ],
+        "power_title": "POWER OUTPUT",
+        "peak_power": [
+            {
+                "label": "1100W RMS",
+                "value": "PASSIVE"
+            },
+            {
+                "label": "1000W RMS",
+                "value": "BI-AMP LF"
+            },
+            {
+                "label": "160W RMS",
+                "value": "BI-AMP HF"
+            }
+        ]
+    }
+}

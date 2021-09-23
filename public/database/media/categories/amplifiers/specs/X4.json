@@ -1,0 +1,185 @@
+{
+    "data": {
+        "title": "X4 4000 WATT AMPLIFIER",
+        "folder_location": "/database/media/categories/amplifiers/",
+        "images": [
+            "X4.png"
+        ],
+        "features_top": [
+            {
+                "label": "D",
+                "value": "CLASS"
+            },
+            {
+                "label": "ZERO CLIP",
+                "value": "TECHNOLOGY"
+            },
+            {
+                "label": "SMPS",
+                "value": "POWERSUPPLY"
+            },
+            {
+                "label": "3 YEAR",
+                "value": "WARRANTY"
+            },
+            {
+                "label": "BIS",
+                "value": "CERTIFIED"
+            },
+            {
+                "label": "2",
+                "value": "FANS"
+            },
+            {
+                "label": "DISPLAY",
+                "value": "ON-BOARD"
+            }
+        ],  
+        "features_bottom": [
+            {
+                "label": "Short circuit, overload, over heat, over current, output Dc, Over current fuse, Power supply Anti Heat protections",
+                "value": ""
+            },
+            {
+                "label": "Separate fuse boards inside to protect input and output supplies from damage",
+                "value": ""
+            },
+            {
+                "label": "Automatic temperature Sensors inside which regulates the Fan speed reducing noise",
+                "value": ""
+            },
+            {
+                "label": "PURE CLASS D TECHNOLOGY for higher output and efficiency as much as 93% with Clear sound",
+                "value": ""
+            },
+            {
+                "label": "The unique TITR Circuit design loaded with special Variable speed Coil Fans with High density Radiator Design Used in Aviation helps amplifiers stay cool and Stable for Long term usage",
+                "value": ""
+            },
+            {
+                "label": "Unique audio output Modes H & L per channel to control the output wattage and makes it suitable for every Applications and multiple modes",
+                "value": ""
+            },
+            {
+                "label": "Switchable output power supply with Dual loop Resonance and Soft Switching ensures Safe Drive and dynamic Performance at the Best.",
+                "value": ""
+            },
+            {
+                "label": "Tunnel state Cooling design for Heatsinks confirms force cooling inside with a special Audio Cutout Feature in each channel which Shuts down the audio in case of Wrong Wiring or short circuit and handle the same for as long as 30 Mins and Automatic Operations once all ok in Realtime without Resting the settings",
+                "value": ""
+            },
+            {
+                "label": "Real-time display of internal temperature on Front with switch to Change Mode settings with Lock Function.",
+                "value": ""
+            },
+            {
+                "label": "Separate Volumes for all 4 channels with Input, Clip and Protect Led on front Panel and Output Power mode Switch on Back Panel",
+                "value": ""
+            },
+            {
+                "label": "Balance XLR input and Speakon Output Connectors",
+                "value": ""
+            },
+            {
+                "label": "1.5 U design with 19” racks mounting with 4.5 kg weight only",
+                "value": ""
+            }
+        ],
+        "specifications": [
+            {
+                "label": "8 OHMS POWER OUTPUT *",
+                "value": "2 X 800   W  H MODE,  2 X 450   W  L MODE,  1 X 2400 W  Bridge"
+            },
+            {
+                "label": "4 OHMS POWER OUTPUT * ",
+                "value": "2 X 1400 W  H MODE  ,2 X 850   W  L MODE,  1 X 4800 W  Bridge"
+            },
+            {
+                "label": "FREQUENCY RESPONSE",
+                "value": "20HZ – 20 KHZ +/- 0.5 DB"
+            },
+            {
+                "label": "THD+N",
+                "value": "<0.5% @ 8Ω 1 KHZ"
+            },
+            {
+                "label": "SN RATIO",
+                "value": ">106 DB"
+            },
+            {
+                "label": "SLEW RATE",
+                "value": "50V / us"
+            },
+            {
+                "label": "Damping Factor",
+                "value": ">500 @ 8 ohms "
+            },
+            {
+                "label": "Crosstalk",
+                "value": ">100db @ 8 ohms 1KHZ"
+            },
+            {
+                "label": "Input Impidance",
+                "value": "20KΩ Balance / 10KΩ Unbalance"
+            },
+            {
+                "label": "Input Sensitivity",
+                "value": "1.0 V"
+            },
+            {
+                "label": "Working voltage",
+                "value": "190V - 250V AC @ 50HZ"
+            },
+            {
+                "label": "Net weight",
+                "value": "4.5 kg"
+            }
+        ],
+        "ideal_for": [
+            {
+                "label": "SUBWOOFERS",
+                "value": "HUGE POWER OUTPUT GIVE EXCEPTIONALLY POWERFULL BASS"
+            },
+            {
+                "label": "LINE ARRAYS",
+                "value": "CRISP AND CEAR SOUND"
+            },
+            {
+                "label": "PREMIUM HIGHPOWER TRANSDUCERS",
+                "value": "LOWEST DISTORTION"
+            }
+        ],
+        "applications": [
+            {
+                "label": "LIVE SOUND",
+                "value": "WORK HORSE TO PERFORME IN EXTREEM CONDITIONS"
+            },
+            {
+                "label": "ROAD SHOWS",
+                "value": "ROBUST CONSTRUCTION MADE FOR ROAD SHOWS"
+            },
+            {
+                "label": "PORTABLE AUDIO",
+                "value": "EASY TO TRANSPORT DUE TO LIGHT WEIGHT"
+            },
+            {
+                "label": "INSTALLATIONS",
+                "value": "4 SIDE MOUNTING MAKES IT IDEAL TOBE INSTALLED IN RACKS"
+            },
+            {
+                "label": "CENIMA",
+                "value": "EASY TO CONFIGURE IN ALL YOUR EXISITING CONFIGIRATIONS"
+            }
+        ],
+        "peak_power": [
+            {
+                "label": "8Ω",
+                "value": "2 X 800 W"
+            },
+            {
+                "label": "4Ω",
+                "value": "2 X 1400 W"
+            }
+        ]
+    }
+}

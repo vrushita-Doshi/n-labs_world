@@ -1,0 +1,30 @@
+.enjoy_sound_container{
+
+    // padding: 20px;
+    text-align: center !important;
+
+    @media only screen and (max-width: 768px){
+    
+    }
+
+    img{
+        max-width: 100%;
+    }
+
+    p{
+        // font-size: 16px;             
+        text-align: justify;
+        color: var(--color1);
+    }
+    h3{
+        line-height: 50px;
+    }
+    a{
+        font-weight: 700;
+    }
+    i{
+        font-size: 22px;
+        margin-left: 10px;
+    }
+
+}

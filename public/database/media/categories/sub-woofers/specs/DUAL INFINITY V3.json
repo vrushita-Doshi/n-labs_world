@@ -1,0 +1,154 @@
+{
+    "data": {
+        "title": "INFINITY DUAL V3",
+        "folder_location": "/database/media/categories/sub-woofers/",
+        "images": [
+            "InfinitySub.png"
+        ],
+        "features_top": [
+            {
+                "label": "134",
+                "value": "DB SPL"
+            },
+            {
+                "label": "DUAL 18",
+                "value": "LF DRIVER"
+            },
+            {
+                "label": "4 OHMS",
+                "value": "IMPIDANCE"
+            },
+            {
+                "label": "BIRCH ",
+                "value": "PLYWOOD"
+            },
+            {
+                "label": "STONETEX",
+                "value": "COATING"
+            },
+            {
+                "label": "3000W",
+                "value": "RMS POWER"
+            },
+            {
+                "label": "IP65",
+                "value": "RATED"
+            }
+        ],
+        "specifications": [
+            {
+                "label": "TYPE",
+                "value": "HORN LOADED"
+            },
+            {
+                "label": "COMPONENT",
+                "value": "DUAL 18\" DRIVERS WITH 4\" VC"
+            },
+            {
+                "label": "VENTS",
+                "value": "\"W\" VENT TECHNLOGY"
+            },
+            {
+                "label": "SENSITIVITY @ 1W/1M",
+                "value": "98 DB"
+            },
+            {
+                "label": "RMS WATTAGE",
+                "value": "3000W RMS"
+            },
+            {
+                "label": "Ω",
+                "value": "4"
+            },
+            {
+                "label": "RE Ω",
+                "value": "2.8"
+            },
+            {
+                "label": "SPL PEAK ",
+                "value": "134"
+            },
+            {
+                "label": "FREQ RESPONSE - 10DB",
+                "value": "28HZ TO 250HZ"
+            },
+            {
+                "label": "FREQ RESPONSE  +6 DB",
+                "value": "40 HZ TO 250 HZ"
+            },
+            {
+                "label": "RECOMENDED HP FILTER",
+                "value": "33 HZ @ 48DB BW"
+            },
+            {
+                "label": "RECOMENDED HP FILTER",
+                "value": "130 HZ @ 48 DB BW"
+            },
+            {
+                "label": "PEAK VOLTAGE HANDLING ",
+                "value": "130V @ 4 HOURS"
+            },
+            {
+                "label": "NET WEIGHT",
+                "value": "72 KG"
+            },
+            {
+                "label": "GRILL",
+                "value": "1.2 MM SS GRILL WITH 10MM HEX HOLES"
+            },
+            {
+                "label": "FINISH",
+                "value": "STONE TEX WEATHERPROOF FINISH"
+            },
+            {
+                "label": "CONNECTORS",
+                "value": "NEUTRIK  SPEAKON "
+            },
+            {
+                "label": "CONNECTIONS ",
+                "value": "1+1- "
+            },
+            {
+                "label": "HANDELS",
+                "value": "4"
+            },
+            {
+                "label": "WORKING TEMPRATURE",
+                "value": "0°C TO 75° C"
+            }
+        ],
+        "applications": [
+            {
+                "label": "LIVE SOUND",
+                "value": "IDEAL FOR BIGGER VENUES DUE TO ITS UNIQUE HORN LOADED DESIGN"
+            },
+            {
+                "label": "DJ SYSTEM",
+                "value": "GROUND SHAKKING BASS MAKES IT A PERFECT FIT FOR DJ & CLUBS"
+            },
+            {
+                "label": "ROAD SHOWS",
+                "value": "CHEST PUMPING BASS AND THUMP FOR ROAD SHOWS"
+            },
+            {
+                "label": "PORTABLE AUDIO",
+                "value": "EASY TO TRANSPORT "
+            },
+            {
+                "label": "INSTALLATIONS",
+                "value": "IP 65 RATING PROTECTS IT FROM ANY WEATHER AND CLIMAT CHANGES"
+            }
+        ],
+        "power_title": "POWER OUTPUT",
+        "peak_power": [
+            {
+                "label": "3000W",
+                "value": "RMS  "
+            },
+            {
+                "label": "6000W",
+                "value": "PEAK "
+            }
+        ]
+    }
+}

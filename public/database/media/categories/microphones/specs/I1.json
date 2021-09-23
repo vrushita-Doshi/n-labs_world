@@ -1,0 +1,16 @@
+{
+    "data": {
+        "title": "I1 MICROPHONE",
+        "folder_location": "/database/media/categories/microphones/",
+        "images": [
+            "I1.png"
+        ],
+        "features_top": [],       
+        "#features_bottom": [],       
+        "#ideal_for" : [],        
+        "#specifications": [],        
+        "#applications": [],
+        "power_title": "VARIANTS",
+        "#peak_power":[]
+    }
+}

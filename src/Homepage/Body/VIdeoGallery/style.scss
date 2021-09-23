@@ -1,0 +1,29 @@
+.video_gallery_container{
+    
+    // padding: 80px 0px;
+    background-color: var(--color1);    
+
+    .react-slideshow-container + ul.indicators .each-slideshow-indicator:before{
+        background-color: white;
+    }
+    
+    .react-slideshow-container + ul.indicators li{
+        width: 30px;
+    }
+
+    .react-slideshow-container + ul.indicators .each-slideshow-indicator:before{
+        width: 20px;
+        height: 20px;
+    }
+
+    h2{
+        margin-top: 10px;
+        text-align: center;
+        color: var(--color4);
+    }
+
+    .slide-item{
+        padding: 0px 24px;
+    }
+
+}

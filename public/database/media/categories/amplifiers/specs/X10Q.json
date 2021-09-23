@@ -1,0 +1,177 @@
+{
+    "data": {
+        "title": "X10Q 10000 WATT AMPLIFIER",
+        "folder_location": "/database/media/categories/amplifiers/",
+        "images": [
+            "X10Q.png"
+        ],
+        "features_top": [
+            {
+                "label": "TD",
+                "value": "CLASS"
+            },
+            {
+                "label": "4",
+                "value": "CHANNELS"
+            },
+            {
+                "label": "SMPS",
+                "value": "POWERSUPPLY"
+            },
+            {
+                "label": "3 YEAR",
+                "value": "WARRANTY"
+            },
+            {
+                "label": "BIS",
+                "value": "CERTIFIED"
+            },
+            {
+                "label": "4",
+                "value": "FANS"
+            },
+            {
+                "label": "SWITCHABLE",
+                "value": "OUTPUT POWER"
+            }
+        ],
+        "features_bottom": [
+            {
+                "label": "Short circuit, overload, over heat, over current, output Dc, Over current fuse protections with the soft start",
+                "value": ""
+            },
+            {
+                "label": "Separate fuse boards inside to protect input and output supplies from damage",
+                "value": ""
+            },
+            {
+                "label": "Automatic temperature Sensors inside which regulates the Fan speed reducing noise",
+                "value": ""
+            },
+            {
+                "label": "PURE CLASS TD TECHNOLOGY for higher output and efficiency as much as 93% with Clear sound",
+                "value": ""
+            },
+            {
+                "label": "The unique TITR Circuit design loaded with special Variable speed Coil Fans with High density Radiator Design Used in Aviation helps amplifiers stay cool and Stable for Long term usage",
+                "value": ""
+            },
+            {
+                "label": "Tunnel state Cooling design for Heatsinks confirms force cooling inside with a special Audio Cutout Feature in each channel which Shuts down the audio in case of Wrong Wiring or short circuit and handle the same for as long as 30 Mins and Automatic Operations once all ok in Realtime without Resting the settings",
+                "value": ""
+            },
+            {
+                "label": "Separate Volumes for all 4 channels with Input, Clip and Protect Led on front Panel and Output voltage selector, Mode and Input selector Switch on Back Panel",
+                "value": ""
+            },
+            {
+                "label": "Balance XLR input and Speakon Output Connectors",
+                "value": ""
+            },
+            {
+                "label": "2 U design with 19” rack mounting with 14.5 kg weight only",
+                "value": ""
+            }
+        ],
+        "specifications": [
+            {
+                "label": "MODEL",
+                "value": "X10Q"
+            },
+            {
+                "label": "8 OHMS POWER OUTPUT *",
+                "value": "4 X 1300 W ,  2 X 3500 W  Bridge"
+            },
+            {
+                "label": "4 OHMS POWER OUTPUT * ",
+                "value": "4 X 2500 W ,  2 X 4400 W  Bridge"
+            },
+            {
+                "label": "FREQUENCY RESPONSE",
+                "value": "20HZ – 20 KHZ +/- 0.1 DB"
+            },
+            {
+                "label": "THD",
+                "value": "<0.01% @ 8Ω 1 KHZ"
+            },
+            {
+                "label": "SN RATIO",
+                "value": ">113 DB"
+            },
+            {
+                "label": "SLEW RATE",
+                "value": "60V / us"
+            },
+            {
+                "label": "Damping Factor",
+                "value": ">500 @ 8 ohms "
+            },
+            {
+                "label": "Crosstalk",
+                "value": "<-70db @ 8 ohms 1KHZ"
+            },
+            {
+                "label": "Input Impidance",
+                "value": "20KΩ Balance / 10KΩ Unbalance"
+            },
+            {
+                "label": "Input Sensitivity",
+                "value": "Switchable in multiple modes"
+            },
+            {
+                "label": "Working voltage",
+                "value": "200v - 263v AC "
+            },
+            {
+                "label": "Net weight",
+                "value": "14.5 kg"
+            }
+        ],
+        "ideal_for": [
+            {
+                "label": "SUBWOOFERS",
+                "value": "HUGE POWER OUTPUT GIVE EXCEPTIONALLY POWERFULL BASS"
+            },
+            {
+                "label": "LINE ARRAYS",
+                "value": "CRISP AND CEAR SOUND"
+            },
+            {
+                "label": "PREMIUM HIGHPOWER TRANSDUCERS",
+                "value": "LOWEST DISTORTION"
+            }
+        ],
+        "applications": [
+            {
+                "label": "LIVE SOUND",
+                "value": "WORK HORSE TO PERFORME IN EXTREEM CONDITIONS"
+            },
+            {
+                "label": "ROAD SHOWS",
+                "value": "ROBUST CONSTRUCTION MADE FOR ROAD SHOWS"
+            },
+            {
+                "label": "PORTABLE AUDIO",
+                "value": "EASY TO TRANSPORT DUE TO LIGHT WEIGHT"
+            },
+            {
+                "label": "INSTALLATIONS",
+                "value": "4 SIDE MOUNTING MAKES IT IDEAL TOBE INSTALLED IN RACKS"
+            },
+            {
+                "label": "CENIMA",
+                "value": "EASY TO CONFIGURE IN ALL YOUR EXISITING CONFIGIRATIONS"
+            }
+        ],
+        "peak_power": [
+            {
+                "label": "8Ω",
+                "value": "4 X 1300  W"
+            },
+            {
+                "label": "4Ω",
+                "value": "4 X 2500 W"
+            }
+        ]
+    }
+}

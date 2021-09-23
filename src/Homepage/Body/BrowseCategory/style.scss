@@ -1,0 +1,54 @@
+.browse_category_container{
+
+    text-align: center;
+
+    @media only screen and (max-width: 768px){
+
+        .hide-space{
+            display: none;
+        }
+    
+
+    }
+
+    .title{
+        font-size: 24px;
+        font-family: DM Sans;
+    }
+    
+    .col3{
+        text-transform: uppercase;
+
+        & > div:hover{
+            img{
+                opacity: 0.9;
+            }
+            h4{
+                color: var(--color2);
+            }
+        }
+
+        & > div{            
+            cursor: pointer;
+            text-align: center;
+            display: grid;
+            grid-gap: 20px;
+            align-items: flex-end;
+            justify-content: center;
+            grid-template-rows: 300px 1fr;
+
+            img{             
+                transition: 500ms;   
+                margin: 0 auto;
+            }
+
+            h4{
+                transition: 500ms;
+                line-height: 30px;
+            }
+
+        }
+            
+    }
+
+}

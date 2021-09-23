@@ -1,0 +1,22 @@
+{
+    "data": [
+        {
+            "banner": "/database/media/categories/speakers and hfs/S15.png",
+            "title": "S15",
+            "subtitle": "15\" MID BASS DRIVER",
+            "link": "/products/speakers+and+hfs/S15"
+        },
+        {
+            "banner": "/database/media/categories/speakers and hfs/S15.png",
+            "title": "X10Q",
+            "subtitle": "10000 WATT 4 CHANNEL",
+            "link": "/products/amplifiers/X10Q"
+        },
+        {
+            "banner": "/database/media/categories/line array/XLA102.png",
+            "title": "XLA 102",
+            "subtitle": "Premium Line Array",
+            "link": "/products/line+array/XLA102"
+        }
+    ]
+}

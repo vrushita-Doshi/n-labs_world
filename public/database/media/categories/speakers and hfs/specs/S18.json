@@ -1,0 +1,186 @@
+{
+    "data": {
+        "title": "S18",
+        "folder_location": "/database/media/categories/speakers and hfs/",
+        "images": [
+            "S18.png"
+        ],
+        "features_top": [
+            {
+                "label": "13 MM",
+                "value": "XMAX"
+            },
+            {
+                "label": "ALNICO",
+                "value": "MAGNET"
+            },
+            {
+                "label": "4\"",
+                "value": "VOICE COIL"
+            },
+            {
+                "label": "1 YEAR",
+                "value": "WARRANTY"
+            },
+            {
+                "label": "25 TM",
+                "value": "BL"
+            },
+            {
+                "label": "1500W RMS",
+                "value": "POWER"
+            },
+            {
+                "label": "18\"",
+                "value": "INCH"
+            }
+        ],
+        "#features_bottom": [],
+        "specifications": [
+            {
+                "label": "MAGNET",
+                "value": "ALNICO"
+            },
+            {
+                "label": "TYPE",
+                "value": " Subwoofer"
+            },
+            {
+                "label": "Nominal Diameter",
+                "value": "465 mm/18 in"
+            },
+            {
+                "label": "Rated impedance",
+                "value": "8 ohm"
+            },
+            {
+                "label": "Nominal (RMS)",
+                "value": "1500 W"
+            },
+            {
+                "label": "Continuous Program",
+                "value": "3000 W"
+            },
+            {
+                "label": "Sensitivity(1w/1m)",
+                "value": "97 dB"
+            },
+            {
+                "label": "Frequency Range",
+                "value": "33Hz-1500Hz"
+            },
+            {
+                "label": "Voice Coil Diameter",
+                "value": "100 mm/4 in"
+            },
+            {
+                "label": "Voice Coil Material",
+                "value": "Copper out/in"
+            },
+            {
+                "label": "Thiele Small Parameters",
+                "value": ""
+            },
+            {
+                "label": "Fs",
+                "value": "33 Hz "
+            },
+            {
+                "label": "Re",
+                "value": "5.6ohm"
+            },
+            {
+                "label": "Qms",
+                "value": "6.98"
+            },
+            {
+                "label": "Qes",
+                "value": "0.42"
+            },
+            {
+                "label": "Qts",
+                "value": "0.40 "
+            },
+            {
+                "label": "Vas",
+                "value": "233L"
+            },
+            {
+                "label": "Sd",
+                "value": "0.125 m2"
+            },
+            {
+                "label": "Mms",
+                "value": "207 g"
+            },
+            {
+                "label": "BL",
+                "value": "25 TM"
+            },
+            {
+                "label": "XMAX",
+                "value": "13 MM"
+            },
+            {
+                "label": "Mounting lnformation",
+                "value": ""
+            },
+            {
+                "label": "Overall Diameter (A)",
+                "value": "φ460 mm/φ18.1 in"
+            },
+            {
+                "label": "Bolt Circle Diameter (B)",
+                "value": "φ442 mm/φ17.4 in"
+            },
+            {
+                "label": "Mount Baffle Cut-out (C)",
+                "value": "φ422 mm/φ16.7 in"
+            },
+            {
+                "label": "Depth (D)",
+                "value": "210 mm/8.26 in"
+            },
+            {
+                "label": "Bolt Hole Diameter (E)",
+                "value": "8-7mm/8-0.28 in"
+            },
+            {
+                "label": "Shipping   lnformation",
+                "value": ""
+            },
+            {
+                "label": "Net Weight         ( 1unit)",
+                "value": "13 kg"
+            },
+            {
+                "label": "Shipping Weight ( 1unit)",
+                "value": "15 kg"
+            },
+            {
+                "label": "Package Size      ( 1unit)",
+                "value": "50x50x24 cm"
+            }
+        ],
+        "#ideal_for": [],
+        "applications": [
+            {
+                "label": "LIVE SOUND",
+                "value": "100% WEATHER PROOF COAN"
+            },
+            {
+                "label": "DJ SYSTEM",
+                "value": "CRYSTAL CLEAR PUNCH "
+            },
+            {
+                "label": "ROAD SHOWS",
+                "value": "LONG THROW"
+            },
+            {
+                "label": "CENIMA",
+                "value": "CRISP AND CLEAR SOUND"
+            }
+        ],
+        "#peak_power": []
+    }
+}
