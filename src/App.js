@@ -1,38 +1,43 @@
-import React from 'react'
-import Home from './Homepage/Home'
-import Products from './Products/Products'
-import Category from './Products/Category/Category';
-import Specifications from './Products/Specifications/Specifications';
-import KnowUs from './KnowUs/KnowUs'
-import DownloadPage from './DownloadsPage/DownloadsPage'
+import { lazy, Suspense } from "react";
+import { BrowserRouter, Route, Routes } from "react-router-dom";
+import AppLayout from "./AppLayout";
 
-import ProcessData from './ProcessData/ProcessData'
-
-import { BrowserRouter, Route, Switch } from 'react-router-dom'
+const Specifications = lazy(() => import("./Products/Specifications"));
+const Category = lazy(() => import("./Products/Category"));
+const Products = lazy(() => import("./Products"));
+const Home = lazy(() => import("./Homepage"));
+const Downloads = lazy(() => import("./Downloads"));
+const KnowUs = lazy(() => import("./KnowUs"));
+const ProcessData = lazy(() => import("./ProcessData"));
+const PageNotFound = lazy(() => import("./404"));
 
 function App() {
-
-  return <>
-
+  return (
     <BrowserRouter>
-
-      <Switch>
-
-        <Route path='/test' component={ProcessData} />
-        <Route path='/downloads' component={DownloadPage} />
-        <Route path='/aboutus' component={KnowUs} />
-        <Route path='/products/:id/:id' component={Specifications} />
-        <Route path='/products/:id' component={Category} />
-        <Route path='/products' component={Products} />
-        <Route path='/' component={Home} />
-
-      </Switch>
-
+      <AppLayout>
+        <Suspense fallback={<Loading />}>
+          <Routes>
+            <Route exact path="/convert" element={<ProcessData />} />
+            <Route exact path="/downloads" element={<Downloads />} />
+            <Route exact path="/about" element={<KnowUs />} />
+            <Route
+              exact
+              path="/products/:category/:modalNo"
+              element={<Specifications />}
+            />
+            <Route exact path="/products/:category" element={<Category />} />
+            <Route exact path="/products" element={<Products />} />
+            <Route exact path="/" element={<Home />} />
+            <Route path={"*"} element={<PageNotFound />} />
+          </Routes>
+        </Suspense>
+      </AppLayout>
     </BrowserRouter>
-
-  </>
-
+  );
 }
 
+function Loading() {
+  return <></>;
+}
 
 export default App;

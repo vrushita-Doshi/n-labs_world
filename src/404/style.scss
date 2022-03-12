@@ -1,0 +1,14 @@
+.loading_container {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  padding: 50px;
+  grid-template-columns: 1fr;
+  h3,
+  img,
+  a {
+    text-align: center;
+    margin: 0 auto;
+  }
+}

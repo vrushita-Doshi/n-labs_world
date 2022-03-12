@@ -1,293 +1,293 @@
 {
-    "Categories": [
+  "Categories": [
+    {
+      "id": 1,
+      "text": "An audio power amplifier is just what you want when you want to enjoy your music. After all, what is the fun of listening to music if half the neighborhood doesn’t get to enjoy it too? Here you get to see the onboard digital signaling process (DSP) features of the amplifiers which measure, filter, or compress continuous real-world analog signals. You get to enjoy sound which is truer to the original than most systems offer. Real time changes are made possible by the XOVER. The FIR filters on board per channel give you a stronger control over output accuracy. Their power consumption is very low as low input power has a higher conversion of input to output of voltage.",
+      "banner": "banner.jpg",
+      "media_folder": "/database/media/categories/amplifiers/",
+      "category_name": "amplifiers",
+      "data": [
         {
-            "id": 1,
-            "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.",
-            "banner": "banner.jpg",
-            "media_folder": "/database/media/categories/amplifiers/",
-            "category_name": "amplifiers",
-            "data": [
-                {
-                    "title": "X2",
-                    "sub_title": "2000 watt amplifiers",
-                    "banner": "X2.png"
-                },
-                {
-                    "title": "X2.5D",
-                    "sub_title": "14000 watt amplifiers",
-                    "banner": "X2.5D.png"
-                },
-                {
-                    "title": "X3",
-                    "sub_title": "3000 watt amplifiers",
-                    "banner": "X3.png"
-                },
-                {
-                    "title": "X4",
-                    "sub_title": "4000 watt amplifiers",
-                    "banner": "X4.png"
-                },
-                {
-                    "title": "X5",
-                    "sub_title": "5000 watt amplifiers",
-                    "banner": "X5.png"
-                },
-                {
-                    "title": "X5.5D",
-                    "sub_title": "5000 watt digital amplifiers",
-                    "banner": "X5.5D.png"
-                },
-                {
-                    "title": "X6",
-                    "sub_title": "6000 watt amplifiers",
-                    "banner": "X6.png"
-                },
-                {
-                    "title": "X7",
-                    "sub_title": "7000 watt amplifiers",
-                    "banner": "X7.png"
-                },
-                {
-                    "title": "X8D",
-                    "sub_title": "8000 watt digital amplifiers",
-                    "banner": "X8D.png"
-                },
-                {
-                    "title": "X10Q",
-                    "sub_title": "10000 watt digital amplifiers",
-                    "banner": "X10Q.png"
-                }
-            ]
+          "title": "X1",
+          "sub_title": "Book Now",
+          "banner": "X1.png"
         },
         {
-            "id": 2,
-            "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.",
-            "banner": "banner.jpg",
-            "media_folder": "/database/media/categories/cabinets/",
-            "category_name": "cabinets",
-            "data": [
-                {
-                    "title": "XT152V1",
-                    "sub_title": "15\" DUAL 1400 Watt",
-                    "banner": "XT152.png"
-                },
-                {
-                    "title": "XT152V2",
-                    "sub_title": "15\" DUAL 2000 Watt",
-                    "banner": "XT152.png"
-                },
-                {
-                    "title": "XT152V3",
-                    "sub_title": "15\" DUAL 1200 Watt",
-                    "banner": "XT152.png"
-                },
-                {
-                    "title": "CXM15",
-                    "sub_title": "15\" COAXIAL SINGLE 750 WATT",
-                    "banner": "CXM15.png"
-                },
-                {
-                    "title": "CXM12",
-                    "sub_title": "12\" COAXIAL SINGLE 750 WATT",
-                    "banner": "CXM12.png"
-                }
-            ]
+          "title": "X2",
+          "sub_title": "2000 watt amplifiers",
+          "banner": "X2.png"
         },
         {
-            "id": 3,
-            "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.",
-            "banner": "banner.jpg",
-            "media_folder": "/database/media/categories/sub-woofers/",
-            "category_name": "sub-woofers",
-            "data": [
-                {
-                    "title": "SINGLE INFINITY V1",
-                    "sub_title": "1500 WATT 18\" SINGLE",
-                    "banner": "InfinitySub.png"
-                },
-                {
-                    "title": "SINGLE INFINITY V2",
-                    "sub_title": "1800 WATT 18\" SINGLE",
-                    "banner": "InfinitySub.png"
-                },
-                {
-                    "title": "SINGLE INFINITY V3",
-                    "sub_title": "2000 WATT 18\" SINGLE",
-                    "banner": "InfinitySub.png"
-                },
-                {
-                    "title": "DUAL INFINITY V1",
-                    "sub_title": "4000 WATT 18\" DUAL",
-                    "banner": "InfinitySub.png"
-                },
-                {
-                    "title": "DUAL INFINITY V2",
-                    "sub_title": "4000 WATT 18\" DUAL",
-                    "banner": "InfinitySub.png"
-                },
-                {
-                    "title": "DUAL INFINITY V3",
-                    "sub_title": "3000 WATT 18\" DUAL",
-                    "banner": "InfinitySub.png"
-                },
-                {
-                    "title": "DUAL INFINITY 21",
-                    "sub_title": "5000 WATT 21\" DUAL",
-                    "banner": "InfinitySub.png"
-                },
-                {
-                    "title": "TS21",
-                    "sub_title": "4000 WATT 18\" DUAL",
-                    "banner": "TS21.png"
-                }
-            ]
+          "title": "X2.5D",
+          "sub_title": "14000 watt amplifiers",
+          "banner": "X2.5D.png"
         },
         {
-            "id": 4,
-            "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.",
-            "banner": "banner.jpg",
-            "media_folder": "/database/media/categories/line array/",
-            "category_name": "Line Array",
-            "data": [
-                {
-                    "title": "XLA102",
-                    "sub_title": "1100 Watt Line Array",
-                    "banner": "XLA102.png"
-                },
-                {
-                    "title": "XLA122",
-                    "sub_title": "1700 Watt Line Array",
-                    "banner": "XLA122.png"
-                },
-                {
-                    "title": "XLA121",
-                    "sub_title": "1000 Watt Line Array",
-                    "banner": "XLA121.png"
-                },
-                {
-                    "title": "XLA122 V2",
-                    "sub_title": "1200 Watt Line Array",
-                    "banner": "XLA122v2.png"
-                },
-                {
-                    "title": "XLA121 V2",
-                    "sub_title": "650 Watt Line Array",
-                    "banner": "XLA121v2.png"
-                },
-                {
-                    "title": "XLA82",
-                    "sub_title": "900 Watt Line Array",
-                    "banner": "XLA82.png"
-                }
-            ]
+          "title": "X3",
+          "sub_title": "3000 watt amplifiers",
+          "banner": "X3.png"
         },
         {
-            "id": 5,
-            "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.",
-            "banner": "banner.jpg",
-            "media_folder": "/database/media/categories/speakers and hfs/",
-            "category_name": "Speakers AND HFS",
-            "data": [
-                {
-                    "title": "S12",
-                    "sub_title": "500 WATT SPEAKER",
-                    "banner": "S12.png"
-                },
-                {
-                    "title": "S15",
-                    "sub_title": "600 WATT SPEAKER",
-                    "banner": "S15.png"
-                },
-                {
-                    "title": "S18",
-                    "sub_title": "1500 WATT SPEAKER",
-                    "banner": "S18.png"
-                },
-                {
-                    "title": "S18XL",
-                    "sub_title": "1500 WATT SPEAKER",
-                    "banner": "S18XL.png"
-                },
-                {
-                    "title": "N8",
-                    "sub_title": "375 WATT SPEAKER",
-                    "banner": "N8.png"
-                },
-                {
-                    "title": "N10-16",
-                    "sub_title": "500 WATT SPEAKER",
-                    "banner": "N10-16.png"
-                },
-                {
-                    "title": "N12",
-                    "sub_title": "750 WATT SPEAKER",
-                    "banner": "N12.png"
-                },
-                {
-                    "title": "N15",
-                    "sub_title": "750 WATT SPEAKER",
-                    "banner": "N15.png"
-                },
-                {
-                    "title": "N18XL",
-                    "sub_title": "3600 WATT SPEAKER",
-                    "banner": "N18XL.png"
-                },
-                {
-                    "title": "S21",
-                    "sub_title": "2500 WATT SPEAKER",
-                    "banner": "S21.png"
-                },
-                {
-                    "title": "HFS2",
-                    "sub_title": "160 WATT HF",
-                    "banner": "HFS2.png"
-                },
-                {
-                    "title": "HFN18T",
-                    "sub_title": "80 WATT HF",
-                    "banner": "HFN18T.png"
-                },
-                {
-                    "title": "HFN32T",
-                    "sub_title": "160 WATT HF",
-                    "banner": "HFN32T.png"
-                },
-                {
-                    "title": "HFN42T",
-                    "sub_title": "160 WATT HF",
-                    "banner": "HFN42T.png"
-                }
-            ]
+          "title": "X5",
+          "sub_title": "5000 watt amplifiers",
+          "banner": "X5.png"
         },
         {
-            "id": 6,
-            "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.",
-            "banner": "banner.jpg",
-            "media_folder": "/database/media/categories/microphones/",
-            "category_name": "Microphones",
-            "data": [
-                {
-                    "title": "U1 2CH",
-                    "sub_title": "UHF MICROPHONE",
-                    "banner": "U1_2 ch.png"
-                },
-                {
-                    "title": "U1 4CH",
-                    "sub_title": "UHF MICROPHONE",
-                    "banner": "U1_4 ch.png"
-                },
-                {
-                    "title": "U1 ENG",
-                    "sub_title": "UHF MICROPHONE",
-                    "banner": "U1ENG.png"
-                },
-                {
-                    "title": "i1",
-                    "sub_title": "Drum Microphone",
-                    "banner": "I1.png"
-                }
-            ]
+          "title": "X5.5D",
+          "sub_title": "5500 watt digital amplifiers",
+          "banner": "X5.5D.png"
+        },
+        {
+          "title": "X7",
+          "sub_title": "7000 watt amplifiers",
+          "banner": "X7.png"
+        },
+        {
+          "title": "X8D",
+          "sub_title": "8000 watt digital amplifiers",
+          "banner": "X8D.png"
+        },
+        {
+          "title": "X10Q",
+          "sub_title": "10000 watt digital amplifiers",
+          "banner": "X10Q.png"
         }
-    ]
+      ]
+    },
+    {
+      "id": 2,
+      "text": "There are few surer ways to ruin an excellent speech, a play, an interview, or a concert than by sound distortion which a substandard sound system causes. The extensive user-friendly interface of our wireless microphones; is easy to use as their functioning is  simple to understand. There is zero distortion, thereby ensuring clear sound. Small wonder then that ours is considered to be the best wireless microphone in India. While it is true that a microphone is only as good as the person using it; it is best to test every wireless microphone that is to be used at a function to ensure that it is the correct kind needed for your application. To shoot an episode for the TV, you might need to attach a wireless microphone to an individual’s lapel, or dress. For a concert or music contest, a handheld wireless microphone would be the preferred variety for best output.",
+      "banner": "banner.jpg",
+      "media_folder": "/database/media/categories/cabinets/",
+      "category_name": "cabinets",
+      "data": [
+        {
+          "title": "XT152V1",
+          "sub_title": "15\" DUAL 1400 Watt",
+          "banner": "XT152.png"
+        },
+        {
+          "title": "XT152V2",
+          "sub_title": "15\" DUAL 2000 Watt",
+          "banner": "XT152.png"
+        },
+        {
+          "title": "XT152V3",
+          "sub_title": "15\" DUAL 1200 Watt",
+          "banner": "XT152.png"
+        },
+        {
+          "title": "CXM15",
+          "sub_title": "15\" COAXIAL SINGLE 750 WATT",
+          "banner": "CXM15.png"
+        },
+        {
+          "title": "CXM12",
+          "sub_title": "12\" COAXIAL SINGLE 750 WATT",
+          "banner": "CXM12.png"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "We offer you every kind of speaker — subwoofer, center channel speaker, computer speaker, studio monitor, bookshelf speaker, loudspeaker, even floor standing speaker. You need superb quality speakers to be heard clearly from a distance, especially when your target audience is spread over a large area. This is what sets our speakers apart as they are designed to give wide-ranging quality. Their clear sound can cause confusion in the minds of listeners, who might imagine that the speaker, singer, or DJ is near at hand. The premium quality of our professional audio speakers owes to the dual magnet technology. This leads to high specialty sound quality. They are specially designed for Indian conditions as they can handle thrice as much heat as those made by our competitors. Ours is the only company in India to have 100% weather proof, and IP68 rating in speakers.",
+      "banner": "banner.jpg",
+      "media_folder": "/database/media/categories/sub woofers/",
+      "category_name": "Sub Woofers",
+      "data": [
+        {
+          "title": "SINGLE INFINITY V1",
+          "sub_title": "1500 WATT 18\" SINGLE",
+          "banner": "InfinitySub.png"
+        },
+        {
+          "title": "SINGLE INFINITY V2",
+          "sub_title": "1800 WATT 18\" SINGLE",
+          "banner": "InfinitySub.png"
+        },
+        {
+          "title": "SINGLE INFINITY V3",
+          "sub_title": "2000 WATT 18\" SINGLE",
+          "banner": "InfinitySub.png"
+        },
+        {
+          "title": "DUAL INFINITY V1",
+          "sub_title": "4000 WATT 18\" DUAL",
+          "banner": "InfinitySub.png"
+        },
+        {
+          "title": "DUAL INFINITY V2",
+          "sub_title": "4000 WATT 18\" DUAL",
+          "banner": "InfinitySub.png"
+        },
+        {
+          "title": "DUAL INFINITY V3",
+          "sub_title": "3000 WATT 18\" DUAL",
+          "banner": "InfinitySub.png"
+        },
+        {
+          "title": "DUAL INFINITY 21",
+          "sub_title": "5000 WATT 21\" DUAL",
+          "banner": "InfinitySub.png"
+        },
+        {
+          "title": "TS21",
+          "sub_title": "4000 WATT 18\" DUAL",
+          "banner": "TS21.png"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "We offer you every kind of speaker — subwoofer, center channel speaker, computer speaker, studio monitor, bookshelf speaker, loudspeaker, even floor standing speaker. You need superb quality speakers to be heard clearly from a distance, especially when your target audience is spread over a large area. This is what sets our speakers apart as they are designed to give wide-ranging quality. Their clear sound can cause confusion in the minds of listeners, who might imagine that the speaker, singer, or DJ is near at hand. The premium quality of our professional audio speakers owes to the dual magnet technology. This leads to high specialty sound quality. They are specially designed for Indian conditions as they can handle thrice as much heat as those made by our competitors. Ours is the only company in India to have 100% weather proof, and IP68 rating in speakers.",
+      "banner": "banner.jpg",
+      "media_folder": "/database/media/categories/line array/",
+      "category_name": "Line Array",
+      "data": [
+        {
+          "title": "V12",
+          "sub_title": "1000 Watt Line Array",
+          "banner": "V12.jpeg"
+        },
+        {
+          "title": "XLA102",
+          "sub_title": "1100 Watt Line Array",
+          "banner": "XLA102.png"
+        },
+        {
+          "title": "XLA122",
+          "sub_title": "1700 Watt Line Array",
+          "banner": "XLA122.png"
+        },
+        {
+          "title": "XLA121",
+          "sub_title": "1000 Watt Line Array",
+          "banner": "XLA121.png"
+        },
+        {
+          "title": "XLA122 V2",
+          "sub_title": "1200 Watt Line Array",
+          "banner": "XLA122V2.png"
+        },
+        {
+          "title": "XLA121 V2",
+          "sub_title": "650 Watt Line Array",
+          "banner": "XLA121V2.png"
+        },
+        {
+          "title": "XLA82",
+          "sub_title": "900 Watt Line Array",
+          "banner": "XLA82.png"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "We offer you every kind of speaker — subwoofer, center channel speaker, computer speaker, studio monitor, bookshelf speaker, loudspeaker, even floor standing speaker. You need superb quality speakers to be heard clearly from a distance, especially when your target audience is spread over a large area. This is what sets our speakers apart as they are designed to give wide-ranging quality. Their clear sound can cause confusion in the minds of listeners, who might imagine that the speaker, singer, or DJ is near at hand. The premium quality of our professional audio speakers owes to the dual magnet technology. This leads to high specialty sound quality. They are specially designed for Indian conditions as they can handle thrice as much heat as those made by our competitors. Ours is the only company in India to have 100% weather proof, and IP68 rating in speakers.",
+      "banner": "banner.jpg",
+      "media_folder": "/database/media/categories/speakers and hfs/",
+      "category_name": "Speakers AND HFS",
+      "data": [
+        {
+          "title": "S12",
+          "sub_title": "500 WATT SPEAKER",
+          "banner": "S12.png"
+        },
+        {
+          "title": "S15",
+          "sub_title": "600 WATT SPEAKER",
+          "banner": "S15.png"
+        },
+        {
+          "title": "S18",
+          "sub_title": "1500 WATT SPEAKER",
+          "banner": "S18.png"
+        },
+        {
+          "title": "S18XL",
+          "sub_title": "2000 WATT SPEAKER",
+          "banner": "S18XL.png"
+        },
+        {
+          "title": "N8",
+          "sub_title": "375 WATT SPEAKER",
+          "banner": "N8.png"
+        },
+        {
+          "title": "N10-16",
+          "sub_title": "500 WATT SPEAKER",
+          "banner": "N10-16.png"
+        },
+        {
+          "title": "N12",
+          "sub_title": "750 WATT SPEAKER",
+          "banner": "N12.png"
+        },
+        {
+          "title": "N15",
+          "sub_title": "750 WATT SPEAKER",
+          "banner": "N15.png"
+        },
+        {
+          "title": "N18XL",
+          "sub_title": "1800 WATT SPEAKER",
+          "banner": "N18XL.png"
+        },
+        {
+          "title": "S21",
+          "sub_title": "2500 WATT SPEAKER",
+          "banner": "S21.png"
+        },
+        {
+          "title": "HFS2",
+          "sub_title": "160 WATT HF",
+          "banner": "HFS2.png"
+        },
+        {
+          "title": "HFN18T",
+          "sub_title": "80 WATT HF",
+          "banner": "HFN18T.png"
+        },
+        {
+          "title": "HFN32T",
+          "sub_title": "160 WATT HF",
+          "banner": "HFN32T.png"
+        },
+        {
+          "title": "HFN42T",
+          "sub_title": "220 WATT HF",
+          "banner": "HFN42T.png"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "There are few surer ways to ruin an excellent speech, a play, an interview, or a concert than by sound distortion which a substandard sound system causes. The extensive user-friendly interface of our wireless microphones; is easy to use as their functioning is  simple to understand. There is zero distortion, thereby ensuring clear sound. Small wonder then that ours is considered to be the best wireless microphone in India. While it is true that a microphone is only as good as the person using it; it is best to test every wireless microphone that is to be used at a function to ensure that it is the correct kind needed for your application. To shoot an episode for the TV, you might need to attach a wireless microphone to an individual’s lapel, or dress. For a concert or music contest, a handheld wireless microphone would be the preferred variety for best output.",
+      "banner": "banner.jpg",
+      "media_folder": "/database/media/categories/microphones/",
+      "category_name": "Microphones",
+      "data": [
+        {
+          "title": "U1 2CH",
+          "sub_title": "UHF MICROPHONE",
+          "banner": "U1_2 ch.png"
+        },
+        {
+          "title": "U1 4CH",
+          "sub_title": "UHF MICROPHONE",
+          "banner": "U1_4 ch.png"
+        },
+        {
+          "title": "U1 ENG",
+          "sub_title": "UHF MICROPHONE",
+          "banner": "U1ENG.png"
+        },
+        {
+          "title": "i1",
+          "sub_title": "Drum Microphone",
+          "banner": "I1.png"
+        }
+      ]
+    }
+  ]
 }

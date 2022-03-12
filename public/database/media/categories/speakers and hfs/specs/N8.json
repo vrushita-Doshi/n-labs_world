@@ -1,6 +1,6 @@
 {
     "data": {
-        "title": "N8 500WATT HF",
+        "title": "N8",
         "folder_location": "/database/media/categories/speakers and hfs/",
         "images": [
             "N8.png"
@@ -27,7 +27,7 @@
                 "value": "BL"
             },
             {
-                "label": "500W RMS",
+                "label": "375W RMS",
                 "value": "POWER"
             },
             {

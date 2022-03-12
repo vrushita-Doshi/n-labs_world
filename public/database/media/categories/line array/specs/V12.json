@@ -1,0 +1,76 @@
+{
+    "data": {
+        "title": "V12",
+        "folder_location": "/database/media/categories/line array/",
+        "images": [
+            "V12.jpeg"
+        ],
+        "features_top": [
+            {"label":"136","value":"DB SPL"},
+            {"label":"12\"","value":"LF DRIVER"},
+            {"label":"8Ω","value":"IMPIDANCE"},
+            {"label":"BIRCH ","value":"PLYWOOD"},
+            {"label":"SANDTEX","value":"COATING"},
+            {"label":"1\"","value":"HF THROAT"},
+            {"label":"IP50","value":"RATED"}
+            ],
+        "specifications": [
+            {"label":"COMPONENTS","value":"SINGLE 12\" DRIVER WITH 3.5\" VC"},
+            {"label":"COMPONENTS","value":"DUAL 1\" HF DRIVER WITH 1.8\" DIAPHRAME"},
+            {"label":"SENSITIVITY @ 1W/1M","value":"101 DB"},
+            {"label":"RMS WATTAGE","value":"1000 W"},
+            {"label":"IMPEDANCE","value":"8 Ω"},
+            {"label":"SPL PEAK ","value":"136 DB"},
+            {"label":"FREQ RESPONSE - 10DB","value":"60 HZ TO 20 KHZ"},
+            {"label":"FREQ RESPONSE +6 DB","value":"75HZ TO 19 KHZ"},
+            {"label":"XOVER POINT","value":"1500HZ @ 24 DB"},
+            {"label":"RECOMENDED HP FILTER","value":"90 - 120 HZ @ 48DB BW"},
+            {"label":"PEAK VOLTAGE HANDLING ","value":"110V @ 2 HOURS"},
+            {"label":"NET WEIGHT","value":"20 KG"},
+            {"label":"GRILL","value":"1.2 MM MS PERFORATED GRILL"},
+            {"label":"FINISH","value":"SANDTEX FINISH"},
+            {"label":"CONNECTORS","value":"NEUTRIK  SPEAKON "},
+            {"label":"HF PROTECTION","value":"NTC"},
+            {"label":"HANDELS","value":"2"},            
+            {"label":"RECOMENDED AMPLIFICATION","value":"1 X2.5D FOR 12 TOPS"},
+            {"label":"","value":"1 X5.5D FOR 6 - 8 TOPS"}                
+            ],
+        "applications": [
+            {
+                "label": "LIVE SOUND",
+                "value": "IDEALLY SUITED FOR OPEN AIR CONCERTS"
+            },
+            {
+                "label": "DJ SYSTEM",
+                "value": "CRYSTAL CLEAR MIDS & HIGHS FOR YOUR MUSICS"
+            },
+            {
+                "label": "ROAD SHOWS",
+                "value": "CAPACITY TO PERFORM IN EVERY VENUE "
+            },
+            {
+                "label": "PORTABLE AUDIO",
+                "value": "EASY TO FLY THANKS TO OUR OWN MADE RIGGING"
+            },
+            {
+                "label": "INSTALLATIONS",
+                "value": "FAIL SAFE HARD DESIGNED FOR USER SAFETY"
+            },
+            {
+                "label": "Cinema",
+                "value": "IDEALLY SUITED FOR OPEN THEATERS AND DRIVE IN CINEMA"
+            }
+        ],
+        "power_title": "POWER OUTPUT",
+        "peak_power": [
+            {
+                "label": "1000W RMS",
+                "value": "PASSIVE"
+            },
+            {
+                "label": "2000W PEAK",
+                "value": "PASSIVE"
+            }
+        ]
+    }
+}

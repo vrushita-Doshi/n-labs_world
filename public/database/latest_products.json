@@ -1,22 +1,22 @@
 {
     "data": [
         {
-            "banner": "/database/media/categories/speakers and hfs/S15.png",
-            "title": "S15",
-            "subtitle": "15\" MID BASS DRIVER",
-            "link": "/products/speakers+and+hfs/S15"
+            "banner": "/database/media/categories/amplifiers/X1.png",
+            "title": "X1",
+            "subtitle": "Subwoofer Amplifier",
+            "link": "/products/amplifiers/X1"
         },
         {
-            "banner": "/database/media/categories/speakers and hfs/S15.png",
-            "title": "X10Q",
-            "subtitle": "10000 WATT 4 CHANNEL",
-            "link": "/products/amplifiers/X10Q"
-        },
-        {
-            "banner": "/database/media/categories/line array/XLA102.png",
-            "title": "XLA 102",
+            "banner": "/database/media/categories/line array/V12.jpeg",
+            "title": "V12",
             "subtitle": "Premium Line Array",
-            "link": "/products/line+array/XLA102"
+            "link": "/products/line+array/V12"
+        },
+        {
+            "banner": "/database/media/categories/microphones/U1_4 ch.png",
+            "title": "U1",
+            "subtitle": "UHF Microphone",
+            "link": "/products/Microphones/u1+4ch"
         }
     ]
 }
