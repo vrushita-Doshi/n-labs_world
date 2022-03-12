@@ -5,7 +5,7 @@ import Footer from "./Footer";
 
 export const DataContext = createContext();
 
-function AppLayout({ children }) {
+function AppLayout({ children = <></> }) {
   const [isVariant, setVariant] = useState(false);
   const [activeIndex, setActiveIndex] = useState(0);
   const [isLoading, setLoading] = useState(true);
@@ -32,7 +32,13 @@ function AppLayout({ children }) {
       {bgList.map((item, index) => {
         let top = index * 550;
         let odd = (index + 1) % 2 != 0;
-        return <SvgLogo top={top} side={odd ? "right" : "left"} />;
+        return (
+          <SvgLogo
+            key={"bg-logos-" + index}
+            top={top}
+            side={odd ? "right" : "left"}
+          />
+        );
       })}
     </DataContext.Provider>
   );
