@@ -1,6 +1,7 @@
 import React from "react";
 import "./style.scss";
 import FooterForm from "./Form";
+import SvgRightArrow from "./right-arrow.svg";
 
 function Footer() {
   return (
@@ -91,7 +92,7 @@ function LeftSideContent() {
                 <div className="vspacer4" />
               </div>
               <a href="/products">
-                BROWSE CATEGORY <i className="fa fa-angle-right" />
+                BROWSE CATEGORY <img src={SvgRightArrow} />
               </a>
             </div>
           </div>

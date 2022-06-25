@@ -15,7 +15,11 @@ function CategoryPage() {
   const [categoryList, setCategoryList] = useState([]);
   const [keywords, setKeywords] = useState([]);
 
-  useEffect(async () => {
+  useEffect(() => {
+    getDataFromApi();
+  }, []);
+
+  const getDataFromApi = async () => {
     setActiveIndex(1);
     setVariant(false);
     let api = "/database/category.json";
@@ -40,7 +44,7 @@ function CategoryPage() {
     });
 
     setLoading(false);
-  }, []);
+  };
 
   return (
     <div className="category_page">

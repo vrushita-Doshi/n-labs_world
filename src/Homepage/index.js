@@ -32,7 +32,7 @@ function Home() {
       <WhyNLabs />
       <EnjoySound />
       <LatestProduct />
-      <VideoGallery />
+      {/* <VideoGallery /> */}
       <BrowseCategory />
     </div>
   );

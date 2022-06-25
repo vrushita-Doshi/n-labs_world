@@ -54,7 +54,7 @@ function MySlideShow() {
                 <div className="vspacer4" />
                 <div className="align-center">
                   <a href={redirect}>
-                    <h5 class="label-container">
+                    <h5 className="label-container">
                       KNOW MORE <SvgArrowRight />
                     </h5>
                   </a>

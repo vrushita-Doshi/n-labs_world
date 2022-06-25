@@ -8,7 +8,11 @@ function DownloadsPage() {
   const { setLoading, setVariant, setActiveIndex } = useContext(DataContext);
   const [downloadList, setDownloadList] = useState(null);
 
-  useEffect(async () => {
+  useEffect(() => {
+    getDataFromApi();
+  }, []);
+
+  const getDataFromApi = async () => {
     let res = await fetch("/database/downloads.json", {
       method: "GET",
     });
@@ -17,7 +21,7 @@ function DownloadsPage() {
     setLoading(false);
     setVariant(true);
     setActiveIndex(2);
-  }, []);
+  };
 
   if (downloadList == null) return null;
 

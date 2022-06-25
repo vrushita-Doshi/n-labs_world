@@ -158,10 +158,16 @@
       min-width: unset;
       grid-template-columns: 180px 2px;
       align-items: flex-start;
-      i {
+
+      &:hover .right-arrow {
+        fill: black;
+      }
+
+      .right-arrow {
         margin-left: -5px;
         margin-top: -3px;
         font-size: 18px;
+        fill: white;
       }
     }
   }

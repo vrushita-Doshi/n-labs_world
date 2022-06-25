@@ -4,13 +4,17 @@ import "./style.scss";
 function LatestProduct() {
   const [productList, setProductList] = useState([]);
 
-  useEffect(async () => {
+  useEffect(() => {
+    getDataFromApi();
+  }, []);
+
+  const getDataFromApi = async () => {
     let res = await fetch("/database/latest_products.json", {
       method: "GET",
     });
     let data = await res.json();
     setProductList(data.data);
-  }, []);
+  };
 
   return (
     <div className="latest_product_container main-margin ">

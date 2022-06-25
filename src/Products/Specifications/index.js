@@ -10,22 +10,24 @@ function Specifications() {
   const [folderLocation, setFolderLocation] = useState(null);
   const [productData, setProductData] = useState(null);
 
-  useEffect(async () => {
+  useEffect(() => {
+    getDataFromApi();
+  }, []);
+
+  const getDataFromApi = async () => {
     setVariant(true);
     setActiveIndex(1);
     let url = `/database/media/categories/${category.replaceAll(
       "+",
       " "
     )}/specs/${String(modalNo).toUpperCase().replaceAll("+", " ")}.json`;
-    console.log("url: ", url);
     let res = await fetch(url, { method: "GET" });
     let data = await res.json();
     let productData = data.data;
-    console.log("data: ", productData);
     setProductData(data.data);
     setFolderLocation(productData["folder_location"]);
     setLoading(false);
-  }, []);
+  };
 
   if (!productData) return null;
 

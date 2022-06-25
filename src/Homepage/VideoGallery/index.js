@@ -4,13 +4,17 @@ import "./style.scss";
 
 function VideoGallery() {
   const [videoList, setVideoList] = useState([]);
-  useEffect(async () => {
+  useEffect(() => {
+    getDataFromApi();
+  }, []);
+
+  const getDataFromApi = async () => {
     let res = await fetch("/database/video_gallery.json", {
       method: "GET",
     });
     let data = await res.json();
     setVideoList(data["data"]);
-  }, []);
+  };
 
   const slideCount = window.innerWidth <= 768 ? 1 : 2;
 
