@@ -2,6 +2,7 @@ import { Helmet } from "react-helmet";
 import { useContext, useEffect, useState } from "react";
 import { DataContext } from "../AppLayout";
 import imgDownloads from "./download_img.jpeg";
+import svgDownloads from "./download.svg";
 import "./style.scss";
 
 function DownloadsPage() {
@@ -49,7 +50,7 @@ function DownloadsPage() {
             return (
               <div key={"download_link_" + index}>
                 <a target="__blank" href={url}>
-                  <i className="fa fa-download" />
+                  <img src={svgDownloads} />
                   &nbsp;&nbsp;{title}
                 </a>
               </div>

@@ -1,5 +1,6 @@
 import "./style.scss";
 import imgProduct from "./product.png";
+import svgRightArrow from "./right-arrow.svg";
 
 export default function EnjoySound() {
   return (
@@ -21,8 +22,11 @@ export default function EnjoySound() {
               wireless microphones, best.{" "}
             </p>
             <div className="vspacer3" />
-            <a href="https://rb.gy/hinkmz">
-              DOWNLOAD CATALOGUE <i className="fa fa-angle-right" />
+            <a
+              target="_blank"
+              href="https://drive.google.com/file/d/1ljTdZQnBY7PiBjmuNvDPoCcCrxi9ByzQ/view"
+            >
+              DOWNLOAD CATALOGUE <img src={svgRightArrow} />
             </a>
           </div>
 
