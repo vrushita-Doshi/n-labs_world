@@ -1,0 +1,90 @@
+{
+  "data": {
+    "title": "X3.5D 2000 WATT AMPLIFIER",
+    "folder_location": "/database/media/categories/amplifiers/",
+    "images": ["X3.5D.png"],
+    "features_top": [
+      { "label": "H+", "value": "CLASS" },
+      { "label": "ZERO CLIP", "value": "TECHNOLOGY" },
+      { "label": "SMT", "value": "CIRCUIT" },
+      { "label": "5 YEAR", "value": "WARRANTY" },
+      { "label": "BIS", "value": "CERTIFIED" },
+      { "label": "4", "value": "FANS" },
+      { "label": "DSP", "value": "ON-BOARD" }
+    ],
+    "features_bottom": [
+      { "label": "Digitel class H+ TECHNOLOGY" },
+      { "label": "INBUILT DSP 32BIT 96 KHZ AD/DA PROCESSING" },
+      { "label": "PARAMETRIC & GRAPHIC EQ ON INPUT & OUTPUT PER CHANNEL" },
+      { "label": "HIGH & LOW SHELF" },
+      {
+        "label": "INBUILT 2 SEPARATE XOVERS WORKING IN 12/18/24/48 DB OCTAVE BW/LR/BS"
+      },
+      { "label": "HIGHEST QUALITY LIMITER & COMPRESSOR" },
+      { "label": "INPUT AND OUTPUT DELAY" },
+      { "label": "SEPARATE GAIN CONTROL ON INPUT AND OUTPUT." },
+      {
+        "label": "30 PRESETS AND CUSTOMISABLE FRONT DISPLAY WITH FULL CONTROL"
+      },
+      { "label": "USB CONNECTIVITY WITH USER FRIENDLY SOFTWARE" },
+      { "label": "INBUILT PINK NOISE/SINEWAVE GENERATOR" },
+      { "label": "PLUS ALL THE FEATURES OF X5 & X7 AMPLIFIER" }
+    ],
+    "specifications": [
+      { "label": "8 Ω POWER OUTPUT *", "value": "2 X 1000 W" },
+      { "label": "4 Ω POWER OUTPUT *", "value": "2 X 1600 W" },
+      { "label": "2 Ω POWER OUTPUT *", "value": "2 X 2000 W" },
+      { "label": "8 Ω POWER OUTPUT PEAK*", "value": "2 X 1250 W" },
+      { "label": "4 Ω POWER OUTPUT PEAK *", "value": "2 X 1750 W" },
+      { "label": "CLASS", "value": "H+" },
+      { "label": "8 Ω BRIDGE *", "value": "2000 W " },
+      { "label": "4 Ω BRIDGE *", "value": "3000 W" },
+      { "label": "FREQUENCY RESPONSE", "value": "+/- 0.1DB 20HZ – 20KHZ" },
+      { "label": "THD", "value": "<0.01 DB @ 8Ω 1 KHZ" },
+      { "label": "SN RATIO", "value": "106 DB" },
+      { "label": "SLEW RATE", "value": "60V / US" },
+      { "label": "Damping Factor", "value": ">2000" },
+      { "label": "Crosstalk", "value": "<-70 DB" },
+      { "label": "TOTAL FANS", "value": "4" },
+      { "label": "Input Impidance", "value": "10K / 20K" },
+      { "label": "Input Sensitivity", "value": "0.775V / 1.0V / 1.4V" },
+      { "label": "PEAK OUTPUT VOLTAGE", "value": "90 V " },
+      { "label": "Working voltage", "value": "190V – 263 V 50/60 HZ" },
+      { "label": "Net weight", "value": "29 KG" }
+    ],
+    "ideal_for": [
+      {
+        "label": "SUBWOOFERS",
+        "value": "HUGE POWER OUTPUT GIVE EXCEPTIONALLY POWERFULL BASS"
+      },
+      { "label": "LINE ARRAYS", "value": "CRISP AND CEAR SOUND" },
+      { "label": "PREMIUM HIGHPOWER TRANSDUCERS", "value": "LOWEST DISTORTION" }
+    ],
+    "applications": [
+      {
+        "label": "LIVE SOUND",
+        "value": "WORK HORSE TO PERFORME IN EXTREEM CONDITIONS"
+      },
+      {
+        "label": "ROAD SHOWS",
+        "value": "ROBUST CONSTRUCTION MADE FOR ROAD SHOWS"
+      },
+      {
+        "label": "PORTABLE AUDIO",
+        "value": "EASY TO TRANSPORT DUE TO LIGHT WEIGHT"
+      },
+      {
+        "label": "INSTALLATIONS",
+        "value": "4 SIDE MOUNTING MAKES IT IDEAL TOBE INSTALLED IN RACKS"
+      },
+      {
+        "label": "CENIMA",
+        "value": "EASY TO CONFIGURE IN ALL YOUR EXISITING CONFIGIRATIONS"
+      }
+    ],
+    "peak_power": [
+      { "label": "8 OHMS", "value": "2 X 1250 W" },
+      { "label": "4 OHMS", "value": "2 X 1750 W" }
+    ]
+  }
+}
