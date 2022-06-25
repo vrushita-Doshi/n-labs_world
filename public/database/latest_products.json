@@ -1,22 +1,28 @@
 {
-    "data": [
-        {
-            "banner": "/database/media/categories/amplifiers/X1.png",
-            "title": "X1",
-            "subtitle": "Subwoofer Amplifier",
-            "link": "/products/amplifiers/X1"
-        },
-        {
-            "banner": "/database/media/categories/line array/V12.jpeg",
-            "title": "V12",
-            "subtitle": "Premium Line Array",
-            "link": "/products/line+array/V12"
-        },
-        {
-            "banner": "/database/media/categories/microphones/U1_4 ch.png",
-            "title": "U1",
-            "subtitle": "UHF Microphone",
-            "link": "/products/Microphones/u1+4ch"
-        }
-    ]
+  "data": [
+    {
+      "banner": "/database/media/categories/amplifiers/X6.png",
+      "title": "X6",
+      "subtitle": "6000 WATT 4-Channel Amplifier",
+      "link": "/products/amplifiers/X6"
+    },
+    {
+      "banner": "/database/media/categories/line array/TRX12 Front.png",
+      "title": "T-rX 12",
+      "subtitle": "High SPL Line Array",
+      "link": "/products/line+array/TRX12"
+    },
+    {
+      "banner": "/database/media/categories/line array/V12.jpeg",
+      "title": "V12",
+      "subtitle": "Premium Line Array",
+      "link": "/products/line+array/V12"
+    },
+    {
+      "banner": "/database/media/categories/microphones/U1_4 ch.png",
+      "title": "U1",
+      "subtitle": "UHF Microphone",
+      "link": "/products/Microphones/u1+4ch"
+    }
+  ]
 }

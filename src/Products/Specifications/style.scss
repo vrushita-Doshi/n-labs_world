@@ -1,116 +1,124 @@
 .specifications-page {
+  //   padding-top: var(--spacing3);
 
-    .fix_value {
-        text-transform: uppercase;
+  .breadcrumbs {
+    text-align: right;
+    padding-bottom: var(--spacing4);
+    a {
+      font-size: var(--fsize7);
+    }
+  }
+
+  .fix_value {
+    text-transform: uppercase;
+  }
+
+  @media only screen and (max-width: 768px) {
+    .mobile-spacer {
+      display: block !important;
+    }
+    .fix-align-center {
+      text-align: center;
+    }
+
+    .fix-mobile-peak-power > div:last-child {
+      padding-bottom: 0 !important;
+    }
+
+    .fix-mobile-peak-power > div {
+      padding-bottom: var(--spacing4);
+    }
+  }
+
+  .mobile-spacer {
+    display: none;
+  }
+
+  .specs {
+    h3 {
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    .specTable {
+      display: grid;
+      grid-template-rows: repeat(10, 1fr);
+      grid-column-gap: calc(var(--spacing4) * 2);
+      grid-row-gap: var(--spacing3);
+      grid-auto-flow: column;
+
+      @media only screen and (max-width: 768px) {
+        display: block;
+      }
+
+      .info {
+        text-align: right;
+        font-size: var(--fsize5);
+        font-weight: 500;
+      }
+    }
+  }
+
+  .ideal_for {
+    h3 {
+      text-align: center;
     }
 
     @media only screen and (max-width: 768px) {
-        .mobile-spacer {
-            display: block !important;
+      .col3 {
+        & > div {
+          padding-bottom: var(--spacing4);
         }
-        .fix-align-center {
-            text-align: center;
-        }
-
-        .fix-mobile-peak-power > div:last-child{
-            padding-bottom: 0 !important;
-        }
-
-        .fix-mobile-peak-power > div{
-            padding-bottom: var(--spacing4);
-        }    
-
+      }
     }
 
-    .mobile-spacer {
-        display: none;
+    .fixWithGrid {
+      grid-gap: var(--spacing4);
+      align-items: flex-start;
+    }
+  }
+
+  .features {
+    h3 {
+      text-align: center;
     }
 
-    .specs {
-        h3 {
-            text-align: center;
-            text-transform: uppercase;
-        }
+    ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
 
-        .specTable {
-            display: grid;
-            grid-template-rows: repeat(10, 1fr);
-            grid-column-gap: calc(var(--spacing4) * 2);
-            grid-row-gap: var(--spacing3);
-            grid-auto-flow: column;
+      li:last-child {
+        border-bottom: 0 !important;
+      }
 
-            @media only screen and (max-width: 768px) {
-                display: block;
-            }
+      li {
+        text-transform: capitalize;
+        padding: var(--spacing3) var(--spacing2);
+        border-bottom: 1px solid black;
+      }
+    }
+  }
 
-            .info {
-                text-align: right;
-                font-size: var(--fsize5);
-                font-weight: 500;
-            }
-        }
+  .details {
+    text-align: center;
+
+    & .info {
+      // text-align: right;
+      font-weight: 400 !important;
+    }
+  }
+
+  .slider {
+    width: 400px;
+
+    img {
+      width: 100%;
     }
 
-    .ideal_for {
-        h3 {
-            text-align: center;
-        }
-
-        @media only screen and (max-width: 768px) {
-            .col3 {
-                & > div {
-                    padding-bottom: var(--spacing4);
-                }
-            }
-        }
-
-        .fixWithGrid {
-            grid-gap: var(--spacing4);
-            align-items: flex-start;
-        }
+    .indicators {
+      margin: 0;
+      padding: 0;
     }
-
-    .features {
-        h3 {
-            text-align: center;
-        }
-
-        ul {
-            margin: 0;
-            padding: 0;
-            list-style: none;
-
-            li:last-child {
-                border-bottom: 0 !important;
-            }
-
-            li {
-                text-transform: capitalize;
-                padding: var(--spacing3) var(--spacing2);
-                border-bottom: 1px solid black;
-            }
-        }
-    }
-
-    .details {
-        text-align: center;
-
-        & .info {
-            // text-align: right;
-            font-weight: 400 !important;
-        }
-    }
-
-    .slider {
-        width: 400px;
-
-        img {
-            width: 100%;
-        }
-
-        .indicators {
-            margin: 0;
-            padding: 0;
-        }
-    }
+  }
 }

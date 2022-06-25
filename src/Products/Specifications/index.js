@@ -53,6 +53,25 @@ function Specifications() {
     pickPowerCol = `repeat(${peak_power.length}, 1fr)`;
   }
 
+  const breadcrumbLinks = [
+    {
+      title: "home",
+      link: "/",
+    },
+    {
+      title: "products",
+      link: "/products",
+    },
+    {
+      title: category,
+      link: "/products/" + category,
+    },
+    {
+      title: modalNo,
+      lastLink: true,
+    },
+  ];
+
   let mainWidth = window.innerWidth;
   let sliderWidth = mainWidth > 768 ? mainWidth / 2 - 80 : `${mainWidth - 60}`;
 
@@ -74,6 +93,15 @@ function Specifications() {
           }
         />
       </Helmet>
+      {/* <div class="breadcrumbs">
+        {breadcrumbLinks.map(({ title, link, lastLink }) => {
+          return (
+            <>
+              <a href={link}>{title}</a> {!lastLink && <span> / </span>}
+            </>
+          );
+        })}
+      </div> */}
       <div className="fixWithGrid col2" style={{ alignItems: "flex-start" }}>
         <div>
           <h1 className="fix-align-center">{productData["title"]}</h1>
