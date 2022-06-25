@@ -9,7 +9,6 @@ const Home = lazy(() => import("./Homepage"));
 const Downloads = lazy(() => import("./Downloads"));
 const KnowUs = lazy(() => import("./KnowUs"));
 const ProcessData = lazy(() => import("./ProcessData"));
-const PageNotFound = lazy(() => import("./404"));
 
 function App() {
   return (
@@ -28,7 +27,6 @@ function App() {
             <Route exact path="/products/:category" element={<Category />} />
             <Route exact path="/products" element={<Products />} />
             <Route exact path="/" element={<Home />} />
-            <Route path={"*"} element={<PageNotFound />} />
           </Routes>
         </Suspense>
       </AppLayout>
