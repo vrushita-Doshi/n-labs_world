@@ -33,8 +33,13 @@
           "banner": "A5000.png"
         },
         {
+          "title": "X3.5D",
+          "sub_title": "New Modal",
+          "banner": "X3.5D.png"
+        },
+        {
           "title": "X1",
-          "sub_title": "5000 watt amplifier",
+          "sub_title": "11000 watt amplifier",
           "banner": "X1.png"
         },
         {
@@ -187,7 +192,7 @@
         {
           "title": "V12",
           "sub_title": "1000 Watt Line Array",
-          "banner": "V12.jpeg"
+          "banner": "V12.png"
         },
         {
           "title": "XLA102",
