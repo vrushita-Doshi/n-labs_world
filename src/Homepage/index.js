@@ -7,7 +7,6 @@ const MySlideShow = lazy(() => import("./SlideShow"));
 const EnjoySound = lazy(() => import("./EnjoySound"));
 const LatestProduct = lazy(() => import("./LatestProduct"));
 const BrowseCategory = lazy(() => import("./BrowseCategory"));
-const VideoGallery = lazy(() => import("./VideoGallery"));
 
 function Home() {
   const { setLoading } = useContext(DataContext);
@@ -35,7 +34,6 @@ function Home() {
       <WhyNLabs />
       <EnjoySound />
       <LatestProduct />
-      {/* <VideoGallery /> */}
       <BrowseCategory />
     </div>
   );

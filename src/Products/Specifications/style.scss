@@ -1,6 +1,20 @@
 .specifications-page {
   //   padding-top: var(--spacing3);
 
+  @media only screen and (max-width: 425px) {
+    h3 {
+      font-size: var(--fsize4) !important;
+    }
+
+    h2 {
+      font-size: var(--fsize3) !important;
+    }
+
+    h1 {
+      font-size: var(--fsize3) !important;
+    }
+  }
+
   .breadcrumbs {
     text-align: right;
     padding-bottom: var(--spacing4);
@@ -11,6 +25,12 @@
 
   .fix_value {
     text-transform: uppercase;
+  }
+
+  @media only screen and (max-width: 425px) {
+    .slider {
+      width: 100% !important;
+    }
   }
 
   @media only screen and (max-width: 768px) {

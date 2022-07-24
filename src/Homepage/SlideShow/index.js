@@ -9,7 +9,7 @@ import img4 from "../../Media/slider/4.jpg";
 import img5 from "../../Media/slider/5.jpg";
 
 function MySlideShow() {
-  const [slideImages, setSlideImage] = useState([
+  const [slideImages] = useState([
     {
       url: img1,
       title: "Get high fidelity<br />sound and Next generation audio",
@@ -38,7 +38,7 @@ function MySlideShow() {
   ]);
   const sliderSettings = {
     indicators: true,
-    autoplay: true,
+    autoplay: false,
     arrows: false,
   };
 
