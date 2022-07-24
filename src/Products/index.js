@@ -11,13 +11,13 @@ import imgArray from "../Homepage/BrowseCategory/images/4.png";
 import imgSpeakers from "../Homepage/BrowseCategory/images/5.png";
 import imgMics from "../Homepage/BrowseCategory/images/6.png";
 
-const MySlideShow = lazy(() => import("../Homepage/SlideShow"));
+// const MySlideShow = lazy(() => import("../Homepage/SlideShow"));
 
 function Product() {
   const navigate = useNavigate();
   const { setLoading, setActiveIndex, setVariant } = useContext(DataContext);
   const url = "/products";
-  const [categoryList, setCategoryList] = useState([
+  const [categoryList] = useState([
     { title: "Amplifiers", banner: imgAmp, loc: url + "/amplifiers" },
     { title: "Microphones", banner: imgMics, loc: url + "/microphones" },
     {
@@ -40,6 +40,7 @@ function Product() {
     <>
       {/* <MySlideShow /> */}
       <Helmet>
+        <title>Products | N-Labs</title>
         <meta
           name="keywords"
           content="product, category, amplifiers, microphones, speakers and hfs, line array, cabinets, sub, woofers"

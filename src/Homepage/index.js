@@ -19,6 +19,9 @@ function Home() {
   return (
     <div>
       <Helmet>
+        <title>
+          Public Address (PA) System Manufacturers In India | N Labs
+        </title>
         <meta
           name="keywords"
           content="homepage, contact, address, social, media, amplifiers, latest, products, videos, youtube, team, support, service"

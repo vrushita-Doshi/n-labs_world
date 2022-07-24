@@ -16,6 +16,7 @@ function KnowUs() {
   return (
     <div className="know-us-page">
       <Helmet>
+        <title>Know Us | N-Labs</title>
         <meta
           name="keywords"
           content="history, know, about, us, our, vision, profile, company, past, hv"

@@ -2,13 +2,23 @@ import { Helmet } from "react-helmet";
 import { useEffect, useState, useContext } from "react";
 import { useParams } from "react-router-dom";
 import { DataContext } from "../../AppLayout";
+import CapitalFirstLetter from "../../utils/capitalFirst";
 import "./style.scss";
 
-function Specifications() {
+const Specifications = () => {
   const { setVariant, setActiveIndex, setLoading } = useContext(DataContext);
   const { category, modalNo } = useParams();
   const [folderLocation, setFolderLocation] = useState(null);
-  const [productData, setProductData] = useState(null);
+  const [productData, setProductData] = useState({
+    images: null,
+    ideal_for: null,
+    peak_power: [],
+    power_title: null,
+    features_top: [],
+    applications: [],
+    specifications: [],
+    features_bottom: [],
+  });
 
   useEffect(() => {
     getDataFromApi();
@@ -28,8 +38,6 @@ function Specifications() {
     setFolderLocation(productData["folder_location"]);
     setLoading(false);
   };
-
-  if (!productData) return null;
 
   let {
     images,
@@ -53,24 +61,24 @@ function Specifications() {
     pickPowerCol = `repeat(${peak_power.length}, 1fr)`;
   }
 
-  const breadcrumbLinks = [
-    {
-      title: "home",
-      link: "/",
-    },
-    {
-      title: "products",
-      link: "/products",
-    },
-    {
-      title: category,
-      link: "/products/" + category,
-    },
-    {
-      title: modalNo,
-      lastLink: true,
-    },
-  ];
+  // const breadcrumbLinks = [
+  //   {
+  //     title: "home",
+  //     link: "/",
+  //   },
+  //   {
+  //     title: "products",
+  //     link: "/products",
+  //   },
+  //   {
+  //     title: category,
+  //     link: "/products/" + category,
+  //   },
+  //   {
+  //     title: modalNo,
+  //     lastLink: true,
+  //   },
+  // ];
 
   let mainWidth = window.innerWidth;
   let sliderWidth = mainWidth > 768 ? mainWidth / 2 - 80 : `${mainWidth - 60}`;
@@ -78,9 +86,18 @@ function Specifications() {
   return (
     <div className="specifications-page container main-margin">
       <Helmet>
+        <title>
+          {CapitalFirstLetter(
+            modalNo.toUpperCase() + " " + category.replaceAll("+", " ")
+          )}
+        </title>
         <meta
           name="keywords"
-          content="n-labs,ohm, warranty, class,specifications, peak, rms, continues, power, features, ideal for, applications, 8,4,2"
+          content={
+            modalNo.toUpperCase() +
+            ", " +
+            "n-labs, ohm, warranty, class, specifications, peak, rms, continues, power, features, ideal for, applications, 8,4,2"
+          }
         />
         <meta
           name="description"
@@ -93,27 +110,21 @@ function Specifications() {
           }
         />
       </Helmet>
-      {/* <div class="breadcrumbs">
-        {breadcrumbLinks.map(({ title, link, lastLink }) => {
-          return (
-            <>
-              <a href={link}>{title}</a> {!lastLink && <span> / </span>}
-            </>
-          );
-        })}
-      </div> */}
+
       <div className="fixWithGrid col2" style={{ alignItems: "flex-start" }}>
         <div>
           <h1 className="fix-align-center">{productData["title"]}</h1>
           <div className="slider" style={{ width: sliderWidth }}>
-            <div>
-              <a href={folderLocation + images[0]} target="_blank">
-                <img
-                  alt={"n-labs " + productData["title"]}
-                  src={folderLocation + images[0]}
-                />
-              </a>
-            </div>
+            {images && (
+              <div>
+                <a href={folderLocation + images[0]} target="_blank">
+                  <img
+                    alt={"n-labs " + productData["title"]}
+                    src={folderLocation + images[0]}
+                  />
+                </a>
+              </div>
+            )}
           </div>
         </div>
 
@@ -184,7 +195,7 @@ function Specifications() {
               style={{ gridTemplateRows: specTableRow }}
             >
               {specifications &&
-                specifications.map(({ label, value }, index) => {
+                specifications?.map(({ label, value }, index) => {
                   return (
                     <div key={"specs_" + index} className="fixWithFlex">
                       <div style={{ flexGrow: 1 }}>{label}</div>
@@ -275,6 +286,6 @@ function Specifications() {
       )}
     </div>
   );
-}
+};
 
 export default Specifications;

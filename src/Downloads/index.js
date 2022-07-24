@@ -29,6 +29,7 @@ function DownloadsPage() {
   return (
     <div className="page-downloads">
       <Helmet>
+        <title>Downloads | N-Labs</title>
         <meta
           name="keywords"
           content="downloads, product brochure, catalogues, links"

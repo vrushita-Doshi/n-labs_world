@@ -2,6 +2,7 @@ import { Helmet } from "react-helmet";
 import { useEffect, useState, useContext } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import { DataContext } from "../../AppLayout";
+import CapitalFirstLatter from "../../utils/capitalFirst";
 import "./style.scss";
 
 function CategoryPage() {
@@ -49,6 +50,9 @@ function CategoryPage() {
   return (
     <div className="category_page">
       <Helmet>
+        <title>
+          {CapitalFirstLatter(categoryName.replaceAll("+", " "))} | N-Labs
+        </title>
         <meta name="keywords" content={"N-Labs, " + keywords.join(", ")} />
         <meta
           name="description"
