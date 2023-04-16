@@ -8,6 +8,11 @@
       "category_name": "amplifiers",
       "data": [
         {
+          "title": "XT701",
+          "sub_title": "5000 watt amplifier",
+          "banner": "XT701.png"
+        },
+        {
           "title": "CA30",
           "sub_title": "6500 watt amplifier",
           "banner": "CA30.png"
