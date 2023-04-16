@@ -1,15 +1,16 @@
 import { Helmet } from "react-helmet";
-import { lazy, useState, useContext, useEffect } from "react";
+import { useState, useContext, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { DataContext } from "../AppLayout";
 import "./style.scss";
 
 import imgCabinets from "../Homepage/BrowseCategory/images/1.png";
 import imgAmp from "../Homepage/BrowseCategory/images/2.png";
-import imgSubWoofers from "../Homepage/BrowseCategory/images/3.png";
+// import imgSubWoofers from "../Homepage/BrowseCategory/images/3.png";
 import imgArray from "../Homepage/BrowseCategory/images/4.png";
 import imgSpeakers from "../Homepage/BrowseCategory/images/5.png";
 import imgMics from "../Homepage/BrowseCategory/images/6.png";
+import imgMixer from "../Homepage/BrowseCategory/images/7.png";
 
 // const MySlideShow = lazy(() => import("../Homepage/SlideShow"));
 
@@ -27,7 +28,12 @@ function Product() {
     },
     { title: "Line array", banner: imgArray, loc: url + "/line+array" },
     { title: "Cabinets", banner: imgCabinets, loc: url + "/cabinets" },
-    { title: "Mixers", banner: imgCabinets, loc: url + "/mixers+&+processors" },
+    // { title: "Woofers", banner: imgSubWoofers, loc: url + "/sub+woofers" },
+    {
+      title: "Mixers & Processors",
+      banner: imgMixer,
+      loc: url + "/mixers+&+processors",
+    },
   ]);
 
   useEffect(() => {

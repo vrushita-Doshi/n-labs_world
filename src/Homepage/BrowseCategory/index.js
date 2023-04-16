@@ -5,6 +5,7 @@ import img3 from "./images/3.png";
 import img4 from "./images/4.png";
 import img5 from "./images/5.png";
 import img6 from "./images/6.png";
+import img7 from "./images/7.png";
 
 export default function BrowseCategory() {
   return (
@@ -57,7 +58,7 @@ export default function BrowseCategory() {
           <div
             onClick={() => (window.location = "/products/mixers+&+processors")}
           >
-            <img src={img6} alt={"mixers"} />
+            <img src={img7} alt={"mixers"} />
             <h4>Mixers &amp; Processors</h4>
           </div>
         </div>
