@@ -2,7 +2,7 @@
   "data": {
     "title": "i9 MICROPHONE",
     "folder_location": "/database/media/categories/microphones/",
-    "images": ["I9.png"],
+    "images": ["I9.png", "I9_2.png"],
     "features_top": [
       { "label": "CARIOID", "value": "POLAR PATTERN" },
       { "label": "50HZ - 18 KHZ", "value": "FREQ. RESP" },
