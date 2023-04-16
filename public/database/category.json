@@ -209,6 +209,11 @@
       "category_name": "Microphones",
       "data": [
         {
+          "title": "i4",
+          "sub_title": "WIRED MICROPHONE",
+          "banner": "I4.png"
+        },
+        {
           "title": "i3",
           "sub_title": "WIRED MICROPHONE",
           "banner": "I3.png"
