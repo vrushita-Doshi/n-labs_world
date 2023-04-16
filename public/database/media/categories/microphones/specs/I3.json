@@ -1,0 +1,45 @@
+{
+  "data": {
+    "title": "i3 MICROPHONE",
+    "folder_location": "/database/media/categories/microphones/",
+    "images": ["I3.png"],
+    "features_top": [
+      { "label": "CARDIOID", "value": "POLAR PATTERN" },
+      { "label": "50HZ - 20 KHZ", "value": "FREQ. RESP" },
+      { "label": "ZINK", "value": "BODY" },
+      { "label": "2 YEAR", "value": "WARRANTY" },
+      { "label": "BALANCED", "value": "CIRCUIT TYPE" },
+      { "label": "UNIQUE", "value": "MOUNTING" },
+      { "label": "DYNAMIC", "value": "CAPSULE TYPE" }
+    ],
+    "features_bottom": [
+      { "label": "easy to use" },
+      { "label": "IDEAL FOR INSTUMENTS" },
+      { "label": "High Quality Capsule for Zero Feedback TECH." },
+      { "label": "2 YEAR LIMITED WARRENTY" }
+    ],
+    "ideal_for": [
+      {
+        "label": "HOUSE OF WORSHIP",
+        "value": "CAPTURES MINUTE VOICES OF EACH AND EVERY INSTRUMENTS"
+      },
+      { "label": "DRUMS", "value": "IDEAL FOR DRUMS" },
+      { "label": "PRO", "value": "LOVED BY ALL MUSICIANS & ARTISTS" }
+    ],
+    "#specifications": [],
+    "applications": [
+      { "label": "LIVE SOUND", "value": "CLEAN AND CLEAR SOUND" },
+      { "label": "PORTABLE AUDIO", "value": "ALL ENVROMENT FRIENDLY" },
+      { "label": "INSTALLATIONS", "value": "IDEAL FOR MULTIPLE USEAGES" }
+    ],
+    "#power_title": "VARIANTS",
+    "#peak_power": [
+      {
+        "label": "DUAL CHANNEL + 2 RECEIVER"
+      },
+      {
+        "label": "DUAL CHANNEL + 4 RECEIVER"
+      }
+    ]
+  }
+}
