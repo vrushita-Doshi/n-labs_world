@@ -8,33 +8,38 @@
       "category_name": "amplifiers",
       "data": [
         {
+          "title": "CA12",
+          "sub_title": "2000 watt amplifier",
+          "banner": "CA12.png"
+        },
+        {
           "title": "CA20",
-          "sub_title": "New Modal",
+          "sub_title": "6500 watt amplifier",
           "banner": "CA20.png"
         },
         {
           "title": "CA18",
-          "sub_title": "New Modal",
+          "sub_title": "5000 watt amplifier",
           "banner": "CA18.png"
         },
         {
           "title": "A9000",
-          "sub_title": "New Modal",
+          "sub_title": "9000 watt amplifier",
           "banner": "A9000.png"
         },
         {
           "title": "A7000",
-          "sub_title": "New Modal",
+          "sub_title": "7000 watt amplifier",
           "banner": "A7000.png"
         },
         {
           "title": "A5000",
-          "sub_title": "New Modal",
+          "sub_title": "5000 watt amplifier",
           "banner": "A5000.png"
         },
         {
           "title": "X3.5D",
-          "sub_title": "New Modal",
+          "sub_title": "2000 watt amplifier",
           "banner": "X3.5D.png"
         },
         {
