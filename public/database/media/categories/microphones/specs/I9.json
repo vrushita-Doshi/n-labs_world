@@ -1,0 +1,48 @@
+{
+  "data": {
+    "title": "i9 MICROPHONE",
+    "folder_location": "/database/media/categories/microphones/",
+    "images": ["I9.png"],
+    "features_top": [
+      { "label": "CARIOID", "value": "POLAR PATTERN" },
+      { "label": "50HZ - 18 KHZ", "value": "FREQ. RESP" },
+      { "label": "CASTED", "value": "BODY" },
+      { "label": "1 YEAR", "value": "WARRANTY" },
+      { "label": "BALANCED", "value": "CIRCUIT TYPE" },
+      { "label": "SOFT", "value": "SWITCH" },
+      { "label": "DYNAMIC", "value": "CAPSULE TYPE" }
+    ],
+    "features_bottom": [
+      { "label": "easy to use" },
+      { "label": "Unique no rust Coating" },
+      { "label": "High Quality Capsule for Zero Feedback TECH." },
+      { "label": "1 YEAR LIMITED WARRENTY" }
+    ],
+    "ideal_for": [
+      {
+        "label": "HOUSE OF WORSHIP",
+        "value": "CAPTURES MINUTE VOICES OF EACH AND EVERY INSTRUMENTS"
+      },
+      {
+        "label": "SPEECH",
+        "value": "FAIL SAFE OPRATIONS DURRING LARGE GATHERINGS"
+      },
+      { "label": "PRO", "value": "LOVED BY ALL MUSICIANS & ARTISTS" }
+    ],
+    "#specifications": [],
+    "applications": [
+      { "label": "LIVE SOUND", "value": "CLEAN AND CLEAR SOUND" },
+      { "label": "PORTABLE AUDIO", "value": "ALL ENVROMENT FRIENDLY" },
+      { "label": "INSTALLATIONS", "value": "IDEAL FOR MULTIPLE USEAGES" }
+    ],
+    "#power_title": "VARIANTS",
+    "#peak_power": [
+      {
+        "label": "DUAL CHANNEL + 2 RECEIVER"
+      },
+      {
+        "label": "DUAL CHANNEL + 4 RECEIVER"
+      }
+    ]
+  }
+}
