@@ -19,8 +19,14 @@ export default function EnjoySound() {
               sports events; whether you want to play music for all to swing it,
               or just make announcements, deliver speeches, offer felicitations
               or prayers, you need a superb and professional sound system with
-              wireless microphones, best.{" "}
+              wireless microphones, best.
             </p>
+            <p style={{ fontWeight: "bold", fontSize: 18 }}>
+              All of our major amplifiers are proudly made in India and
+              registered with the Bureau of Indian Standards (BIS) under
+              R-72006394.
+            </p>
+
             <div className="vspacer3" />
             <a
               target="_blank"
