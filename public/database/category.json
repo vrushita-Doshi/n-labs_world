@@ -8,6 +8,11 @@
       "category_name": "amplifiers",
       "data": [
         {
+          "title": "XT2201",
+          "sub_title": "8000 watt amplifier",
+          "banner": "XT2201.png"
+        },
+        {
           "title": "XT1801",
           "sub_title": "7000 watt amplifier",
           "banner": "XT1801.png"
