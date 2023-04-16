@@ -27,7 +27,6 @@ function Product() {
     },
     { title: "Line array", banner: imgArray, loc: url + "/line+array" },
     { title: "Cabinets", banner: imgCabinets, loc: url + "/cabinets" },
-    { title: "Sub-woofers", banner: imgSubWoofers, loc: url + "/sub+woofers" },
   ]);
 
   useEffect(() => {

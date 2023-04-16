@@ -35,11 +35,6 @@ export default function BrowseCategory() {
             </h4>
           </div>
 
-          <div onClick={() => (window.location = "/products/sub+woofers")}>
-            <img src={img3} alt={"sub woofers"} />
-            <h4>SUB-WOOFERS</h4>
-          </div>
-
           <div onClick={() => (window.location = "/products/line+array")}>
             <img src={img4} alt={"line array"} />
             <h4>LINE ARRAY</h4>
