@@ -9,7 +9,7 @@ function KnowUs() {
 
   useEffect(() => {
     setVariant(true);
-    setActiveIndex(3);
+    setActiveIndex(4);
     setLoading(false);
   }, []);
 

@@ -5,6 +5,7 @@ function Header({ isVariant = false, activeIndex = 0 }) {
     { title: "Home", url: "/" },
     { title: "Products", url: "/products" },
     { title: "Downloads", url: "/downloads" },
+    { title: "Support", url: "/support" },
     { title: "Know Us", url: "/about" },
   ];
 
