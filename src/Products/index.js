@@ -27,6 +27,7 @@ function Product() {
     },
     { title: "Line array", banner: imgArray, loc: url + "/line+array" },
     { title: "Cabinets", banner: imgCabinets, loc: url + "/cabinets" },
+    { title: "Mixers", banner: imgCabinets, loc: url + "/mixers+&+processors" },
   ]);
 
   useEffect(() => {

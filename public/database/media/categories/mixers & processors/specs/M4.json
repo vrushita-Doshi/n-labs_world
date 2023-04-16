@@ -1,0 +1,40 @@
+{
+  "data": {
+    "title": "M4 MIXER",
+    "folder_location": "/database/media/categories/mixers & processors/",
+    "images": ["M4.png"],
+    "features_top": [
+      { "label": "4 MIC", "value": "INPUTS" },
+      { "label": "99 FX", "value": "ONBOARD" },
+      { "label": "INBUILT", "value": "SOUNDCARD" },
+      { "label": "COMBO", "value": "XLR" },
+      { "label": "48V", "value": "PHONTOM POWER" },
+      { "label": "C-TYPE", "value": "POWER PORT" },
+      { "label": "USB", "value": "SUPPORT" }
+    ],
+    "features_bottom": [
+      { "label": "4 MIC & 2 LINE", "value": "INPUTS" },
+      { "label": " BLUETOOTH ", "value": "SUPPORTED" },
+      { "label": "USB / OTG / BLUETOOTH ", "value": "SUPPORTED" },
+      { "label": "GAIN CONTROL" },
+      { "label": "EQ CONTROL" },
+      { "label": "FX OBOARD" },
+      { "label": "BLUETOOTH SUPPORT" },
+      { "label": "OTG SUPPORT" },
+      { "label": "USB PLAYBACK" },
+      { "label": "USB RECORDING" },
+      { "label": "HEAD PHONE OUTPUT" },
+      { "label": "WORKS ON ANY ADAPTORS" },
+      { "label": "2 TRACK SOUND CARD INBUIT" },
+      { "label": "RCA INPIT FOR MOBILE DEVICES" },
+      { "label": "STEREO OUTPUT" },
+      { "label": "ADJUSTABLE AUDIO OUT FROM +60 TO -10 DB " },
+      { "label": "INPUT GAIN CONTROL FROM 0DB TO -60 DB" },
+      { "label": "SIGNAL & CLIP INDICATORS" }
+    ],
+    "#specifications": [],
+    "#applications": [],
+    "#power_title": "POWER OUTPUT",
+    "#peak_power": []
+  }
+}

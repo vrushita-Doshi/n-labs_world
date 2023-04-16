@@ -53,6 +53,13 @@ export default function BrowseCategory() {
             <img src={img6} alt={"microphones"} />
             <h4>MICROPHONES</h4>
           </div>
+
+          <div
+            onClick={() => (window.location = "/products/mixers+&+processors")}
+          >
+            <img src={img6} alt={"mixers"} />
+            <h4>Mixers &amp; Processors</h4>
+          </div>
         </div>
       </div>
     </div>
