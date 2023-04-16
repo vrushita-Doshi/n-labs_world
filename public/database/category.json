@@ -8,6 +8,11 @@
       "category_name": "amplifiers",
       "data": [
         {
+          "title": "CA30",
+          "sub_title": "6500 watt amplifier",
+          "banner": "CA30.png"
+        },
+        {
           "title": "CA12",
           "sub_title": "2000 watt amplifier",
           "banner": "CA12.png"
