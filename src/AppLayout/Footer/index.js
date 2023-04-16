@@ -25,26 +25,24 @@ function BottomContent() {
           <div>
             <h5>OUR ADDRESS</h5>
             <p>
-              {" "}
-              H V &amp; Co,
+              HEMONA ELECTRO ACOUSTICS PVT LTD
               <br />
-              Shop 1, <br />
-              In Front of Jain Balasharam,
+              RS 561 P1, PLOT NO. 4,
               <br />
-              Near Gandhi Statue,
+              TALGAJARDA,
               <br />
-              Mahuva - 364290,
+              MAHUVA HIGHWAY,
+              <br /> MAHUVA - 364290
               <br />
-              Gujarat, India <br />
             </p>
           </div>
 
           <div>
             <h5>OUR CONTACT</h5>
             <p>
-              +91-9898869933
-              <br />
               +91-9409767676
+              <br />
+              info@n-labs.co.in
             </p>
           </div>
 
