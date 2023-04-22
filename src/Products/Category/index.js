@@ -15,6 +15,8 @@ function CategoryPage() {
   const [categoryPhrase, setCategoryPhrase] = useState("");
   const [categoryList, setCategoryList] = useState([]);
   const [keywords, setKeywords] = useState([]);
+  const [filters, setFilters] = useState([]);
+  const [selectedFilter, setSelectedFilter] = useState("All");
 
   useEffect(() => {
     getDataFromApi();
@@ -35,6 +37,7 @@ function CategoryPage() {
         let keywords = item.data.map(({ title }) => {
           return title;
         });
+        setFilters(["All", ...(item["filter"] || [])]);
         setKeywords(keywords);
         setCategoryList(item["data"]);
         setCategoryPhrase(item["text"]);
@@ -71,33 +74,57 @@ function CategoryPage() {
         </div>
 
         <div className="container main-margin" style={{ paddingTop: 0 }}>
+          {filters.length > 1 && (
+            <div className="filter">
+              <div>Filter:</div>
+              {filters.map((name) => {
+                let isActive = name === selectedFilter;
+                return (
+                  <div
+                    key={"filter-item-" + name}
+                    onClick={() => setSelectedFilter(name)}
+                    className={isActive ? "filter-item active" : "filter-item"}
+                  >
+                    {name}
+                  </div>
+                );
+              })}
+            </div>
+          )}
           <div className="product-list">
-            {categoryList.map(({ banner, title, sub_title }, index) => {
-              let flag = index % 2 == 0;
-              let imgUrl = mediaFolder + banner;
-              let updated_title = String(title)
-                .replaceAll(" ", "+")
-                .toLowerCase();
-              let url = `/products/${category}/${updated_title}`;
+            {categoryList
+              .filter(({ filter }) => {
+                if (selectedFilter === "All") return true;
+                else {
+                  return filter === selectedFilter;
+                }
+              })
+              .map(({ banner, title, sub_title }, index) => {
+                let flag = index % 2 == 0;
+                let imgUrl = mediaFolder + banner;
+                let updated_title = String(title)
+                  .replaceAll(" ", "+")
+                  .toLowerCase();
+                let url = `/products/${category}/${updated_title}`;
 
-              return (
-                <div
-                  key={"category_" + index}
-                  className="fixWithGrid col2"
-                  onClick={() => navigate(url)}
-                >
-                  <div>
-                    <img alt={title} src={imgUrl} />
+                return (
+                  <div
+                    key={"category_" + index}
+                    className="fixWithGrid col2"
+                    onClick={() => navigate(url)}
+                  >
+                    <div>
+                      <img alt={title} src={imgUrl} />
+                    </div>
+                    <div className={flag ? "order-1" : ""}>
+                      <h1>{title}</h1>
+                      <h3 className="text-normal">{sub_title}</h3>
+                      <div className="vspacer3" />
+                      <button>Learn More</button>
+                    </div>
                   </div>
-                  <div className={flag ? "order-1" : ""}>
-                    <h1>{title}</h1>
-                    <h3 className="text-normal">{sub_title}</h3>
-                    <div className="vspacer3" />
-                    <button>Learn More</button>
-                  </div>
-                </div>
-              );
-            })}
+                );
+              })}
           </div>
         </div>
       </div>

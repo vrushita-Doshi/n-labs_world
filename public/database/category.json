@@ -6,116 +6,139 @@
       "banner": "banner.jpg",
       "media_folder": "/database/media/categories/amplifiers/",
       "category_name": "amplifiers",
+      "filter": ["CA Series", "XT Series", "A Series", "X Series"],
       "data": [
         {
           "title": "XT2201",
           "sub_title": "8000 watt amplifier",
-          "banner": "XT2201.png"
+          "banner": "XT2201.png",
+          "filter": "XT Series"
         },
         {
           "title": "XT1801",
           "sub_title": "7000 watt amplifier",
-          "banner": "XT1801.png"
+          "banner": "XT1801.png",
+          "filter": "XT Series"
         },
         {
           "title": "XT1601",
           "sub_title": "6500 watt amplifier",
-          "banner": "XT1601.png"
+          "banner": "XT1601.png",
+          "filter": "XT Series"
         },
         {
           "title": "XT1201",
           "sub_title": "6500 watt amplifier",
-          "banner": "XT1201.png"
+          "banner": "XT1201.png",
+          "filter": "XT Series"
         },
         {
           "title": "XT701",
           "sub_title": "5000 watt amplifier",
-          "banner": "XT701.png"
+          "banner": "XT701.png",
+          "filter": "XT Series"
         },
         {
           "title": "CA30",
           "sub_title": "6500 watt amplifier",
-          "banner": "CA30.png"
+          "banner": "CA30.png",
+          "filter": "CA Series"
         },
         {
           "title": "CA12",
           "sub_title": "2000 watt amplifier",
-          "banner": "CA12.png"
+          "banner": "CA12.png",
+          "filter": "CA Series"
         },
         {
           "title": "CA20",
           "sub_title": "6500 watt amplifier",
-          "banner": "CA20.png"
+          "banner": "CA20.png",
+          "filter": "CA Series"
         },
         {
           "title": "CA18",
           "sub_title": "5000 watt amplifier",
-          "banner": "CA18.png"
+          "banner": "CA18.png",
+          "filter": "CA Series"
         },
         {
           "title": "A9000",
           "sub_title": "9000 watt amplifier",
-          "banner": "A9000.png"
+          "banner": "A9000.png",
+          "filter": "A Series"
         },
         {
           "title": "A7000",
           "sub_title": "7000 watt amplifier",
-          "banner": "A7000.png"
+          "banner": "A7000.png",
+          "filter": "A Series"
         },
         {
           "title": "A5000",
           "sub_title": "5000 watt amplifier",
-          "banner": "A5000.png"
+          "banner": "A5000.png",
+          "filter": "A Series"
         },
         {
           "title": "X3.5D",
           "sub_title": "2000 watt amplifier",
-          "banner": "X3.5D.png"
+          "banner": "X3.5D.png",
+          "filter": "X Series"
         },
         {
           "title": "X1",
           "sub_title": "11000 watt amplifier",
-          "banner": "X1.png"
+          "banner": "X1.png",
+          "filter": "X Series"
         },
         {
           "title": "X6",
           "sub_title": "New Modal",
-          "banner": "X6.png"
+          "banner": "X6.png",
+          "filter": "X Series"
         },
         {
           "title": "X4",
           "sub_title": "New Modal",
-          "banner": "X6.png"
+          "banner": "X6.png",
+          "filter": "X Series"
         },
         {
           "title": "X2",
           "sub_title": "2000 watt amplifier",
-          "banner": "X2.png"
+          "banner": "X2.png",
+          "filter": "X Series"
         },
         {
           "title": "X3",
           "sub_title": "3000 watt amplifier",
-          "banner": "X3.png"
+          "banner": "X3.png",
+          "filter": "X Series"
         },
         {
           "title": "X5",
           "sub_title": "5000 watt amplifier",
-          "banner": "X5.png"
+          "banner": "X5.png",
+          "filter": "X Series"
         },
         {
           "title": "X5.5D",
           "sub_title": "5500 watt digital amplifier",
-          "banner": "X5.5D.png"
+          "banner": "X5.5D.png",
+          "filter": "X Series"
         },
         {
           "title": "X7",
           "sub_title": "7000 watt amplifier",
-          "banner": "X7.png"
+          "banner": "X7.png",
+          "filter": "X Series"
         },
         {
           "title": "X8D",
           "sub_title": "8000 watt digital amplifier",
-          "banner": "X8D.png"
+          "banner": "X8D.png",
+          "filter": "X Series"
         }
       ]
     },
