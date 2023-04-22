@@ -29,7 +29,7 @@ function Supports() {
       </Helmet>
       <div style={{ position: "relative" }}>
         <img alt={"support"} src={imgAboutUs} className="banner" />
-        <h2 className="makeToCenter">SUPPORT</h2>
+        <h3 className="makeToCenter">After Sales Service &amp; Support</h3>
       </div>
 
       <div className="container main-margin">
@@ -51,7 +51,7 @@ function Supports() {
           contact us for help at the below numbers!
         </p>
         <br />
-        <h5 className="fixHeading">Support Heads</h5>
+        <h5 className="fixHeading">24 X 7 Support Team</h5>
         <p>
           +91-87802 30960 (11 a.m. to 6 p.m.) <br />
           +91-87809 00547 (6 p.m. to 3 a.m.)

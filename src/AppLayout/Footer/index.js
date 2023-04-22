@@ -29,10 +29,9 @@ function BottomContent() {
               <br />
               RS 561 P1, PLOT NO. 4,
               <br />
-              TALGAJARDA,
+              TALGAJARDA - MAHUVA HIGHWAY,
               <br />
-              MAHUVA HIGHWAY,
-              <br /> MAHUVA - 364290
+              MAHUVA - 364290
               <br />
             </p>
           </div>
