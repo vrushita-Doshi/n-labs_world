@@ -33,27 +33,28 @@ function KnowUs() {
 
       <div className="container main-margin">
         <p>
-          The N Labs is a registered brand of{" "}
+          The N-Labs is a registered brand of{" "}
           <a target="__blank" href="http://hvmhv.in">
             H V AND COMPANY
           </a>{" "}
-          and Launched in 2019. With the presence of nearly three decades in
-          India, HVC has a rich legacy of supplying an assortment of varied
-          sound equipment. Our wide network of dealers/distributors is present
-          across the country to serve the consumers incessantly.
+          (Now part of HEMONA ELECTROACOUSTICS Pvt. Ltd. ) was launched in 2019,
+          With the presence of over three decades in the audio, We have a legacy
+          of providing assortment of various audio visual equipments,
+          complemented by a pan India network.
         </p>
+
         <p>
-          N-Labs is a company built on a vision and zeal to design, manufacture,
-          and serve new age audio products. Our aim has always been to deliver
+          It is a company built on a vision and zeal to design, manufacture, and
+          serve new age audio products. Our aim has always been to deliver
           innovative high-quality audio equipment with best in class standards
           in all aspects.
         </p>
+
         <p>
           From <a href="/products/Microphones">Microphones</a>,&nbsp;
           <a href="/products/Speakers+AND+HFS">Speakers</a>,&nbsp;
           <a href="/products/Amplifiers">Power Amplifiers</a>&nbsp;to&nbsp;
           <a href="/products/Line+array">Line Array Systems</a>,&nbsp;
-          <a href="/products/Sub-woofers">Sub-woofers</a>,&nbsp;
           <a href="/products/Cabinets">Cabinets</a>. The N-Labs manufactures
           audio products for varied applications and everything is done
           in-house. This helps us in controlling the whole process and being a
