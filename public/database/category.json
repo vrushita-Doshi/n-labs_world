@@ -186,76 +186,85 @@
       "banner": "banner.jpg",
       "media_folder": "/database/media/categories/speakers and hfs/",
       "category_name": "Speakers AND HFS",
+      "filter": ["Neo", "Ferrite", "HFs"],
       "data": [
         {
           "title": "S12",
           "sub_title": "500 WATT SPEAKER",
-          "banner": "S12.png"
+          "banner": "S12.png",
+          "filter": "Ferrite"
         },
         {
           "title": "S15",
           "sub_title": "600 WATT SPEAKER",
-          "banner": "S15.png"
+          "banner": "S15.png",
+          "filter": "Ferrite"
         },
         {
           "title": "S18",
           "sub_title": "1500 WATT SPEAKER",
-          "banner": "S18.png"
-        },
-        {
-          "title": "S18XL",
-          "sub_title": "2000 WATT SPEAKER",
-          "banner": "S18XL.png"
+          "banner": "S18.png",
+          "filter": "Ferrite"
         },
         {
           "title": "N8",
           "sub_title": "375 WATT SPEAKER",
-          "banner": "N8.png"
+          "banner": "N8.png",
+          "filter": "Neo"
         },
         {
           "title": "N10-16",
           "sub_title": "500 WATT SPEAKER",
-          "banner": "N10-16.png"
+          "banner": "N10-16.png",
+          "filter": "Neo"
         },
         {
           "title": "N12",
           "sub_title": "750 WATT SPEAKER",
-          "banner": "N12.png"
+          "banner": "N12.png",
+          "filter": "Neo"
         },
         {
           "title": "N15",
           "sub_title": "750 WATT SPEAKER",
-          "banner": "N15.png"
+          "banner": "N15.png",
+          "filter": "Neo"
         },
         {
           "title": "N18XL",
           "sub_title": "1800 WATT SPEAKER",
-          "banner": "N18XL.png"
+          "banner": "N18XL.png",
+          "filter": "Neo"
         },
         {
           "title": "S21",
           "sub_title": "2500 WATT SPEAKER",
-          "banner": "S21.png"
+          "banner": "S21.png",
+          "filter": "Ferrite"
         },
         {
           "title": "HFS2",
           "sub_title": "160 WATT HF",
-          "banner": "HFS2.png"
+          "banner": "HFS2.png",
+          "filter": "HFs"
         },
         {
           "title": "HFN18T",
           "sub_title": "80 WATT HF",
-          "banner": "HFN18T.png"
+          "banner": "HFN18T.png",
+          "filter": "HFs"
         },
         {
           "title": "HFN32T",
           "sub_title": "160 WATT HF",
-          "banner": "HFN32T.png"
+          "banner": "HFN32T.png",
+          "filter": "HFs"
         },
         {
           "title": "HFN42T",
           "sub_title": "220 WATT HF",
-          "banner": "HFN42T.png"
+          "banner": "HFN42T.png",
+          "filter": "HFs"
         }
       ]
     },
@@ -346,7 +355,7 @@
       "text": "There are few surer ways to ruin an excellent speech, a play, an interview, or a concert than by sound distortion which a substandard sound system causes. The extensive user-friendly interface of our wireless microphones; is easy to use as their functioning is  simple to understand. There is zero distortion, thereby ensuring clear sound. Small wonder then that ours is considered to be the best wireless microphone in India. While it is true that a microphone is only as good as the person using it; it is best to test every wireless microphone that is to be used at a function to ensure that it is the correct kind needed for your application. To shoot an episode for the TV, you might need to attach a wireless microphone to an individual’s lapel, or dress. For a concert or music contest, a handheld wireless microphone would be the preferred variety for best output.",
       "banner": "banner.jpg",
       "media_folder": "/database/media/categories/mixers & processors/",
-      "category_name": "Mixers & Processors",
+      "category_name": "Mixers",
       "data": [
         {
           "title": "M4",
