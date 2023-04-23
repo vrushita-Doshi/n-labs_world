@@ -265,66 +265,79 @@
       "banner": "banner.jpg",
       "media_folder": "/database/media/categories/microphones/",
       "category_name": "Microphones",
+      "filter": ["Wireless", "Wired"],
       "data": [
         {
-          "title": "IK7",
+          "title": "iK7",
           "sub_title": "DRUM KIT",
-          "banner": "IK7.png"
+          "banner": "IK7.png",
+          "filter": "Wired"
         },
         {
           "title": "i4",
           "sub_title": "WIRED MICROPHONE",
-          "banner": "I4.png"
+          "banner": "I4.png",
+          "filter": "Wired"
         },
         {
           "title": "i3",
           "sub_title": "WIRED MICROPHONE",
-          "banner": "I3.png"
+          "banner": "I3.png",
+          "filter": "Wired"
         },
         {
           "title": "i2",
           "sub_title": "WIRED MICROPHONE",
-          "banner": "I2.png"
+          "banner": "I2.png",
+          "filter": "Wired"
         },
         {
           "title": "i9",
           "sub_title": "WIRED MICROPHONE",
-          "banner": "I9.png"
+          "banner": "I9.png",
+          "filter": "Wired"
         },
         {
           "title": "i7",
           "sub_title": "WIRED MICROPHONE",
-          "banner": "I7.png"
+          "banner": "I7.png",
+          "filter": "Wired"
         },
         {
           "title": "i57",
           "sub_title": "WIRED MICROPHONE",
-          "banner": "I57.png"
+          "banner": "I57.png",
+          "filter": "Wired"
         },
         {
           "title": "U1 IEM",
           "sub_title": "UHF MICROPHONE",
-          "banner": "U1_IEM.png"
+          "banner": "U1_IEM.png",
+          "filter": "Wireless"
         },
         {
           "title": "U1 2CH",
           "sub_title": "UHF MICROPHONE",
-          "banner": "U1_2 ch.png"
+          "banner": "U1_2 ch.png",
+          "filter": "Wireless"
         },
         {
           "title": "U1 4CH",
           "sub_title": "UHF MICROPHONE",
-          "banner": "U1_4 ch.png"
+          "banner": "U1_4 ch.png",
+          "filter": "Wireless"
         },
         {
           "title": "U1 ENG",
           "sub_title": "UHF MICROPHONE",
-          "banner": "U1ENG.png"
+          "banner": "U1ENG.png",
+          "filter": "Wireless"
         },
         {
           "title": "i1",
           "sub_title": "Drum Microphone",
-          "banner": "I1.png"
+          "banner": "I1.png",
+          "filter": "Wired"
         }
       ]
     },
