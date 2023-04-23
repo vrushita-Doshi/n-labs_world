@@ -1,13 +1,13 @@
 import "./style.scss";
-import img1 from "./images/1.png";
+// import img1 from "./images/1.png";
 import img2 from "./images/2.png";
-import img3 from "./images/3.png";
+// import img3 from "./images/3.png";
 import img4 from "./images/4.png";
 import img5 from "./images/5.png";
 import img6 from "./images/6.png";
 import img7 from "./images/7.png";
 
-export default function BrowseCategory() {
+function BrowseCategory() {
   return (
     <div id="product-category" className="main-margin2">
       <div className="browse_category_container">
@@ -27,14 +27,14 @@ export default function BrowseCategory() {
             <h4>Amplifiers</h4>
           </div>
 
-          <div onClick={() => (window.location = "/products/cabinets")}>
+          {/* <div onClick={() => (window.location = "/products/cabinets")}>
             <img src={img1} alt={"speakers and cabinets"} />
             <h4>
               SPEAKER
               <br />
               CABINETS
             </h4>
-          </div>
+          </div> */}
 
           <div onClick={() => (window.location = "/products/line+array")}>
             <img src={img4} alt={"line array"} />
@@ -55,14 +55,14 @@ export default function BrowseCategory() {
             <h4>MICROPHONES</h4>
           </div>
 
-          <div
-            onClick={() => (window.location = "/products/mixers+&+processors")}
-          >
+          <div onClick={() => (window.location = "/products/mixers")}>
             <img src={img7} alt={"mixers"} />
-            <h4>Mixers &amp; Processors</h4>
+            <h4>Mixers </h4>
           </div>
         </div>
       </div>
     </div>
   );
 }
+
+export default BrowseCategory;

@@ -4,7 +4,7 @@ import { useNavigate } from "react-router-dom";
 import { DataContext } from "../AppLayout";
 import "./style.scss";
 
-import imgCabinets from "../Homepage/BrowseCategory/images/1.png";
+// import imgCabinets from "../Homepage/BrowseCategory/images/1.png";
 import imgAmp from "../Homepage/BrowseCategory/images/2.png";
 // import imgSubWoofers from "../Homepage/BrowseCategory/images/3.png";
 import imgArray from "../Homepage/BrowseCategory/images/4.png";
@@ -27,12 +27,12 @@ function Product() {
       loc: url + "/speakers+and+hfs",
     },
     { title: "Line array", banner: imgArray, loc: url + "/line+array" },
-    { title: "Cabinets", banner: imgCabinets, loc: url + "/cabinets" },
+    // { title: "Cabinets", banner: imgCabinets, loc: url + "/cabinets" },
     // { title: "Woofers", banner: imgSubWoofers, loc: url + "/sub+woofers" },
     {
-      title: "Mixers & Processors",
+      title: "Mixers",
       banner: imgMixer,
-      loc: url + "/mixers+&+processors",
+      loc: url + "/mixers",
     },
   ]);
 
