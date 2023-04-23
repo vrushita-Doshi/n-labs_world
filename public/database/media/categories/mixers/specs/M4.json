@@ -1,7 +1,7 @@
 {
   "data": {
     "title": "M4 MIXER",
-    "folder_location": "/database/media/categories/mixers & processors/",
+    "folder_location": "/database/media/categories/mixers/",
     "images": ["M4.png"],
     "features_top": [
       { "label": "4 MIC", "value": "INPUTS" },
