@@ -6,6 +6,7 @@ import img4 from "./images/4.png";
 import img5 from "./images/5.png";
 import img6 from "./images/6.png";
 import img7 from "./images/7.png";
+import img8 from "./images/8.png";
 
 function BrowseCategory() {
   return (
@@ -58,6 +59,11 @@ function BrowseCategory() {
           <div onClick={() => (window.location = "/products/mixers")}>
             <img src={img7} alt={"mixers"} />
             <h4>Mixers </h4>
+          </div>
+
+          <div onClick={() => (window.location = "/products/processors")}>
+            <img src={img8} alt={"processors"} />
+            <h4>Processors </h4>
           </div>
         </div>
       </div>

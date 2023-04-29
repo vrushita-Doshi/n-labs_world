@@ -11,6 +11,7 @@ import imgArray from "../Homepage/BrowseCategory/images/4.png";
 import imgSpeakers from "../Homepage/BrowseCategory/images/5.png";
 import imgMics from "../Homepage/BrowseCategory/images/6.png";
 import imgMixer from "../Homepage/BrowseCategory/images/7.png";
+import imgProcessors from "../Homepage/BrowseCategory/images/8.png";
 
 // const MySlideShow = lazy(() => import("../Homepage/SlideShow"));
 
@@ -33,6 +34,11 @@ function Product() {
       title: "Mixers",
       banner: imgMixer,
       loc: url + "/mixers",
+    },
+    {
+      title: "Processors",
+      banner: imgProcessors,
+      loc: url + "/processors",
     },
   ]);
 
