@@ -189,6 +189,12 @@
       "filter": ["Neo", "Ferrite", "HFs"],
       "data": [
         {
+          "title": "S12N",
+          "sub_title": "550 WATT SPEAKER",
+          "banner": "S12N.png",
+          "filter": "Ferrite"
+        },
+        {
           "title": "S12",
           "sub_title": "500 WATT SPEAKER",
           "banner": "S12.png",
@@ -361,6 +367,20 @@
           "title": "M4",
           "sub_title": "Analog Mixer",
           "banner": "M4.png"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "There are few surer ways to ruin an excellent speech, a play, an interview, or a concert than by sound distortion which a substandard sound system causes. The extensive user-friendly interface of our wireless microphones; is easy to use as their functioning is  simple to understand. There is zero distortion, thereby ensuring clear sound. Small wonder then that ours is considered to be the best wireless microphone in India. While it is true that a microphone is only as good as the person using it; it is best to test every wireless microphone that is to be used at a function to ensure that it is the correct kind needed for your application. To shoot an episode for the TV, you might need to attach a wireless microphone to an individual’s lapel, or dress. For a concert or music contest, a handheld wireless microphone would be the preferred variety for best output.",
+      "banner": "banner.jpg",
+      "media_folder": "/database/media/categories/processors/",
+      "category_name": "Processors",
+      "data": [
+        {
+          "title": "XP234",
+          "sub_title": "Analog Crossover",
+          "banner": "XP234.png"
         }
       ]
     }
