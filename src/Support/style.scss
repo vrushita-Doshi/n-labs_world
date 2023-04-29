@@ -3,6 +3,23 @@
     text-align: justify;
   }
 
+  .sopLinks {
+    .aDiv {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 16px;
+    }
+    a {            
+      margin-top: 2px;
+      font-size: var(--fsize6);
+      
+      &:hover{
+        text-decoration: underline;
+      }
+      
+    }
+  }
+
   .banner {
     width: 100%;
     height: 300px;

@@ -1,12 +1,41 @@
 import { Helmet } from "react-helmet";
 import { useContext, useEffect } from "react";
 import { DataContext } from "../AppLayout";
+import iconDownload from "../Downloads/download.svg";
 import imgAboutUs from "./about-us.jpeg";
 
 import "./style.scss";
 
 function Supports() {
   const { setVariant, setActiveIndex, setLoading } = useContext(DataContext);
+  const SOPLinksPrefix = "/database/SOPS/";
+
+  const SopLinks = [
+    {
+      title: "SOP FOR AMPLIFIERS SERVICE OUTSIDE GUJARAT - HINDI",
+      fileName: "HINDI SOP AMP.pdf",
+    },
+    {
+      title: "SOP FOR MODULE REPLACEMENT OUTSIDE GUJARAT - HINDI",
+      fileName: "HINDI SOP MODULE.pdf",
+    },
+    {
+      title: "SOP FOR AMPLIFIERS SERVICE OUTSIDE GUJARAT - ENGLISH",
+      fileName: "SOP AMPS ROI.pdf",
+    },
+    {
+      title: "SOP FOR AFTER SALES & SERVICE IN GUJARAT - ENGLISH",
+      fileName: "SOP GUJARAT.pdf",
+    },
+    {
+      title: "SOP FOR AFTER SALES & SERVICE IN GUJARAT - GUJARATI",
+      fileName: "SOP GUJARATI.pdf",
+    },
+    {
+      title: "SOP FOR MODULE REPLACEMENT OUTSIDE GUJARAT - ENGLISH",
+      fileName: "SOP MODULE ROI.pdf",
+    },
+  ];
 
   useEffect(() => {
     setVariant(true);
@@ -33,23 +62,27 @@ function Supports() {
       </div>
 
       <div className="container main-margin">
-        <p>
-          Please send all the modules for replacement only to the headquarters.
-          It is mandatory to send parcels that come from outside of Gujarat
-          state to our sub-branch!
-        </p>
-        <p>
-          Please send all parcels on a paid basis, and modules will not be
-          accepted at the sub-branch but will only be accepted at headquarter.
-          Parcels that are sent to a sub-branch must be booked at the CTM,
-          Vatva, or Narol branch only.
-        </p>
-        <p>
-          Please don’t put any numbers other than those mentioned below in the
-          address for the parcel or bus drivers. Once you've shipped the
-          product, please notify us at the numbers listed below. You can also
-          contact us for help at the below numbers!
-        </p>
+        <div className="sopLinks">
+          <h5 className="fixHeading">
+            To send amplifiers for service purposes, please follow the below
+            guidelines only:
+          </h5>
+          <br />
+          {SopLinks.map(({ fileName, title }, index) => {
+            return (
+              <>
+                <div class="aDiv">
+                  <img src={iconDownload} />
+                  &nbsp;&nbsp;
+                  <a target="_blank" href={SOPLinksPrefix + fileName}>
+                    {title}
+                  </a>
+                </div>
+              </>
+            );
+          })}
+        </div>
+
         <br />
         <h5 className="fixHeading">24 X 7 Support Team</h5>
         <p>
