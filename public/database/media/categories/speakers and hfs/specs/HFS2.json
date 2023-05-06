@@ -1,99 +1,97 @@
 {
-    "data": {
-        "title": "HFS2",
-        "folder_location": "/database/media/categories/speakers and hfs/",
-        "images": [
-            "HFS2.png"
-        ],
-        "features_top": [
-            {
-                "label": "ALNICO",
-                "value": "MAGNET"
-            },
-            {
-                "label": "3\"",
-                "value": "VOICE COIL"
-            },
-            {
-                "label": "TITANIUM",
-                "value": "DIAPHRAGM"
-            },
-            {
-                "label": "2.0 T",
-                "value": "FLUX"
-            },
-            {
-                "label": "160W RMS",
-                "value": "POWER"
-            },
-            {
-                "label": "2\"",
-                "value": "THROAT SIZE"
-            }
-        ],
-        "specifications": [
-            {
-                "label": "TYPE",
-                "value": "HF DRIVER"
-            },
-            {
-                "label": "RMS",
-                "value": "160W"
-            },
-            {
-                "label": "MAGNET",
-                "value": "ALNICO"
-            },
-            {
-                "label": "OVERALL DIAMETER",
-                "value": "6.7\""
-            },
-            {
-                "label": "THROAT SIZE",
-                "value": "2\""
-            },
-            {
-                "label": "FLUX DENSITY",
-                "value": "2.0 T"
-            },
-            {
-                "label": "IMPEDANCE",
-                "value": "8 Ω"
-            },
-            {
-                "label": "Sensitivity(1w/1m)",
-                "value": "110 DB"
-            },
-            {
-                "label": "Frequency Range",
-                "value": "800Hz-19000Hz"
-            },
-            {
-                "label": "Voice Coil Diameter",
-                "value": "75 mm/3.0 in"
-            },
-            {
-                "label": "Voice Coil Material",
-                "value": "TITANIUM"
-            }
-        ],
-        "applications": [
-            {
-                "label": "LIVE SOUND",
-                "value": "EXCEPTIONAL PERFORMANCE"
-            },
-            {
-                "label": "DJ SYSTEM",
-                "value": "LONG THROW & OUTPUT"
-            },
-            {
-                "label": "ROAD SHOWS",
-                "value": "EXTREMELY HIGH SPL"
-            },
-            {
-                "label": "CINEMA",
-                "value": "CRYSTAL CLEAR SOUND REPRODUCTION"
-            }
-        ]
-    }
+  "data": {
+    "title": "HFS2",
+    "folder_location": "/database/media/categories/speakers and hfs/",
+    "images": ["HFS2.png"],
+    "features_top": [
+      {
+        "label": "ALNICO",
+        "value": "MAGNET"
+      },
+      {
+        "label": "3\"",
+        "value": "VOICE COIL"
+      },
+      {
+        "label": "TITANIUM",
+        "value": "DIAPHRAGM"
+      },
+      {
+        "label": "2.0 T",
+        "value": "FLUX"
+      },
+      {
+        "label": "160W RMS",
+        "value": "POWER"
+      },
+      {
+        "label": "2\"",
+        "value": "THROAT SIZE"
+      }
+    ],
+    "specifications": [
+      {
+        "label": "TYPE",
+        "value": "HF DRIVER"
+      },
+      {
+        "label": "RMS",
+        "value": "160W"
+      },
+      {
+        "label": "MAGNET",
+        "value": "ALNICO"
+      },
+      {
+        "label": "OVERALL DIAMETER",
+        "value": "6.7\""
+      },
+      {
+        "label": "THROAT SIZE",
+        "value": "2\""
+      },
+      {
+        "label": "FLUX DENSITY",
+        "value": "2.0 T"
+      },
+      {
+        "label": "IMPEDANCE",
+        "value": "8 Ω"
+      },
+      {
+        "label": "Sensitivity(1w/1m)",
+        "value": "110 DB"
+      },
+      {
+        "label": "Frequency Range",
+        "value": "800Hz-19000Hz"
+      },
+      {
+        "label": "Voice Coil Diameter",
+        "value": "75 mm/3.0 in"
+      },
+      {
+        "label": "Voice Coil Material",
+        "value": "TITANIUM"
+      }
+    ],
+    "applications": [
+      {
+        "label": "LIVE SOUND",
+        "value": "EXCEPTIONAL PERFORMANCE"
+      },
+      {
+        "label": "DJ SYSTEM",
+        "value": "LONG THROW & OUTPUT"
+      },
+      {
+        "label": "ROAD SHOWS",
+        "value": "EXTREMELY HIGH SPL"
+      },
+      {
+        "label": "CINEMA",
+        "value": "CRYSTAL CLEAR SOUND REPRODUCTION"
+      }
+    ]
+  }
 }

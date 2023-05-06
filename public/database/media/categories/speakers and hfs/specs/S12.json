@@ -1,186 +1,184 @@
 {
-    "data": {
-        "title": "S12",
-        "folder_location": "/database/media/categories/speakers and hfs/",
-        "images": [
-            "S12.png"
-        ],
-        "features_top": [
-            {
-                "label": "6 MM",
-                "value": "XMAX"
-            },
-            {
-                "label": "ALNICO",
-                "value": "MAGNET"
-            },
-            {
-                "label": "3\"",
-                "value": "VOICE COIL"
-            },
-            {
-                "label": "1 YEAR",
-                "value": "WARRANTY"
-            },
-            {
-                "label": "21 TM",
-                "value": "BL"
-            },
-            {
-                "label": "500W RMS",
-                "value": "POWER"
-            },
-            {
-                "label": "12\"",
-                "value": "INCH"
-            }
-        ],
-        "#features_bottom": [],
-        "specifications": [
-            {
-                "label": "MAGNET",
-                "value": "ALNICO"
-            },
-            {
-                "label": "TYPE",
-                "value": "Mid-bass"
-            },
-            {
-                "label": "Nominal Diameter",
-                "value": "300 mm/12 in"
-            },
-            {
-                "label": "Rated impedance",
-                "value": "8 Ω"
-            },
-            {
-                "label": "Nominal (RMS)",
-                "value": "500 W"
-            },
-            {
-                "label": "Continuous Program",
-                "value": "1000 W"
-            },
-            {
-                "label": "Sensitivity(1w/1m)",
-                "value": "97 DB"
-            },
-            {
-                "label": "Frequency Range",
-                "value": "47Hz-3000Hz"
-            },
-            {
-                "label": "Voice Coil Diameter",
-                "value": "75 / 3\""
-            },
-            {
-                "label": "Voice Coil Material",
-                "value": "Copper out/in"
-            },
-            {
-                "label": "Thiele Small Parameters",
-                "value": ""
-            },
-            {
-                "label": "Fs",
-                "value": "47 HZ"
-            },
-            {
-                "label": "Re",
-                "value": "6.0 OHM"
-            },
-            {
-                "label": "Qms",
-                "value": "6.4"
-            },
-            {
-                "label": "Qes",
-                "value": "0.29"
-            },
-            {
-                "label": "Qts",
-                "value": "0.28 "
-            },
-            {
-                "label": "Vas",
-                "value": "64.2 L"
-            },
-            {
-                "label": "Sd",
-                "value": "0.0540 m2"
-            },
-            {
-                "label": "Mms",
-                "value": "73 g"
-            },
-            {
-                "label": "BL",
-                "value": "21 T.M"
-            },
-            {
-                "label": "XMAX",
-                "value": "6 MM"
-            },
-            {
-                "label": "Mounting Information",
-                "value": ""
-            },
-            {
-                "label": "Overall Diameter (A)",
-                "value": "φ315mm/φ12.4 in"
-            },
-            {
-                "label": "Bolt Circle Diameter (B)",
-                "value": "φ299 mm/φ11.8 in"
-            },
-            {
-                "label": "Mount Baffle Cut-out (C)",
-                "value": "φ285 mm/φ11.2 in"
-            },
-            {
-                "label": "Depth (D)",
-                "value": "138mm/5.4 in"
-            },
-            {
-                "label": "Bolt Hole Diameter (E)",
-                "value": "8-7mm/8-0.28 in"
-            },
-            {
-                "label": "Shipping   Information",
-                "value": ""
-            },
-            {
-                "label": "Net Weight         ( 1unit)",
-                "value": "6.1 kg"
-            },
-            {
-                "label": "Shipping Weight ( 1unit)",
-                "value": "7.5  kg"
-            },
-            {
-                "label": "Package Size      ( 1unit)",
-                "value": "34x34x18cm"
-            }
-        ],
-        "#ideal_for": [],
-        "applications": [
-            {
-                "label": "LIVE SOUND",
-                "value": "100% WEATHER PROOF CONE"
-            },
-            {
-                "label": "DJ SYSTEM",
-                "value": "CRYSTAL CLEAR PUNCH "
-            },
-            {
-                "label": "ROAD SHOWS",
-                "value": "LONG THROW"
-            },
-            {
-                "label": "CINEMA",
-                "value": "CRISP AND CLEAR SOUND"
-            }
-        ],
-        "#peak_power": []
-    }
+  "data": {
+    "title": "S12",
+    "folder_location": "/database/media/categories/speakers and hfs/",
+    "images": ["S12.png"],
+    "features_top": [
+      {
+        "label": "6 MM",
+        "value": "XMAX"
+      },
+      {
+        "label": "ALNICO",
+        "value": "MAGNET"
+      },
+      {
+        "label": "3\"",
+        "value": "VOICE COIL"
+      },
+      {
+        "label": "1 YEAR",
+        "value": "WARRANTY"
+      },
+      {
+        "label": "21 TM",
+        "value": "BL"
+      },
+      {
+        "label": "500W RMS",
+        "value": "POWER"
+      },
+      {
+        "label": "12\"",
+        "value": "INCH"
+      }
+    ],
+    "#features_bottom": [],
+    "specifications": [
+      {
+        "label": "MAGNET",
+        "value": "ALNICO"
+      },
+      {
+        "label": "TYPE",
+        "value": "Mid-bass"
+      },
+      {
+        "label": "Nominal Diameter",
+        "value": "300 mm/12 in"
+      },
+      {
+        "label": "Rated impedance",
+        "value": "8 Ω"
+      },
+      {
+        "label": "Nominal (RMS)",
+        "value": "500 W"
+      },
+      {
+        "label": "Continuous Program",
+        "value": "1000 W"
+      },
+      {
+        "label": "Sensitivity(1w/1m)",
+        "value": "97 DB"
+      },
+      {
+        "label": "Frequency Range",
+        "value": "47Hz-3000Hz"
+      },
+      {
+        "label": "Voice Coil Diameter",
+        "value": "75 / 3\""
+      },
+      {
+        "label": "Voice Coil Material",
+        "value": "Copper out/in"
+      },
+      {
+        "label": "Thiele Small Parameters",
+        "value": ""
+      },
+      {
+        "label": "Fs",
+        "value": "47 HZ"
+      },
+      {
+        "label": "Re",
+        "value": "6.0 OHM"
+      },
+      {
+        "label": "Qms",
+        "value": "6.4"
+      },
+      {
+        "label": "Qes",
+        "value": "0.29"
+      },
+      {
+        "label": "Qts",
+        "value": "0.28 "
+      },
+      {
+        "label": "Vas",
+        "value": "64.2 L"
+      },
+      {
+        "label": "Sd",
+        "value": "0.0540 m2"
+      },
+      {
+        "label": "Mms",
+        "value": "73 g"
+      },
+      {
+        "label": "BL",
+        "value": "21 T.M"
+      },
+      {
+        "label": "XMAX",
+        "value": "6 MM"
+      },
+      {
+        "label": "Mounting Information",
+        "value": ""
+      },
+      {
+        "label": "Overall Diameter (A)",
+        "value": "φ315mm/φ12.4 in"
+      },
+      {
+        "label": "Bolt Circle Diameter (B)",
+        "value": "φ299 mm/φ11.8 in"
+      },
+      {
+        "label": "Mount Baffle Cut-out (C)",
+        "value": "φ285 mm/φ11.2 in"
+      },
+      {
+        "label": "Depth (D)",
+        "value": "138mm/5.4 in"
+      },
+      {
+        "label": "Bolt Hole Diameter (E)",
+        "value": "8-7mm/8-0.28 in"
+      },
+      {
+        "label": "Shipping   Information",
+        "value": ""
+      },
+      {
+        "label": "Net Weight         ( 1unit)",
+        "value": "6.1 kg"
+      },
+      {
+        "label": "Shipping Weight ( 1unit)",
+        "value": "7.5  kg"
+      },
+      {
+        "label": "Package Size      ( 1unit)",
+        "value": "34x34x18cm"
+      }
+    ],
+    "#ideal_for": [],
+    "applications": [
+      {
+        "label": "LIVE SOUND",
+        "value": "100% WEATHER PROOF CONE"
+      },
+      {
+        "label": "DJ SYSTEM",
+        "value": "CRYSTAL CLEAR PUNCH "
+      },
+      {
+        "label": "ROAD SHOWS",
+        "value": "LONG THROW"
+      },
+      {
+        "label": "CINEMA",
+        "value": "CRISP AND CLEAR SOUND"
+      }
+    ],
+    "#peak_power": []
+  }
 }

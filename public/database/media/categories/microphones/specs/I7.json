@@ -8,7 +8,7 @@
       { "label": "50HZ - 18 KHZ", "value": "FREQ. RESP" },
       { "label": "CU", "value": "BODY" },
       { "label": "1 YEAR", "value": "WARRANTY" },
-      { "label": "BALANCED", "value": "CIRCUIT TYPE" },      
+      { "label": "BALANCED", "value": "CIRCUIT TYPE" },
       { "label": "DYNAMIC", "value": "CAPSULE TYPE" }
     ],
     "features_bottom": [

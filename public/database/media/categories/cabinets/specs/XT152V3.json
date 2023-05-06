@@ -1,150 +1,148 @@
 {
-    "data": {
-        "title": "XT152V3 15\" CABINET",
-        "folder_location": "/database/media/categories/cabinets/",
-        "images": [
-            "XT152.png"
-        ],
-        "features_top": [
-            {
-                "label": "132",
-                "value": "DB SPL"
-            },
-            {
-                "label": "15\"",
-                "value": "LF DRIVER"
-            },
-            {
-                "label": "4 OHMS",
-                "value": "IMPEDANCE"
-            },
-            {
-                "label": "BIRCH ",
-                "value": "PLYWOOD"
-            },
-            {
-                "label": "STONETEX",
-                "value": "COATING"
-            },
-            {
-                "label": "2\"",
-                "value": "HF THROAT"
-            },
-            {
-                "label": "IP65",
-                "value": "RATED"
-            }
-        ],
-        "applications": [
-            {
-                "label": "LIVE SOUND",
-                "value": "ZERO FEEDBACK ON LIVE STAGE "
-            },
-            {
-                "label": "DJ SYSTEM",
-                "value": "CLEAN BASS OUTPUT FOR DJ MONITORS"
-            },
-            {
-                "label": "PORTABLE AUDIO",
-                "value": "EASY AND LIGHT WEIGHT TO TRANSPORT"
-            },
-            {
-                "label": "INSTALLATIONS",
-                "value": "EASY TO INSTALL AND USE IN ALL YOUR INSTALLATIONS"
-            },
-            {
-                "label": "CINEMA",
-                "value": "IDEALLY SUITED FOR OUTDOOR CINEMAS"
-            }
-        ],
-        "specifications": [
-            {
-                "label": "COMPONENTS",
-                "value": "DUAL 15\" DRIVER WITH 3\" VC"
-            },
-            {
-                "label": "COMPONENTS",
-                "value": "SINGLE 2\" HF DRIVER WITH 3\" DIAPHRAGM"
-            },
-            {
-                "label": "SENSITIVITY @ 1W/1M",
-                "value": "98 DB"
-            },
-            {
-                "label": "RMS WATTAGE",
-                "value": "1200 W"
-            },
-            {
-                "label": "Ω",
-                "value": "4"
-            },
-            {
-                "label": "SPL PEAK ",
-                "value": "132 DB"
-            },
-            {
-                "label": "FREQ RESPONSE - 10DB",
-                "value": "63 HZ TO 20 KHZ"
-            },
-            {
-                "label": "FREQ RESPONSE  +6 DB",
-                "value": "95HZ TO 18 KHZ"
-            },
-            {
-                "label": "XOVER POINT",
-                "value": "1800HZ @ 18 DB"
-            },
-            {
-                "label": "RECOMMENDED HP FILTER",
-                "value": "90 - 120 HZ @ 48DB BW"
-            },
-            {
-                "label": "PEAK VOLTAGE HANDLING ",
-                "value": "90V @ 2 HOURS"
-            },
-            {
-                "label": "NET WEIGHT",
-                "value": "40 KG"
-            },
-            {
-                "label": "GRILL",
-                "value": "1.2 MM SS GRILL WITH 10MM HEX HOLES"
-            },
-            {
-                "label": "FINISH",
-                "value": "STONE TEX WEATHERPROOF FINISH"
-            },
-            {
-                "label": "CONNECTORS",
-                "value": "NEUTRIK  SPEAKON "
-            },
-            {
-                "label": "HF PROTECTION",
-                "value": "YES"
-            },
-            {
-                "label": "HANDLES",
-                "value": "2"
-            },
-            {
-                "label": "RECOMMENDED AMPLIFICATION",
-                "value": "1 X2.5D FOR 4 TOPS"
-            },
-            {
-                "label": "",
-                "value": "1 X6 FOR 4 TOPS"
-            }
-        ],
-        "power_title": "POWER OUTPUT",
-        "peak_power": [
-            {
-                "label": "1200W RMS",
-                "value": "PASSIVE"
-            },
-            {
-                "label": "2400W PEAK",
-                "value": "PASSIVE"
-            }
-        ]
-    }
+  "data": {
+    "title": "XT152V3 15\" CABINET",
+    "folder_location": "/database/media/categories/cabinets/",
+    "images": ["XT152.png"],
+    "features_top": [
+      {
+        "label": "132",
+        "value": "DB SPL"
+      },
+      {
+        "label": "15\"",
+        "value": "LF DRIVER"
+      },
+      {
+        "label": "4 OHMS",
+        "value": "IMPEDANCE"
+      },
+      {
+        "label": "BIRCH ",
+        "value": "PLYWOOD"
+      },
+      {
+        "label": "STONETEX",
+        "value": "COATING"
+      },
+      {
+        "label": "2\"",
+        "value": "HF THROAT"
+      },
+      {
+        "label": "IP65",
+        "value": "RATED"
+      }
+    ],
+    "applications": [
+      {
+        "label": "LIVE SOUND",
+        "value": "ZERO FEEDBACK ON LIVE STAGE "
+      },
+      {
+        "label": "DJ SYSTEM",
+        "value": "CLEAN BASS OUTPUT FOR DJ MONITORS"
+      },
+      {
+        "label": "PORTABLE AUDIO",
+        "value": "EASY AND LIGHT WEIGHT TO TRANSPORT"
+      },
+      {
+        "label": "INSTALLATIONS",
+        "value": "EASY TO INSTALL AND USE IN ALL YOUR INSTALLATIONS"
+      },
+      {
+        "label": "CINEMA",
+        "value": "IDEALLY SUITED FOR OUTDOOR CINEMAS"
+      }
+    ],
+    "specifications": [
+      {
+        "label": "COMPONENTS",
+        "value": "DUAL 15\" DRIVER WITH 3\" VC"
+      },
+      {
+        "label": "COMPONENTS",
+        "value": "SINGLE 2\" HF DRIVER WITH 3\" DIAPHRAGM"
+      },
+      {
+        "label": "SENSITIVITY @ 1W/1M",
+        "value": "98 DB"
+      },
+      {
+        "label": "RMS WATTAGE",
+        "value": "1200 W"
+      },
+      {
+        "label": "Ω",
+        "value": "4"
+      },
+      {
+        "label": "SPL PEAK ",
+        "value": "132 DB"
+      },
+      {
+        "label": "FREQ RESPONSE - 10DB",
+        "value": "63 HZ TO 20 KHZ"
+      },
+      {
+        "label": "FREQ RESPONSE  +6 DB",
+        "value": "95HZ TO 18 KHZ"
+      },
+      {
+        "label": "XOVER POINT",
+        "value": "1800HZ @ 18 DB"
+      },
+      {
+        "label": "RECOMMENDED HP FILTER",
+        "value": "90 - 120 HZ @ 48DB BW"
+      },
+      {
+        "label": "PEAK VOLTAGE HANDLING ",
+        "value": "90V @ 2 HOURS"
+      },
+      {
+        "label": "NET WEIGHT",
+        "value": "40 KG"
+      },
+      {
+        "label": "GRILL",
+        "value": "1.2 MM SS GRILL WITH 10MM HEX HOLES"
+      },
+      {
+        "label": "FINISH",
+        "value": "STONE TEX WEATHERPROOF FINISH"
+      },
+      {
+        "label": "CONNECTORS",
+        "value": "NEUTRIK  SPEAKON "
+      },
+      {
+        "label": "HF PROTECTION",
+        "value": "YES"
+      },
+      {
+        "label": "HANDLES",
+        "value": "2"
+      },
+      {
+        "label": "RECOMMENDED AMPLIFICATION",
+        "value": "1 X2.5D FOR 4 TOPS"
+      },
+      {
+        "label": "",
+        "value": "1 X6 FOR 4 TOPS"
+      }
+    ],
+    "power_title": "POWER OUTPUT",
+    "peak_power": [
+      {
+        "label": "1200W RMS",
+        "value": "PASSIVE"
+      },
+      {
+        "label": "2400W PEAK",
+        "value": "PASSIVE"
+      }
+    ]
+  }
 }

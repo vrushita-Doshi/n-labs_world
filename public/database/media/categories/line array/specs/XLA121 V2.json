@@ -1,161 +1,159 @@
 {
-    "data": {
-        "title": "XLA121 V2",
-        "folder_location": "/database/media/categories/line array/",
-        "images": [
-            "XLA121V2.png"
-        ],
-        "features_top": [
-            {
-                "label": "125",
-                "value": "DB SPL"
-            },
-            {
-                "label": "12\"",
-                "value": "LF DRIVER"
-            },
-            {
-                "label": "8 OHMS",
-                "value": "IMPEDANCE"
-            },
-            {
-                "label": "BIRCH ",
-                "value": "PLYWOOD"
-            },
-            {
-                "label": "STONETEX",
-                "value": "COATING"
-            },
-            {
-                "label": "1\"",
-                "value": "HF THROAT"
-            },
-            {
-                "label": "IP65",
-                "value": "RATED"
-            }
-        ],
-        "specifications": [
-            {
-                "label": "LF DRIVER",
-                "value": "SINGLE 12\" DRIVER WITH 3\" VC"
-            },
-            {
-                "label": "HF DRIVER",
-                "value": "DUAL 1\"  HF DRIVER WITH 1.4\" DIAPHRAGM"
-            },
-            {
-                "label": "SENSITIVITY @ 1W/1M",
-                "value": "98 DB"
-            },
-            {
-                "label": "Ω",
-                "value": "8"
-            },
-            {
-                "label": "RE Ω",
-                "value": "5.8"
-            },
-            {
-                "label": "SPL PEAK ",
-                "value": "125 DB"
-            },
-            {
-                "label": "FREQ RESPONSE - 10DB",
-                "value": "63 HZ TO 20 KHZ"
-            },
-            {
-                "label": "FREQ RESPONSE  +6 DB",
-                "value": "95HZ TO 18 KHZ"
-            },
-            {
-                "label": "XOVER POINT",
-                "value": "1800HZ @ 18 DB"
-            },
-            {
-                "label": "RECOMMENDED HP FILTER",
-                "value": ""
-            },
-            {
-                "label": "PEAK VOLTAGE HANDLING ",
-                "value": "100V @ 2 HOURS"
-            },
-            {
-                "label": "NET WEIGHT",
-                "value": "18 KG"
-            },
-            {
-                "label": "COVERAGE  H X V",
-                "value": "90 / 110"
-            },
-            {
-                "label": "GRILL",
-                "value": ""
-            },
-            {
-                "label": "FINISH",
-                "value": ""
-            },
-            {
-                "label": "HARDWARE",
-                "value": ""
-            },
-            {
-                "label": "FLY ANGLES",
-                "value": ""
-            },
-            {
-                "label": "CONNECTORS",
-                "value": ""
-            },
-            {
-                "label": "CONNECTIONS ",
-                "value": "1+1- "
-            },
-            {
-                "label": "PASSIVE / BIAMP SWITCH",
-                "value": "NO"
-            },
-            {
-                "label": "HF PROTECTION",
-                "value": ""
-            },
-            {
-                "label": "MAX ARRAY PER FRAME",
-                "value": "16"
-            },
-            {
-                "label": "WORKING TEMPERATURE",
-                "value": ""
-            },
-            {
-                "label": "HANDLES",
-                "value": ""
-            },
-            {
-                "label": "RECOMMENDED AMPLIFICATION",
-                "value": "1 X2.5D FOR 12 TOPS"
-            },
-            {
-                "label": "RECOMMENDED AMPLIFICATION",
-                "value": "1 X4 FOR 4 TOPS"
-            }
-        ],
-        "#applications": [],
-        "power_title": "POWER OUTPUT",
-        "peak_power": [
-            {
-                "label": "650W RMS",
-                "value": "PASSIVE"
-            },
-            {
-                "label": "500W RMS",
-                "value": "BI-AMP LF"
-            },
-            {
-                "label": "150W RMS",
-                "value": "BI-AMP HF"
-            }
-        ]
-    }
+  "data": {
+    "title": "XLA121 V2",
+    "folder_location": "/database/media/categories/line array/",
+    "images": ["XLA121V2.png"],
+    "features_top": [
+      {
+        "label": "125",
+        "value": "DB SPL"
+      },
+      {
+        "label": "12\"",
+        "value": "LF DRIVER"
+      },
+      {
+        "label": "8 OHMS",
+        "value": "IMPEDANCE"
+      },
+      {
+        "label": "BIRCH ",
+        "value": "PLYWOOD"
+      },
+      {
+        "label": "STONETEX",
+        "value": "COATING"
+      },
+      {
+        "label": "1\"",
+        "value": "HF THROAT"
+      },
+      {
+        "label": "IP65",
+        "value": "RATED"
+      }
+    ],
+    "specifications": [
+      {
+        "label": "LF DRIVER",
+        "value": "SINGLE 12\" DRIVER WITH 3\" VC"
+      },
+      {
+        "label": "HF DRIVER",
+        "value": "DUAL 1\"  HF DRIVER WITH 1.4\" DIAPHRAGM"
+      },
+      {
+        "label": "SENSITIVITY @ 1W/1M",
+        "value": "98 DB"
+      },
+      {
+        "label": "Ω",
+        "value": "8"
+      },
+      {
+        "label": "RE Ω",
+        "value": "5.8"
+      },
+      {
+        "label": "SPL PEAK ",
+        "value": "125 DB"
+      },
+      {
+        "label": "FREQ RESPONSE - 10DB",
+        "value": "63 HZ TO 20 KHZ"
+      },
+      {
+        "label": "FREQ RESPONSE  +6 DB",
+        "value": "95HZ TO 18 KHZ"
+      },
+      {
+        "label": "XOVER POINT",
+        "value": "1800HZ @ 18 DB"
+      },
+      {
+        "label": "RECOMMENDED HP FILTER",
+        "value": ""
+      },
+      {
+        "label": "PEAK VOLTAGE HANDLING ",
+        "value": "100V @ 2 HOURS"
+      },
+      {
+        "label": "NET WEIGHT",
+        "value": "18 KG"
+      },
+      {
+        "label": "COVERAGE  H X V",
+        "value": "90 / 110"
+      },
+      {
+        "label": "GRILL",
+        "value": ""
+      },
+      {
+        "label": "FINISH",
+        "value": ""
+      },
+      {
+        "label": "HARDWARE",
+        "value": ""
+      },
+      {
+        "label": "FLY ANGLES",
+        "value": ""
+      },
+      {
+        "label": "CONNECTORS",
+        "value": ""
+      },
+      {
+        "label": "CONNECTIONS ",
+        "value": "1+1- "
+      },
+      {
+        "label": "PASSIVE / BIAMP SWITCH",
+        "value": "NO"
+      },
+      {
+        "label": "HF PROTECTION",
+        "value": ""
+      },
+      {
+        "label": "MAX ARRAY PER FRAME",
+        "value": "16"
+      },
+      {
+        "label": "WORKING TEMPERATURE",
+        "value": ""
+      },
+      {
+        "label": "HANDLES",
+        "value": ""
+      },
+      {
+        "label": "RECOMMENDED AMPLIFICATION",
+        "value": "1 X2.5D FOR 12 TOPS"
+      },
+      {
+        "label": "RECOMMENDED AMPLIFICATION",
+        "value": "1 X4 FOR 4 TOPS"
+      }
+    ],
+    "#applications": [],
+    "power_title": "POWER OUTPUT",
+    "peak_power": [
+      {
+        "label": "650W RMS",
+        "value": "PASSIVE"
+      },
+      {
+        "label": "500W RMS",
+        "value": "BI-AMP LF"
+      },
+      {
+        "label": "150W RMS",
+        "value": "BI-AMP HF"
+      }
+    ]
+  }
 }

@@ -13,6 +13,16 @@ import img7 from "../../Media/slider/7.jpg";
 function MySlideShow() {
   const [slideImages] = useState([
     {
+      url: img7,
+      title: "PROUDLY DESIGNED AND BUILT IN INDIA",
+      redirect: "/products/amplifiers",
+    },
+    {
+      url: img6,
+      title: "YOU SAY AND WE MAKE IT",
+      redirect: "/products/amplifiers",
+    },
+    {
       url: img1,
       title: "BUILT TO PERFORM AGAINST ALL THE CHALLENGES",
       redirect: "/products/amplifiers",
@@ -36,16 +46,6 @@ function MySlideShow() {
       url: img5,
       title: "THE UNIQUE ALL WEATHER CABINETS",
       redirect: "/products/cabinets",
-    },
-    {
-      url: img6,
-      title: "YOU SAY AND WE MAKE IT",
-      redirect: "/products/amplifiers",
-    },
-    {
-      url: img7,
-      title: "PROUDLY DESIGNED AND BUILT IN INDIA",
-      redirect: "/products/amplifiers",
     },
   ]);
   const sliderSettings = {

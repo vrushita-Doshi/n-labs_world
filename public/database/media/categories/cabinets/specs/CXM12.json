@@ -1,170 +1,168 @@
 {
-    "data": {
-        "title": "CXM12 COAXIAL MONITOR",
-        "folder_location": "/database/media/categories/cabinets/",
-        "images": [
-            "CXM12.png"
-        ],
-        "features_top": [
-            {
-                "label": "124",
-                "value": "DB SPL"
-            },
-            {
-                "label": "12\"",
-                "value": "LF DRIVER"
-            },
-            {
-                "label": "8 OHMS",
-                "value": "IMPEDANCE"
-            },
-            {
-                "label": "BIRCH ",
-                "value": "PLYWOOD"
-            },
-            {
-                "label": "STONETEX",
-                "value": "COATING"
-            },
-            {
-                "label": "1.5\"",
-                "value": "HF THROAT"
-            },
-            {
-                "label": "IP65",
-                "value": "RATED"
-            }
-        ],        
-        "specifications": [
-            {
-                "label": "COAXIAL COMPONENT",
-                "value": "SINGLE 12\" NEO DRIVER WITH 3\" VC"
-            },
-            {
-                "label": "COAXIAL COMPONENT",
-                "value": "SINGLE 1.5\" NEO HF DRIVER WITH 3\" DIAPHRAGM"
-            },
-            {
-                "label": "SENSITIVITY @ 1W/1M",
-                "value": "101 DB"
-            },
-            {
-                "label": "Ω",
-                "value": "8"
-            },
-            {
-                "label": "RE Ω",
-                "value": "5.8"
-            },
-            {
-                "label": "SPL PEAK ",
-                "value": "124"
-            },
-            {
-                "label": "FREQ RESPONSE - 10DB",
-                "value": "60HZ TO 20 KHZ"
-            },
-            {
-                "label": "FREQ RESPONSE  +6 DB",
-                "value": "80 HZ TO 18 KHZ"
-            },
-            {
-                "label": "XOVER POINT",
-                "value": "1800HZ @ 18 DB"
-            },
-            {
-                "label": "RECOMMENDED HP FILTER",
-                "value": "60 HZ @ 48DB BW"
-            },
-            {
-                "label": "PEAK VOLTAGE HANDLING ",
-                "value": "90V @ 2 HOURS"
-            },
-            {
-                "label": "NET WEIGHT",
-                "value": "12 KG"
-            },
-            {
-                "label": "COVERAGE  H X V",
-                "value": "160"
-            },
-            {
-                "label": "GRILL",
-                "value": "1.2 MM SS GRILL"
-            },
-            {
-                "label": "FINISH",
-                "value": "STONE TEX WEATHERPROOF FINISH"
-            },
-            {
-                "label": "CONNECTORS",
-                "value": "NEUTRIK  SPEAKON "
-            },
-            {
-                "label": "CONNECTIONS ",
-                "value": "1+1- "
-            },
-            {
-                "label": "PASSIVE / BIAMP SWITCH",
-                "value": "YES"
-            },
-            {
-                "label": "HF PROTECTION",
-                "value": "YES"
-            },
-            {
-                "label": "HANDLES",
-                "value": "1"
-            },
-            {
-                "label": "POLE MOUNT",
-                "value": "YES"
-            },
-            {
-                "label": "WORKING TEMPERATURE",
-                "value": "0°C TO 75° C"
-            },
-            {
-                "label": "RECOMMENDED AMPLIFICATION",
-                "value": "X4 / X6 / X5.5D"
-            }
-        ],    
-        "applications": [
-            {
-                "label": "LIVE SOUND",
-                "value": "ZERO FEEDBACK ON LIVE STAGE "
-            },
-            {
-                "label": "DJ SYSTEM",
-                "value": "CLEAN BASS OUTPUT FOR DJ MONITORS"
-            },
-            {
-                "label": "PORTABLE AUDIO",
-                "value": "EASY AND LIGHT WEIGHT TO TRANSPORT"
-            },
-            {
-                "label": "INSTALLATIONS",
-                "value": "EASY TO INSTALL AND USE IN ALL YOUR INSTALLATIONS"
-            },
-            {
-                "label": "CINEMA",
-                "value": "IDEALLY SUITED FOR OUTDOOR CINEMAS"
-            }
-        ],
-        "power_title": "POWER OUTPUT",
-        "peak_power": [
-            {
-                "label": "750W RMS",
-                "value": "PASSIVE"
-            },
-            {
-                "label": "650W RMS",
-                "value": "BI-AMP LF"
-            },
-            {
-                "label": "110W RMS",
-                "value": "BI-AMP HF"
-            }
-        ]
-    }
+  "data": {
+    "title": "CXM12 COAXIAL MONITOR",
+    "folder_location": "/database/media/categories/cabinets/",
+    "images": ["CXM12.png"],
+    "features_top": [
+      {
+        "label": "124",
+        "value": "DB SPL"
+      },
+      {
+        "label": "12\"",
+        "value": "LF DRIVER"
+      },
+      {
+        "label": "8 OHMS",
+        "value": "IMPEDANCE"
+      },
+      {
+        "label": "BIRCH ",
+        "value": "PLYWOOD"
+      },
+      {
+        "label": "STONETEX",
+        "value": "COATING"
+      },
+      {
+        "label": "1.5\"",
+        "value": "HF THROAT"
+      },
+      {
+        "label": "IP65",
+        "value": "RATED"
+      }
+    ],
+    "specifications": [
+      {
+        "label": "COAXIAL COMPONENT",
+        "value": "SINGLE 12\" NEO DRIVER WITH 3\" VC"
+      },
+      {
+        "label": "COAXIAL COMPONENT",
+        "value": "SINGLE 1.5\" NEO HF DRIVER WITH 3\" DIAPHRAGM"
+      },
+      {
+        "label": "SENSITIVITY @ 1W/1M",
+        "value": "101 DB"
+      },
+      {
+        "label": "Ω",
+        "value": "8"
+      },
+      {
+        "label": "RE Ω",
+        "value": "5.8"
+      },
+      {
+        "label": "SPL PEAK ",
+        "value": "124"
+      },
+      {
+        "label": "FREQ RESPONSE - 10DB",
+        "value": "60HZ TO 20 KHZ"
+      },
+      {
+        "label": "FREQ RESPONSE  +6 DB",
+        "value": "80 HZ TO 18 KHZ"
+      },
+      {
+        "label": "XOVER POINT",
+        "value": "1800HZ @ 18 DB"
+      },
+      {
+        "label": "RECOMMENDED HP FILTER",
+        "value": "60 HZ @ 48DB BW"
+      },
+      {
+        "label": "PEAK VOLTAGE HANDLING ",
+        "value": "90V @ 2 HOURS"
+      },
+      {
+        "label": "NET WEIGHT",
+        "value": "12 KG"
+      },
+      {
+        "label": "COVERAGE  H X V",
+        "value": "160"
+      },
+      {
+        "label": "GRILL",
+        "value": "1.2 MM SS GRILL"
+      },
+      {
+        "label": "FINISH",
+        "value": "STONE TEX WEATHERPROOF FINISH"
+      },
+      {
+        "label": "CONNECTORS",
+        "value": "NEUTRIK  SPEAKON "
+      },
+      {
+        "label": "CONNECTIONS ",
+        "value": "1+1- "
+      },
+      {
+        "label": "PASSIVE / BIAMP SWITCH",
+        "value": "YES"
+      },
+      {
+        "label": "HF PROTECTION",
+        "value": "YES"
+      },
+      {
+        "label": "HANDLES",
+        "value": "1"
+      },
+      {
+        "label": "POLE MOUNT",
+        "value": "YES"
+      },
+      {
+        "label": "WORKING TEMPERATURE",
+        "value": "0°C TO 75° C"
+      },
+      {
+        "label": "RECOMMENDED AMPLIFICATION",
+        "value": "X4 / X6 / X5.5D"
+      }
+    ],
+    "applications": [
+      {
+        "label": "LIVE SOUND",
+        "value": "ZERO FEEDBACK ON LIVE STAGE "
+      },
+      {
+        "label": "DJ SYSTEM",
+        "value": "CLEAN BASS OUTPUT FOR DJ MONITORS"
+      },
+      {
+        "label": "PORTABLE AUDIO",
+        "value": "EASY AND LIGHT WEIGHT TO TRANSPORT"
+      },
+      {
+        "label": "INSTALLATIONS",
+        "value": "EASY TO INSTALL AND USE IN ALL YOUR INSTALLATIONS"
+      },
+      {
+        "label": "CINEMA",
+        "value": "IDEALLY SUITED FOR OUTDOOR CINEMAS"
+      }
+    ],
+    "power_title": "POWER OUTPUT",
+    "peak_power": [
+      {
+        "label": "750W RMS",
+        "value": "PASSIVE"
+      },
+      {
+        "label": "650W RMS",
+        "value": "BI-AMP LF"
+      },
+      {
+        "label": "110W RMS",
+        "value": "BI-AMP HF"
+      }
+    ]
+  }
 }

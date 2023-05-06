@@ -1,186 +1,184 @@
 {
-    "data": {
-        "title": "N8",
-        "folder_location": "/database/media/categories/speakers and hfs/",
-        "images": [
-            "N8.png"
-        ],
-        "features_top": [
-            {
-                "label": "4.5 MM",
-                "value": "XMAX"
-            },
-            {
-                "label": "NEO",
-                "value": "MAGNET"
-            },
-            {
-                "label": "2.5\"",
-                "value": "VOICE COIL"
-            },
-            {
-                "label": "1 YEAR",
-                "value": "WARRANTY"
-            },
-            {
-                "label": "18.3 TM",
-                "value": "BL"
-            },
-            {
-                "label": "375W RMS",
-                "value": "POWER"
-            },
-            {
-                "label": "8\"",
-                "value": "INCH"
-            }
-        ],
-        "#features_bottom": [],
-        "specifications": [
-            {
-                "label": "MAGNET",
-                "value": "NEO"
-            },
-            {
-                "label": "TYPE",
-                "value": "Midrange"
-            },
-            {
-                "label": "Nominal Diameter",
-                "value": "200 mm/8 in"
-            },
-            {
-                "label": "Rated Impedance",
-                "value": "16 ohm"
-            },
-            {
-                "label": "Nominal (RMS)",
-                "value": "375 W"
-            },
-            {
-                "label": "Continuous Program",
-                "value": "600 W"
-            },
-            {
-                "label": "Sensitivity(1w/1m)",
-                "value": "100 DB"
-            },
-            {
-                "label": "Frequency Range",
-                "value": "89Hz-7000Hz"
-            },
-            {
-                "label": "Voice Coil Diameter",
-                "value": "65 mm/2.5 in"
-            },
-            {
-                "label": "Voice Coil Material",
-                "value": "CCAWout/in"
-            },
-            {
-                "label": "Thiele Small Parameters",
-                "value": ""
-            },
-            {
-                "label": "Fs",
-                "value": "89 Hz "
-            },
-            {
-                "label": "Re",
-                "value": "11.8 ohm"
-            },
-            {
-                "label": "Qms",
-                "value": "4.87"
-            },
-            {
-                "label": "Qes",
-                "value": "0.41"
-            },
-            {
-                "label": "Qts",
-                "value": "0.39 "
-            },
-            {
-                "label": "Vas",
-                "value": "10.5L"
-            },
-            {
-                "label": "Sd",
-                "value": "0.022 m2"
-            },
-            {
-                "label": "Mms",
-                "value": "21.17 g"
-            },
-            {
-                "label": "BL",
-                "value": "4.5MM"
-            },
-            {
-                "label": "XMAX",
-                "value": "18.3 T.M"
-            },
-            {
-                "label": "Mounting Information",
-                "value": ""
-            },
-            {
-                "label": "Overall Diameter (A)",
-                "value": "φ209 mm/φ8.22 in"
-            },
-            {
-                "label": "Bolt Circle Diameter (B)",
-                "value": "φ196 mm/φ7.7 in"
-            },
-            {
-                "label": "Mount Baffle Cut-out (C)",
-                "value": "φ186 mm/φ7.3 in"
-            },
-            {
-                "label": "Depth (D)",
-                "value": "97.5 mm/3.83 in"
-            },
-            {
-                "label": "Bolt Hole Diameter (E)",
-                "value": "8-6mm/8-0.24 in"
-            },
-            {
-                "label": "Shipping   Information",
-                "value": ""
-            },
-            {
-                "label": "Net Weight         ( 1unit)",
-                "value": "9.6 kg"
-            },
-            {
-                "label": "Shipping Weight ( 1unit)",
-                "value": "10.6kg"
-            },
-            {
-                "label": "Package Size      ( 1unit)",
-                "value": "43x23x24 Cm"
-            }
-        ],
-        "#ideal_for": [],
-        "applications": [
-            {
-                "label": "LIVE SOUND",
-                "value": "100% WEATHER PROOF CONE"
-            },
-            {
-                "label": "DJ SYSTEM",
-                "value": "CRYSTAL CLEAR PUNCH "
-            },
-            {
-                "label": "ROAD SHOWS",
-                "value": "LONG THROW"
-            },
-            {
-                "label": "CINEMA",
-                "value": "CRISP AND CLEAR SOUND"
-            }
-        ],
-        "#peak_power": []
-    }
+  "data": {
+    "title": "N8",
+    "folder_location": "/database/media/categories/speakers and hfs/",
+    "images": ["N8.png"],
+    "features_top": [
+      {
+        "label": "4.5 MM",
+        "value": "XMAX"
+      },
+      {
+        "label": "NEO",
+        "value": "MAGNET"
+      },
+      {
+        "label": "2.5\"",
+        "value": "VOICE COIL"
+      },
+      {
+        "label": "1 YEAR",
+        "value": "WARRANTY"
+      },
+      {
+        "label": "18.3 TM",
+        "value": "BL"
+      },
+      {
+        "label": "375W RMS",
+        "value": "POWER"
+      },
+      {
+        "label": "8\"",
+        "value": "INCH"
+      }
+    ],
+    "#features_bottom": [],
+    "specifications": [
+      {
+        "label": "MAGNET",
+        "value": "NEO"
+      },
+      {
+        "label": "TYPE",
+        "value": "Midrange"
+      },
+      {
+        "label": "Nominal Diameter",
+        "value": "200 mm/8 in"
+      },
+      {
+        "label": "Rated Impedance",
+        "value": "16 ohm"
+      },
+      {
+        "label": "Nominal (RMS)",
+        "value": "375 W"
+      },
+      {
+        "label": "Continuous Program",
+        "value": "600 W"
+      },
+      {
+        "label": "Sensitivity(1w/1m)",
+        "value": "100 DB"
+      },
+      {
+        "label": "Frequency Range",
+        "value": "89Hz-7000Hz"
+      },
+      {
+        "label": "Voice Coil Diameter",
+        "value": "65 mm/2.5 in"
+      },
+      {
+        "label": "Voice Coil Material",
+        "value": "CCAWout/in"
+      },
+      {
+        "label": "Thiele Small Parameters",
+        "value": ""
+      },
+      {
+        "label": "Fs",
+        "value": "89 Hz "
+      },
+      {
+        "label": "Re",
+        "value": "11.8 ohm"
+      },
+      {
+        "label": "Qms",
+        "value": "4.87"
+      },
+      {
+        "label": "Qes",
+        "value": "0.41"
+      },
+      {
+        "label": "Qts",
+        "value": "0.39 "
+      },
+      {
+        "label": "Vas",
+        "value": "10.5L"
+      },
+      {
+        "label": "Sd",
+        "value": "0.022 m2"
+      },
+      {
+        "label": "Mms",
+        "value": "21.17 g"
+      },
+      {
+        "label": "BL",
+        "value": "4.5MM"
+      },
+      {
+        "label": "XMAX",
+        "value": "18.3 T.M"
+      },
+      {
+        "label": "Mounting Information",
+        "value": ""
+      },
+      {
+        "label": "Overall Diameter (A)",
+        "value": "φ209 mm/φ8.22 in"
+      },
+      {
+        "label": "Bolt Circle Diameter (B)",
+        "value": "φ196 mm/φ7.7 in"
+      },
+      {
+        "label": "Mount Baffle Cut-out (C)",
+        "value": "φ186 mm/φ7.3 in"
+      },
+      {
+        "label": "Depth (D)",
+        "value": "97.5 mm/3.83 in"
+      },
+      {
+        "label": "Bolt Hole Diameter (E)",
+        "value": "8-6mm/8-0.24 in"
+      },
+      {
+        "label": "Shipping   Information",
+        "value": ""
+      },
+      {
+        "label": "Net Weight         ( 1unit)",
+        "value": "9.6 kg"
+      },
+      {
+        "label": "Shipping Weight ( 1unit)",
+        "value": "10.6kg"
+      },
+      {
+        "label": "Package Size      ( 1unit)",
+        "value": "43x23x24 Cm"
+      }
+    ],
+    "#ideal_for": [],
+    "applications": [
+      {
+        "label": "LIVE SOUND",
+        "value": "100% WEATHER PROOF CONE"
+      },
+      {
+        "label": "DJ SYSTEM",
+        "value": "CRYSTAL CLEAR PUNCH "
+      },
+      {
+        "label": "ROAD SHOWS",
+        "value": "LONG THROW"
+      },
+      {
+        "label": "CINEMA",
+        "value": "CRISP AND CLEAR SOUND"
+      }
+    ],
+    "#peak_power": []
+  }
 }

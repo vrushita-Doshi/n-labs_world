@@ -1,16 +1,13 @@
 {
-    "data": {
-        "title": "X2.5D 2000 WATT AMPLIFIER",
-        "folder_location": "/database/media/categories/amplifiers/",
-        "images": [
-            "X5.5D.png",
-            "X5.5D.png"
-        ],
-        "features_top": [],
-        "features_bottom": [],
-        "specifications": [],
-        "ideal_for": [],
-        "applications": [],
-        "peak_power":[]
-    }
+  "data": {
+    "title": "X2.5D 2000 WATT AMPLIFIER",
+    "folder_location": "/database/media/categories/amplifiers/",
+    "images": ["X5.5D.png", "X5.5D.png"],
+    "features_top": [],
+    "features_bottom": [],
+    "specifications": [],
+    "ideal_for": [],
+    "applications": [],
+    "peak_power": []
+  }
 }
