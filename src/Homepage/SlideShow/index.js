@@ -7,12 +7,14 @@ import img2 from "../../Media/slider/2.jpg";
 import img3 from "../../Media/slider/3.jpg";
 import img4 from "../../Media/slider/4.jpg";
 import img5 from "../../Media/slider/5.jpg";
+import img6 from "../../Media/slider/6.jpg";
+import img7 from "../../Media/slider/7.jpg";
 
 function MySlideShow() {
   const [slideImages] = useState([
     {
       url: img1,
-      title: "Get high fidelity<br />sound and Next generation audio",
+      title: "BUILT TO PERFORM AGAINST ALL THE CHALLENGES",
       redirect: "/products/amplifiers",
     },
     {
@@ -34,6 +36,16 @@ function MySlideShow() {
       url: img5,
       title: "THE UNIQUE ALL WEATHER CABINETS",
       redirect: "/products/cabinets",
+    },
+    {
+      url: img6,
+      title: "YOU SAY AND WE MAKE IT",
+      redirect: "/products/amplifiers",
+    },
+    {
+      url: img7,
+      title: "PROUDLY DESIGNED AND BUILT IN INDIA",
+      redirect: "/products/amplifiers",
     },
   ]);
   const sliderSettings = {
