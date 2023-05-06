@@ -149,7 +149,7 @@ function Supports() {
               <br />
               Mo. 7575803454
               <br />
-              Delivery Time: 12 p.m. to 4 p.m.  
+              Delivery Time: 12 p.m. to 4 p.m.
             </p>
           </div>
           <div>

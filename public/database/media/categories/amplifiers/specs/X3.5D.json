@@ -13,22 +13,22 @@
       { "label": "DSP", "value": "ON-BOARD" }
     ],
     "features_bottom": [
-      { "label": "Digital class H+ TECHNOLOGY" },
-      { "label": "INBUILT DSP 32BIT 96 KHZ AD/DA PROCESSING" },
+      { "label": "Digital class H+ TECHNOLOGY" },
+      { "label": "INBUILT DSP 32BIT 96 KHZ AD/DA PROCESSING" },
       { "label": "PARAMETRIC & GRAPHIC EQ ON INPUT & OUTPUT PER CHANNEL" },
       { "label": "HIGH & LOW SHELF" },
       {
-        "label": "INBUILT 2 SEPARATE XOVERS WORKING IN 12/18/24/48 DB OCTAVE BW/LR/BS"
+        "label": "INBUILT 2 SEPARATE XOVERS WORKING IN 12/18/24/48 DB OCTAVE BW/LR/BS"
       },
       { "label": "HIGHEST QUALITY LIMITER & COMPRESSOR" },
       { "label": "INPUT AND OUTPUT DELAY" },
-      { "label": "SEPARATE GAIN CONTROL ON INPUT AND OUTPUT." },
+      { "label": "SEPARATE GAIN CONTROL ON INPUT AND OUTPUT." },
       {
         "label": "30 PRESETS AND CUSTOMISABLE FRONT DISPLAY WITH FULL CONTROL"
       },
-      { "label": "USB CONNECTIVITY WITH USER FRIENDLY SOFTWARE" },
+      { "label": "USB CONNECTIVITY WITH USER FRIENDLY SOFTWARE" },
       { "label": "INBUILT PINK NOISE/SINEWAVE GENERATOR" },
-      { "label": "PLUS ALL THE FEATURES OF X5 & X7 AMPLIFIER" }
+      { "label": "PLUS ALL THE FEATURES OF X5 & X7 AMPLIFIER" }
     ],
     "specifications": [
       { "label": "8 Ω POWER OUTPUT *", "value": "2 X 1000 W" },
