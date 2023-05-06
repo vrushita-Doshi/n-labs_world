@@ -57,11 +57,11 @@ function BottomContent() {
         <div className="container align-center fix-color">
           <div>
             COPYRIGHT &copy; N-LABS INDIA&nbsp;&nbsp;|&nbsp;&nbsp;
-            <a href="/database/media/policies/terms.html">
+            <a target='_blank' href="/database/media/policies/terms.html">
               Terms &amp; Conditions
             </a>
             &nbsp;&nbsp;|&nbsp;&nbsp;
-            <a href="/database/media/policies/privacy.html">Privacy Policy</a>
+            <a target='_blank' href="/database/media/policies/privacy.html">Privacy Policy</a>
           </div>
         </div>
       </div>
