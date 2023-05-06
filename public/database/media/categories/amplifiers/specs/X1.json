@@ -81,7 +81,7 @@
       { "label": "CLASS", "value": "H STAGE 5" },
       { "label": "8 Ω BRIDGE *", "value": "N/A" },
       { "label": "4 Ω BRIDGE *", "value": "N/A" },
-      { "label": "FREQUENCY RESPONSE", "value": "+/- 0.1DB 20HZ – 20KHZ" },
+      { "label": "FREQUENCY RESPONSE", "value": "+/- 0.1DB 20HZ - 20KHZ" },
       { "label": "THD", "value": "<0.01 DB @ 8Ω 1 KHZ" },
       { "label": "SN RATIO", "value": "108 DB" },
       { "label": "SLEW RATE", "value": "60V / US" },
@@ -91,7 +91,7 @@
       { "label": "Input Impedance", "value": "10K / 20K" },
       { "label": "Input Sensitivity", "value": "0.775V / 1.4V" },
       { "label": "PEAK OUTPUT VOLTAGE", "value": "129V " },
-      { "label": "Working voltage", "value": "200V – 245 V 50/60 HZ" },
+      { "label": "Working voltage", "value": "200V - 245 V 50/60 HZ" },
       { "label": "Net weight", "value": "39  KG" }
     ],
     "ideal_for": [

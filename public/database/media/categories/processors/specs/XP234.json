@@ -18,7 +18,7 @@
       { "label": "MONO STEREO LED", "value": "LED" },
       { "label": "OTHER FEATURES", "value": "" },
       { "label": "SEPARATE GAIN", "value": "" },
-      { "label": "MUTE SWITCHS", "value": "" },
+      { "label": "MUTE SWITCHES", "value": "" },
       { "label": "20HZ TO 20 KHZ RANGE", "value": "" }
     ],
     "#specifications": [
@@ -30,7 +30,7 @@
       { "label": "CLASS", "value": "H STAGE 3" },
       { "label": "8 Ω BRIDGE *", "value": "3500 W " },
       { "label": "4 Ω BRIDGE *", "value": "5000 W" },
-      { "label": "FREQUENCY RESPONSE", "value": "+/- 0.1DB 20HZ – 20KHZ" },
+      { "label": "FREQUENCY RESPONSE", "value": "+/- 0.1DB 20HZ - 20KHZ" },
       { "label": "THD", "value": "<0.01 DB @ 8Ω 1 KHZ" },
       { "label": "SN RATIO", "value": "108 DB" },
       { "label": "SLEW RATE", "value": "60V / US" },
@@ -40,7 +40,7 @@
       { "label": "Input IMPEDANCE", "value": "10K / 20K" },
       { "label": "Input Sensitivity", "value": "0.775V / 1.0V / 1.4V" },
       { "label": "PEAK OUTPUT VOLTAGE", "value": "100V" },
-      { "label": "Working voltage", "value": "190V – 263 V 50/60 HZ" },
+      { "label": "Working voltage", "value": "190V - 263 V 50/60 HZ" },
       { "label": "Net weight", "value": "33 KG" }
     ],
     "#ideal_for": [

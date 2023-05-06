@@ -8,7 +8,7 @@
       { "label": "99 FX", "value": "ONBOARD" },
       { "label": "INBUILT", "value": "SOUNDCARD" },
       { "label": "COMBO", "value": "XLR" },
-      { "label": "48V", "value": "PHONTOM POWER" },
+      { "label": "48V", "value": "PHANTOM POWER" },
       { "label": "C-TYPE", "value": "POWER PORT" },
       { "label": "USB", "value": "SUPPORT" }
     ],
