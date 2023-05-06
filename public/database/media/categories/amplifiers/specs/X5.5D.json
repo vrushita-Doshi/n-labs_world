@@ -1,217 +1,215 @@
 {
-    "data": {
-        "title": "X5.5D 5000 WATT AMPLIFIER",
-        "folder_location": "/database/media/categories/amplifiers/",
-        "images": [
-            "X5.5D.png"
-        ],
-        "features_top": [
-            {
-                "label": "H+",
-                "value": "CLASS"
-            },
-            {
-                "label": "ZERO CLIP",
-                "value": "TECHNOLOGY"
-            },
-            {
-                "label": "SMT",
-                "value": "CIRCUIT"
-            },
-            {
-                "label": "5 YEAR",
-                "value": "WARRANTY"
-            },
-            {
-                "label": "BIS",
-                "value": "CERTIFIED"
-            },
-            {
-                "label": "4",
-                "value": "FANS"
-            },
-            {
-                "label": "DSP",
-                "value": "ON-BOARD"
-            }
-        ],
-        "features_bottom": [
-            {
-                "label": "Digitel class H+ TECHNOLOGY",
-                "value": ""
-            },
-            {
-                "label": "INBUILT DSP 32BIT 96 KHZ AD/DA PROCESSING",
-                "value": ""
-            },
-            {
-                "label": "PARAMETRIC & GRAPHIC EQ ON INPUT & OUTPUT PER CHANNEL",
-                "value": ""
-            },
-            {
-                "label": "HIGH & LOW SHELF",
-                "value": ""
-            },
-            {
-                "label": "INBUILT 2 SEPARATE XOVERS WORKING IN 12/18/24/48 DB OCTAVE BW/LR/BS",
-                "value": ""
-            },
-            {
-                "label": "HIGHEST QUALITY LIMITER & COMPRESSOR",
-                "value": ""
-            },
-            {
-                "label": "INPUT AND OUTPUT DELAY",
-                "value": ""
-            },
-            {
-                "label": "SEPARATE GAIN CONTROL ON INPUT AND OUTPUT.",
-                "value": ""
-            },
-            {
-                "label": "30 PRESETS AND CUSTOMISABLE FRONT DISPLAY WITH FULL CONTROL",
-                "value": ""
-            },
-            {
-                "label": "USB CONNECTIVITY WITH USER FRIENDLY SOFTWARE",
-                "value": ""
-            },
-            {
-                "label": "INBUILT PINK NOISE/SINEWAVE GENERATOR",
-                "value": ""
-            },
-            {
-                "label": "PLUS ALL THE FEATURES OF X5 & X7 AMPLIFIER",
-                "value": ""
-            }
-        ],
-        "specifications": [
-            {
-                "label": "8 Ω POWER OUTPUT *",
-                "value": "2 X 1500 W"
-            },
-            {
-                "label": "4 Ω POWER OUTPUT *",
-                "value": "2 X 2250 W"
-            },
-            {
-                "label": "2 Ω POWER OUTPUT *",
-                "value": "N/A"
-            },
-            {
-                "label": "8 Ω POWER OUTPUT PEAK*",
-                "value": "2 X 1850 W"
-            },
-            {
-                "label": "4 Ω POWER OUTPUT PEAK *",
-                "value": "2 X 2500 W"
-            },
-            {
-                "label": "CLASS",
-                "value": "H+"
-            },
-            {
-                "label": "8 Ω BRIDGE *",
-                "value": "1 X 5500 W"
-            },
-            {
-                "label": "4 Ω BRIDGE *",
-                "value": "1 X 4000 W"
-            },
-            {
-                "label": "FREQUENCY RESPONSE",
-                "value": "+/- 0.1DB 20HZ – 20KHZ"
-            },
-            {
-                "label": "THD",
-                "value": "<0.01 DB @ 8Ω 1 KHZ"
-            },
-            {
-                "label": "SN RATIO",
-                "value": "106 DB"
-            },
-            {
-                "label": "SLEW RATE",
-                "value": "60V / US"
-            },
-            {
-                "label": "Damping Factor",
-                "value": ">2000"
-            },
-            {
-                "label": "Crosstalk",
-                "value": "<-70 DB"
-            },
-            {
-                "label": "TOTAL FANS",
-                "value": "4"
-            },
-            {
-                "label": "Input Impidance",
-                "value": "10K / 20K"
-            },
-            {
-                "label": "Input Sensitivity",
-                "value": "0.775V / 1.0V / 1.4V"
-            },
-            {
-                "label": "PEAK OUTPUT VOLTAGE",
-                "value": "120V"
-            },
-            {
-                "label": "Working voltage",
-                "value": "190V – 263 V 50/60 HZ"
-            },
-            {
-                "label": "Net weight",
-                "value": "39 KG"
-            }
-        ],
-        "ideal_for": [
-            {
-                "label": "SUBWOOFERS",
-                "value": "HUGE POWER OUTPUT GIVE EXCEPTIONALLY POWERFULL BASS"
-            },
-            {
-                "label": "LINE ARRAYS",
-                "value": "CRISP AND CEAR SOUND"
-            },
-            {
-                "label": "PREMIUM HIGHPOWER TRANSDUCERS",
-                "value": "LOWEST DISTORTION"
-            }
-        ],
-        "applications": [
-            {
-                "label": "LIVE SOUND",
-                "value": "WORK HORSE TO PERFORME IN EXTREEM CONDITIONS"
-            },
-            {
-                "label": "ROAD SHOWS",
-                "value": "ROBUST CONSTRUCTION MADE FOR ROAD SHOWS"
-            },
-            {
-                "label": "PORTABLE AUDIO",
-                "value": "EASY TO TRANSPORT DUE TO LIGHT WEIGHT"
-            },
-            {
-                "label": "INSTALLATIONS",
-                "value": "4 SIDE MOUNTING MAKES IT IDEAL TOBE INSTALLED IN RACKS"
-            },
-            {
-                "label": "CENIMA",
-                "value": "EASY TO CONFIGURE IN ALL YOUR EXISITING CONFIGIRATIONS"
-            }
-        ],
-        "peak_power": [
-            {
-                "label": "8Ω",
-                "value": "2 X 1850 W"
-            },
-            {
-                "label": "4Ω",
-                "value": "2 X 3350 W"
-            }
-        ]
-    }
+  "data": {
+    "title": "X5.5D 5000 WATT AMPLIFIER",
+    "folder_location": "/database/media/categories/amplifiers/",
+    "images": ["X5.5D.png"],
+    "features_top": [
+      {
+        "label": "H+",
+        "value": "CLASS"
+      },
+      {
+        "label": "ZERO CLIP",
+        "value": "TECHNOLOGY"
+      },
+      {
+        "label": "SMT",
+        "value": "CIRCUIT"
+      },
+      {
+        "label": "5 YEAR",
+        "value": "WARRANTY"
+      },
+      {
+        "label": "BIS",
+        "value": "CERTIFIED"
+      },
+      {
+        "label": "4",
+        "value": "FANS"
+      },
+      {
+        "label": "DSP",
+        "value": "ON-BOARD"
+      }
+    ],
+    "features_bottom": [
+      {
+        "label": "Digital class H+ TECHNOLOGY",
+        "value": ""
+      },
+      {
+        "label": "INBUILT DSP 32BIT 96 KHZ AD/DA PROCESSING",
+        "value": ""
+      },
+      {
+        "label": "PARAMETRIC & GRAPHIC EQ ON INPUT & OUTPUT PER CHANNEL",
+        "value": ""
+      },
+      {
+        "label": "HIGH & LOW SHELF",
+        "value": ""
+      },
+      {
+        "label": "INBUILT 2 SEPARATE XOVERS WORKING IN 12/18/24/48 DB OCTAVE BW/LR/BS",
+        "value": ""
+      },
+      {
+        "label": "HIGHEST QUALITY LIMITER & COMPRESSOR",
+        "value": ""
+      },
+      {
+        "label": "INPUT AND OUTPUT DELAY",
+        "value": ""
+      },
+      {
+        "label": "SEPARATE GAIN CONTROL ON INPUT AND OUTPUT.",
+        "value": ""
+      },
+      {
+        "label": "30 PRESETS AND CUSTOMISABLE FRONT DISPLAY WITH FULL CONTROL",
+        "value": ""
+      },
+      {
+        "label": "USB CONNECTIVITY WITH USER FRIENDLY SOFTWARE",
+        "value": ""
+      },
+      {
+        "label": "INBUILT PINK NOISE/SINEWAVE GENERATOR",
+        "value": ""
+      },
+      {
+        "label": "PLUS ALL THE FEATURES OF X5 & X7 AMPLIFIER",
+        "value": ""
+      }
+    ],
+    "specifications": [
+      {
+        "label": "8 Ω POWER OUTPUT *",
+        "value": "2 X 1500 W"
+      },
+      {
+        "label": "4 Ω POWER OUTPUT *",
+        "value": "2 X 2250 W"
+      },
+      {
+        "label": "2 Ω POWER OUTPUT *",
+        "value": "N/A"
+      },
+      {
+        "label": "8 Ω POWER OUTPUT PEAK*",
+        "value": "2 X 1850 W"
+      },
+      {
+        "label": "4 Ω POWER OUTPUT PEAK *",
+        "value": "2 X 2500 W"
+      },
+      {
+        "label": "CLASS",
+        "value": "H+"
+      },
+      {
+        "label": "8 Ω BRIDGE *",
+        "value": "1 X 5500 W"
+      },
+      {
+        "label": "4 Ω BRIDGE *",
+        "value": "1 X 4000 W"
+      },
+      {
+        "label": "FREQUENCY RESPONSE",
+        "value": "+/- 0.1DB 20HZ – 20KHZ"
+      },
+      {
+        "label": "THD",
+        "value": "<0.01 DB @ 8Ω 1 KHZ"
+      },
+      {
+        "label": "SN RATIO",
+        "value": "106 DB"
+      },
+      {
+        "label": "SLEW RATE",
+        "value": "60V / US"
+      },
+      {
+        "label": "Damping Factor",
+        "value": ">2000"
+      },
+      {
+        "label": "Crosstalk",
+        "value": "<-70 DB"
+      },
+      {
+        "label": "TOTAL FANS",
+        "value": "4"
+      },
+      {
+        "label": "Input Impedance",
+        "value": "10K / 20K"
+      },
+      {
+        "label": "Input Sensitivity",
+        "value": "0.775V / 1.0V / 1.4V"
+      },
+      {
+        "label": "PEAK OUTPUT VOLTAGE",
+        "value": "120V"
+      },
+      {
+        "label": "Working voltage",
+        "value": "190V – 263 V 50/60 HZ"
+      },
+      {
+        "label": "Net weight",
+        "value": "39 KG"
+      }
+    ],
+    "ideal_for": [
+      {
+        "label": "SUBWOOFERS",
+        "value": "HUGE POWER OUTPUT GIVE EXCEPTIONALLY POWERFUL BASS"
+      },
+      {
+        "label": "LINE ARRAYS",
+        "value": "CRISP AND CLEAR SOUND"
+      },
+      {
+        "label": "PREMIUM HIGHPOWER TRANSDUCERS",
+        "value": "LOWEST DISTORTION"
+      }
+    ],
+    "applications": [
+      {
+        "label": "LIVE SOUND",
+        "value": "WORK HORSE TO PERFORM IN EXTREME CONDITIONS"
+      },
+      {
+        "label": "ROAD SHOWS",
+        "value": "ROBUST CONSTRUCTION MADE FOR ROAD SHOWS"
+      },
+      {
+        "label": "PORTABLE AUDIO",
+        "value": "EASY TO TRANSPORT DUE TO LIGHT WEIGHT"
+      },
+      {
+        "label": "INSTALLATIONS",
+        "value": "4 SIDE MOUNTING MAKES IT IDEAL TO BE INSTALLED IN RACKS"
+      },
+      {
+        "label": "CINEMA",
+        "value": "EASY TO CONFIGURE IN ALL YOUR EXISTING CONFIGURATIONS"
+      }
+    ],
+    "peak_power": [
+      {
+        "label": "8Ω",
+        "value": "2 X 1850 W"
+      },
+      {
+        "label": "4Ω",
+        "value": "2 X 3350 W"
+      }
+    ]
+  }
 }

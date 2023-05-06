@@ -16,7 +16,7 @@
             },
             {
                 "label": "4 OHMS",
-                "value": "IMPIDANCE"
+                "value": "IMPEDANCE"
             },
             {
                 "label": "BIRCH ",
@@ -42,7 +42,7 @@
             },
             {
                 "label": "HF DRIVER",
-                "value": "SINGLE 1.5\" NEO HF DRIVER WITH 3\" DIAPHRAME"
+                "value": "SINGLE 1.5\" NEO HF DRIVER WITH 3\" DIAPHRAGM"
             },
             {
                 "label": "SENSITIVITY @ 1W/1M",
@@ -73,7 +73,7 @@
                 "value": "1800HZ @ 18 DB"
             },
             {
-                "label": "RECOMENDED HP FILTER",
+                "label": "RECOMMENDED HP FILTER",
                 "value": "90 - 120 HZ @ 48DB BW"
             },
             {
@@ -125,19 +125,19 @@
                 "value": "32"
             },
             {
-                "label": "WORKING TEMPRATURE",
+                "label": "WORKING TEMPERATURE",
                 "value": "0°C TO 75° C"
             },
             {
-                "label": "HANDELS",
+                "label": "HANDLES",
                 "value": "2"
             },
             {
-                "label": "RECOMENDED AMPLIFICATION",
+                "label": "RECOMMENDED AMPLIFICATION",
                 "value": "1 X2.5D FOR 8 TOPS"
             },
             {
-                "label": "RECOMENDED AMPLIFICATION",
+                "label": "RECOMMENDED AMPLIFICATION",
                 "value": "1 X3 FOR 2 TOPS"
             }
         ],

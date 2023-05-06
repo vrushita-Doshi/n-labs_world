@@ -8,7 +8,7 @@
       { "label": "12\" NEO", "value": "MF DRIVER" },
       { "label": "4\" CCAW", "value": "VOICE COIL" },
       { "label": "4 NEO", "value": "HF DRIVERS" },
-      { "label": "4\" ", "value": "TITANIUM DIAPHRAME" },
+      { "label": "4\" ", "value": "TITANIUM DIAPHRAGM" },
       { "label": "2\"", "value": "HF THROAT" },
       { "label": "IP65", "value": "RATED" }
     ],
@@ -19,7 +19,7 @@
       },
       {
         "label": "HF DRIVER",
-        "value": "4 PCS  2\" NEO HF DRIVER WITH 4\" DIAPHRAME"
+        "value": "4 PCS  2\" NEO HF DRIVER WITH 4\" DIAPHRAGM"
       },
       { "label": "SENSITIVITY @ 1W/1M", "value": "101 DB MF @ 1 M" },
       { "label": "SENSITIVITY @ 1W/1M", "value": "112 DB HF @ 1 M" },
@@ -27,7 +27,7 @@
       { "label": "FREQ RESPONSE - 10DB", "value": "63 HZ TO 20 KHZ" },
       { "label": "FREQ RESPONSE  +6 DB", "value": "120HZ TO 17 KHZ" },
       { "label": "XOVER POINT", "value": "1800HZ @ 18 DB" },
-      { "label": "RECOMENDED HP FILTER", "value": "90 - 120 HZ @ 48DB BW" },
+      { "label": "RECOMMENDED HP FILTER", "value": "90 - 120 HZ @ 48DB BW" },
       { "label": "PEAK VOLTAGE HANDLING ", "value": "120V @ 8 HOURS" },
       { "label": "NET WEIGHT", "value": "45 KG" },
       { "label": "COVERAGE  H X V", "value": "90 X 90" },
@@ -43,10 +43,10 @@
       { "label": "PASSIVE / BIAMP SWITCH", "value": "NO" },
       { "label": "HF PROTECTION", "value": "NO" },
       { "label": "MAX ARRAY PER FRAME", "value": "4" },
-      { "label": "WORKING TEMPRATURE", "value": "0°C TO 75° C" },
-      { "label": "HANDELS", "value": "2" },
-      { "label": "RECOMENDED AMPLIFICATION", "value": "1 X2.5D FOR 2 TOPS" },
-      { "label": "RECOMENDED AMPLIFICATION", "value": "1 X5.5D FOR 1 TOPS" }
+      { "label": "WORKING TEMPERATURE", "value": "0°C TO 75° C" },
+      { "label": "HANDLES", "value": "2" },
+      { "label": "RECOMMENDED AMPLIFICATION", "value": "1 X2.5D FOR 2 TOPS" },
+      { "label": "RECOMMENDED AMPLIFICATION", "value": "1 X5.5D FOR 1 TOPS" }
     ],
     "applications": [
       {
@@ -63,8 +63,8 @@
         "value": "FAIL SAFE HARD DESIGNED FOR USER SAFETY "
       },
       {
-        "label": "CENIMA",
-        "value": "IDEALLY SUITED FOR OPEN THEATERS AND DRIVE IN CENIMAS"
+        "label": "CINEMA",
+        "value": "IDEALLY SUITED FOR OPEN THEATERS AND DRIVE IN CINEMAS"
       }
     ],
     "power_title": "POWER OUTPUT",

@@ -163,7 +163,7 @@
                 "value": "2"
             },
             {
-                "label": "Input Impidance",
+                "label": "Input Impedance",
                 "value": "10K / 20K"
             },
             {
@@ -194,17 +194,17 @@
             },
             {
                 "label": "STAGE MONITORS",
-                "value": "REDUCES DISTORTATION TO PREVENT FEEDBACK"
+                "value": "REDUCES DISTORTION TO PREVENT FEEDBACK"
             }
         ],
         "applications": [
             {
                 "label": "LIVE SOUND",
-                "value": "MADE TO PERFORM IN EXTREEM CONDITIONS"
+                "value": "MADE TO PERFORM IN EXTREME CONDITIONS"
             },
             {
                 "label": "ROAD SHOWS",
-                "value": "EXTREEMLY ROBUST CONSTRUCTION"
+                "value": "EXTREMELY ROBUST CONSTRUCTION"
             },
             {
                 "label": "PORTABLE AUDIO",
@@ -215,7 +215,7 @@
                 "value": "4 SIDE MOUNTING MAKES IT PERFACT FOR YOUR RACKS"
             },
             {
-                "label": "CENIMA",
+                "label": "CINEMA",
                 "value": "FLEXIBILITY TO CONFIGURE WITH ANY SYSTEM"
             }
         ],

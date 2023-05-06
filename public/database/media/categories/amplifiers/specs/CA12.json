@@ -74,7 +74,7 @@
       { "label": "Damping Factor", "value": ">1000" },
       { "label": "Crosstalk", "value": "<-70 DB" },
       { "label": "TOTAL FANS", "value": "4" },
-      { "label": "Input Impidance", "value": "10K / 20K" },
+      { "label": "Input Impedance", "value": "10K / 20K" },
       { "label": "Input Sensitivity", "value": "0.775V / 1.0V / 1.4V" },
       { "label": "PEAK OUTPUT VOLTAGE", "value": "69 V" },
       { "label": "Working voltage", "value": "190V – 263 V 50/60 HZ" },
@@ -88,21 +88,21 @@
       { "label": "PORTABLE AUDIO", "value": "EASY TO TRANSPORT" },
       {
         "label": "STAGE MONITORS",
-        "value": "REDUCES DISTORTATION TO PREVENT FEEDBACK"
+        "value": "REDUCES DISTORTION TO PREVENT FEEDBACK"
       }
     ],
     "applications": [
       {
         "label": "LIVE SOUND",
-        "value": "MADE TO PERFORM IN EXTREEM CONDITIONS"
+        "value": "MADE TO PERFORM IN EXTREME CONDITIONS"
       },
-      { "label": "ROAD SHOWS", "value": "EXTREEMLY ROBUST CONSTRUCTION" },
+      { "label": "ROAD SHOWS", "value": "EXTREMELY ROBUST CONSTRUCTION" },
       { "label": "PORTABLE AUDIO", "value": "VERY LIGHT WEIGHT" },
       {
         "label": "INSTALLATIONS",
         "value": "4 SIDE MOUNTING MAKES IT PERFACT FOR YOUR RACKS"
       },
-      { "label": "CENIMA", "value": "FLEXIBILITY TO CONFIGURE WITH ANY SYSTEM" }
+      { "label": "CINEMA", "value": "FLEXIBILITY TO CONFIGURE WITH ANY SYSTEM" }
     ],
     "peak_power": [
       { "label": "8 OHMS", "value": "2 X 750 W" },

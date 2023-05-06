@@ -14,9 +14,9 @@
     ],
     "features_bottom": [
       { "label": "easy to use" },
-      { "label": "IDEAL FOR INSTUMENTS" },
+      { "label": "IDEAL FOR INSTRUMENTS" },
       { "label": "High Quality Capsule for Zero Feedback TECH." },
-      { "label": "2 YEAR LIMITED WARRENTY" }
+      { "label": "2 YEAR LIMITED WARRANTY" }
     ],
     "ideal_for": [
       {
@@ -29,8 +29,8 @@
     "#specifications": [],
     "applications": [
       { "label": "LIVE SOUND", "value": "CLEAN AND CLEAR SOUND" },
-      { "label": "PORTABLE AUDIO", "value": "ALL ENVROMENT FRIENDLY" },
-      { "label": "INSTALLATIONS", "value": "IDEAL FOR MULTIPLE USEAGES" }
+      { "label": "PORTABLE AUDIO", "value": "ALL ENVIRONMENT FRIENDLY" },
+      { "label": "INSTALLATIONS", "value": "IDEAL FOR MULTIPLE USAGES" }
     ],
     "#power_title": "VARIANTS",
     "#peak_power": [

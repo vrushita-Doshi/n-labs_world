@@ -17,7 +17,7 @@
       { "label": "PHASE SWITCH", "value": "SWITCH" },
       { "label": "MONO STEREO LED", "value": "LED" },
       { "label": "OTHER FEATURES", "value": "" },
-      { "label": "SEPRATE GAIN", "value": "" },
+      { "label": "SEPARATE GAIN", "value": "" },
       { "label": "MUTE SWITCHS", "value": "" },
       { "label": "20HZ TO 20 KHZ RANGE", "value": "" }
     ],
@@ -37,7 +37,7 @@
       { "label": "Damping Factor", "value": ">1000" },
       { "label": "Crosstalk", "value": "<-70 DB" },
       { "label": "TOTAL FANS", "value": "4" },
-      { "label": "Input Impidance", "value": "10K / 20K" },
+      { "label": "Input IMPEDANCE", "value": "10K / 20K" },
       { "label": "Input Sensitivity", "value": "0.775V / 1.0V / 1.4V" },
       { "label": "PEAK OUTPUT VOLTAGE", "value": "100V" },
       { "label": "Working voltage", "value": "190V – 263 V 50/60 HZ" },
@@ -46,15 +46,15 @@
     "#ideal_for": [
       {
         "label": "SUBWOOFERS",
-        "value": "HUGE POWER OUTPUT GIVE EXCEPTIONALLY POWERFULL BASS"
+        "value": "HUGE POWER OUTPUT GIVE EXCEPTIONALLY POWERFUL BASS"
       },
-      { "label": "LINE ARRAYS", "value": "CRISP AND CEAR SOUND" },
+      { "label": "LINE ARRAYS", "value": "CRISP AND CLEAR SOUND" },
       { "label": "PREMIUM HIGHPOWER TRANSDUCERS", "value": "LOWEST DISTORTION" }
     ],
     "#applications": [
       {
         "label": "LIVE SOUND",
-        "value": "WORK HORSE TO PERFORME IN EXTREEM CONDITIONS"
+        "value": "WORK HORSE TO PERFORM IN EXTREME CONDITIONS"
       },
       {
         "label": "ROAD SHOWS",
@@ -66,11 +66,11 @@
       },
       {
         "label": "INSTALLATIONS",
-        "value": "4 SIDE MOUNTING MAKES IT IDEAL TOBE INSTALLED IN RACKS"
+        "value": "4 SIDE MOUNTING MAKES IT IDEAL TO BE INSTALLED IN RACKS"
       },
       {
-        "label": "CENIMA",
-        "value": "EASY TO CONFIGURE IN ALL YOUR EXISITING CONFIGIRATIONS"
+        "label": "CINEMA",
+        "value": "EASY TO CONFIGURE IN ALL YOUR EXISTING CONFIGURATIONS"
       }
     ],
     "#peak_power": [

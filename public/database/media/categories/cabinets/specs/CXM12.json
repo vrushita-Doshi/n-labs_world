@@ -16,7 +16,7 @@
             },
             {
                 "label": "8 OHMS",
-                "value": "IMPIDANCE"
+                "value": "IMPEDANCE"
             },
             {
                 "label": "BIRCH ",
@@ -37,12 +37,12 @@
         ],        
         "specifications": [
             {
-                "label": "COAXAIL COMPONET",
+                "label": "COAXIAL COMPONENT",
                 "value": "SINGLE 12\" NEO DRIVER WITH 3\" VC"
             },
             {
-                "label": "COAXAIL COMPONET",
-                "value": "SINGLE 1.5\" NEO HF DRIVER WITH 3\" DIAPHRAME"
+                "label": "COAXIAL COMPONENT",
+                "value": "SINGLE 1.5\" NEO HF DRIVER WITH 3\" DIAPHRAGM"
             },
             {
                 "label": "SENSITIVITY @ 1W/1M",
@@ -73,7 +73,7 @@
                 "value": "1800HZ @ 18 DB"
             },
             {
-                "label": "RECOMENDED HP FILTER",
+                "label": "RECOMMENDED HP FILTER",
                 "value": "60 HZ @ 48DB BW"
             },
             {
@@ -113,7 +113,7 @@
                 "value": "YES"
             },
             {
-                "label": "HANDELS",
+                "label": "HANDLES",
                 "value": "1"
             },
             {
@@ -121,11 +121,11 @@
                 "value": "YES"
             },
             {
-                "label": "WORKING TEMPRATURE",
+                "label": "WORKING TEMPERATURE",
                 "value": "0°C TO 75° C"
             },
             {
-                "label": "RECOMENDED AMPLIFICATION",
+                "label": "RECOMMENDED AMPLIFICATION",
                 "value": "X4 / X6 / X5.5D"
             }
         ],    
@@ -147,8 +147,8 @@
                 "value": "EASY TO INSTALL AND USE IN ALL YOUR INSTALLATIONS"
             },
             {
-                "label": "CENIMA",
-                "value": "IDEALLY SUITED FOR OUTDOOR CENIMAS"
+                "label": "CINEMA",
+                "value": "IDEALLY SUITED FOR OUTDOOR CINEMAS"
             }
         ],
         "power_title": "POWER OUTPUT",

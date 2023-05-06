@@ -35,23 +35,23 @@
       { "label": "Mms", "value": "72 G" },
       { "label": "BL", "value": "19 TM" },
       { "label": "XMAX", "value": "6 MM" },
-      { "label": "Mounting lnformation", "value": "" },
+      { "label": "Mounting Information", "value": "" },
       { "label": "Overall Diameter (A)", "value": "φ315mm/φ12.4 in" },
       { "label": "Bolt Circle Diameter (B)", "value": "φ299 mm/φ11.8 in" },
       { "label": "Mount Baffle Cut-out (C)", "value": "φ285 mm/φ11.2 in" },
       { "label": "Depth (D)", "value": "138mm/5.4 in" },
       { "label": "Bolt Hole Diameter (E)", "value": "8-7mm/8-0.28 in" },
-      { "label": "Shipping   lnformation", "value": "" },
+      { "label": "Shipping   Information", "value": "" },
       { "label": "Net Weight         ( 1unit)", "value": "5 kg" },
       { "label": "Shipping Weight ( 1unit)", "value": "6.5  kg" },
       { "label": "Package Size      ( 1unit)", "value": "34x34x18cm" }
     ],
     "#ideal_for": [],
     "applications": [
-      { "label": "LIVE SOUND", "value": "100% WEATHER PROOF COAN" },
+      { "label": "LIVE SOUND", "value": "100% WEATHER PROOF CONE" },
       { "label": "DJ SYSTEM", "value": "CRYSTAL CLEAR PUNCH " },
       { "label": "ROAD SHOWS", "value": "LONG THROW" },
-      { "label": "CENIMA", "value": "CRISP AND CLEAR SOUND" }
+      { "label": "CINEMA", "value": "CRISP AND CLEAR SOUND" }
     ],
     "#peak_power": []
   }

@@ -16,7 +16,7 @@
             },
             {
                 "label": "TITANIUM",
-                "value": "DIAPHRAME"
+                "value": "DIAPHRAGM"
             },
             {
                 "label": "2.0 T",
@@ -45,7 +45,7 @@
                 "value": "ALNICO"
             },
             {
-                "label": "OVERAL DIAMITER",
+                "label": "OVERALL DIAMETER",
                 "value": "6.7\""
             },
             {
@@ -57,7 +57,7 @@
                 "value": "2.0 T"
             },
             {
-                "label": "IMPIDANCE",
+                "label": "IMPEDANCE",
                 "value": "8 Ω"
             },
             {
@@ -80,7 +80,7 @@
         "applications": [
             {
                 "label": "LIVE SOUND",
-                "value": "EXCEPTIONAL PERFROMANCE"
+                "value": "EXCEPTIONAL PERFORMANCE"
             },
             {
                 "label": "DJ SYSTEM",
@@ -88,10 +88,10 @@
             },
             {
                 "label": "ROAD SHOWS",
-                "value": "EXTREEMLY HIGH SPL"
+                "value": "EXTREMELY HIGH SPL"
             },
             {
-                "label": "CENIMA",
+                "label": "CINEMA",
                 "value": "CRYSTAL CLEAR SOUND REPRODUCTION"
             }
         ]

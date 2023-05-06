@@ -13,8 +13,8 @@
       { "label": "DUAL  ", "value": "CHANNEL" }
     ],
     "features_bottom": [
-      { "label": "Unique licence band for interfirance free sound" },
-      { "label": "Advanced digitel pilot technology" },
+      { "label": "Unique licence band for interference free sound" },
+      { "label": "Advanced digital pilot technology" },
       {
         "label": "Single clip Circuit with 200 useable frequency options in real time"
       },
@@ -23,10 +23,10 @@
       {
         "label": "Fully automatic frequency Scan function with User Friendly Interface"
       },
-      { "label": " Real time display of frequency, battary & Signal display " },
+      { "label": " Real time display of frequency, battery & Signal display " },
       { "label": "30mV RF power with Battery Backup of 6 Hours* " },
       { "label": "High Quality EAR PHONES FOR CRISP & CLEAR SOUND" },
-      { "label": "3 YEARS LIMITED WARRENTY" }
+      { "label": "3 YEARS LIMITED WARRANTY" }
     ],
     "ideal_for": [
       {
@@ -35,7 +35,7 @@
       },
       {
         "label": "INSTALLATIONS",
-        "value": "FAIL SAFE OPRATIONS DURRING LARGE GATHERINGS"
+        "value": "FAIL SAFE OPERATIONS DURING LARGE GATHERINGS"
       },
       { "label": "PORTABLE APPLICATIONS", "value": "EASY TO USE AND CONFIGURE" }
     ],
@@ -43,7 +43,7 @@
     "applications": [
       { "label": "LIVE SOUND", "value": "200 FREQ. TO CHOOSE FROM" },
       { "label": "PORTABLE AUDIO", "value": "EASY TO USE AND CONFIGURE" },
-      { "label": "INSTALLATIONS", "value": "IDEAL FOR MULTIPLE USEAGES" }
+      { "label": "INSTALLATIONS", "value": "IDEAL FOR MULTIPLE USAGES" }
     ],
     "power_title": "VARIANTS",
     "peak_power": [

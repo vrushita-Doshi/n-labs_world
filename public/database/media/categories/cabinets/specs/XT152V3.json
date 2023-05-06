@@ -16,7 +16,7 @@
             },
             {
                 "label": "4 OHMS",
-                "value": "IMPIDANCE"
+                "value": "IMPEDANCE"
             },
             {
                 "label": "BIRCH ",
@@ -53,8 +53,8 @@
                 "value": "EASY TO INSTALL AND USE IN ALL YOUR INSTALLATIONS"
             },
             {
-                "label": "CENIMA",
-                "value": "IDEALLY SUITED FOR OUTDOOR CENIMAS"
+                "label": "CINEMA",
+                "value": "IDEALLY SUITED FOR OUTDOOR CINEMAS"
             }
         ],
         "specifications": [
@@ -64,7 +64,7 @@
             },
             {
                 "label": "COMPONENTS",
-                "value": "SINGLE 2\" HF DRIVER WITH 3\" DIAPHRAME"
+                "value": "SINGLE 2\" HF DRIVER WITH 3\" DIAPHRAGM"
             },
             {
                 "label": "SENSITIVITY @ 1W/1M",
@@ -95,7 +95,7 @@
                 "value": "1800HZ @ 18 DB"
             },
             {
-                "label": "RECOMENDED HP FILTER",
+                "label": "RECOMMENDED HP FILTER",
                 "value": "90 - 120 HZ @ 48DB BW"
             },
             {
@@ -123,11 +123,11 @@
                 "value": "YES"
             },
             {
-                "label": "HANDELS",
+                "label": "HANDLES",
                 "value": "2"
             },
             {
-                "label": "RECOMENDED AMPLIFICATION",
+                "label": "RECOMMENDED AMPLIFICATION",
                 "value": "1 X2.5D FOR 4 TOPS"
             },
             {

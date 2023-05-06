@@ -14,7 +14,7 @@
       },
       {
         "label": "8 OHMS",
-        "value": "IMPIDANCE"
+        "value": "IMPEDANCE"
       },
       {
         "label": "BIRCH ",
@@ -75,11 +75,11 @@
         "value": "40 HZ TO 250 HZ"
       },
       {
-        "label": "RECOMENDED HP FILTER",
+        "label": "RECOMMENDED HP FILTER",
         "value": "33 HZ @ 48DB BW"
       },
       {
-        "label": "RECOMENDED HP FILTER",
+        "label": "RECOMMENDED HP FILTER",
         "value": "130 HZ @ 48 DB BW"
       },
       {
@@ -107,11 +107,11 @@
         "value": "1+1- "
       },
       {
-        "label": "HANDELS",
+        "label": "HANDLES",
         "value": "4"
       },
       {
-        "label": "WORKING TEMPRATURE",
+        "label": "WORKING TEMPERATURE",
         "value": "0°C TO 75° C"
       }
     ],
@@ -122,7 +122,7 @@
       },
       {
         "label": "DJ SYSTEM",
-        "value": "GROUND SHAKKING BASS MAKES IT A PERFECT FIT FOR DJ & CLUBS"
+        "value": "GROUND SHAKING BASS MAKES IT A PERFECT FIT FOR DJ & CLUBS"
       },
       {
         "label": "ROAD SHOWS",
@@ -134,7 +134,7 @@
       },
       {
         "label": "INSTALLATIONS",
-        "value": "IP 65 RATING PROTECTS IT FROM ANY WEATHER AND CLIMAT CHANGES"
+        "value": "IP 65 RATING PROTECTS IT FROM ANY WEATHER AND CLIMATE CHANGES"
       }
     ],
     "power_title": "POWER OUTPUT",

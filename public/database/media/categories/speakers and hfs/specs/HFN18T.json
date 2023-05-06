@@ -1,102 +1,100 @@
 {
-    "data": {
-        "title": "HFN18T",
-        "folder_location": "/database/media/categories/speakers and hfs/",
-        "images": [
-            "HFN18T.png"
-        ],
-        "features_top": [
-            {
-                "label": "NEO",
-                "value": "MAGNET"
-            },
-            {
-                "label": "1.75\"",
-                "value": "VOICE COIL"
-            },
-            {
-                "label": "TITANIUM",
-                "value": "DIAPHRAME"
-            },
-            {
-                "label": "2.0 T",
-                "value": "FLUX"
-            },
-            {
-                "label": "80W RMS",
-                "value": "POWER"
-            },
-            {
-                "label": "1\"",
-                "value": "THROAT SIZE"
-            }
-        ],
-        "#features_bottom": [],
-        "specifications": [
-            {
-                "label": "TYPE",
-                "value": "HF DRIVER"
-            },
-            {
-                "label": "RMS",
-                "value": "80 W"
-            },
-            {
-                "label": "MAGNET",
-                "value": "NEO"
-            },
-            {
-                "label": "OVERAL DIAMITER",
-                "value": "3.4\""
-            },
-            {
-                "label": "THROAT SIZE",
-                "value": "1\" "
-            },
-            {
-                "label": "FLUX DENSITY",
-                "value": "2.0 T"
-            },
-            {
-                "label": "IMPIDANCE",
-                "value": "8 Ω"
-            },
-            {
-                "label": "Sensitivity(1w/1m)",
-                "value": "111 DB"
-            },
-            {
-                "label": "Frequency Range",
-                "value": "1.2 KHZ - 20 KHZ"
-            },
-            {
-                "label": "Voice Coil Diameter",
-                "value": "44.4 mm / 1.7\""
-            },
-            {
-                "label": "Voice Coil Material",
-                "value": "TITANIUM"
-            }
-        ],
-        "#ideal_for": [],
-        "applications": [
-            {
-                "label": "LIVE SOUND",
-                "value": "EXCEPTIONAL PERFROMANCE"
-            },
-            {
-                "label": "DJ SYSTEM",
-                "value": "LONG THROW & OUTPUT"
-            },
-            {
-                "label": "ROAD SHOWS",
-                "value": "EXTREEMLY HIGH SPL"
-            },
-            {
-                "label": "CENIMA",
-                "value": "CRYSTAL CLEAR SOUND REPRODUCTION"
-            }
-        ],
-        "#peak_power": []
-    }
+  "data": {
+    "title": "HFN18T",
+    "folder_location": "/database/media/categories/speakers and hfs/",
+    "images": ["HFN18T.png"],
+    "features_top": [
+      {
+        "label": "NEO",
+        "value": "MAGNET"
+      },
+      {
+        "label": "1.75\"",
+        "value": "VOICE COIL"
+      },
+      {
+        "label": "TITANIUM",
+        "value": "DIAPHRAGM"
+      },
+      {
+        "label": "2.0 T",
+        "value": "FLUX"
+      },
+      {
+        "label": "80W RMS",
+        "value": "POWER"
+      },
+      {
+        "label": "1\"",
+        "value": "THROAT SIZE"
+      }
+    ],
+    "#features_bottom": [],
+    "specifications": [
+      {
+        "label": "TYPE",
+        "value": "HF DRIVER"
+      },
+      {
+        "label": "RMS",
+        "value": "80 W"
+      },
+      {
+        "label": "MAGNET",
+        "value": "NEO"
+      },
+      {
+        "label": "OVERALL DIAMETER",
+        "value": "3.4\""
+      },
+      {
+        "label": "THROAT SIZE",
+        "value": "1\" "
+      },
+      {
+        "label": "FLUX DENSITY",
+        "value": "2.0 T"
+      },
+      {
+        "label": "IMPEDANCE",
+        "value": "8 Ω"
+      },
+      {
+        "label": "Sensitivity(1w/1m)",
+        "value": "111 DB"
+      },
+      {
+        "label": "Frequency Range",
+        "value": "1.2 KHZ - 20 KHZ"
+      },
+      {
+        "label": "Voice Coil Diameter",
+        "value": "44.4 mm / 1.7\""
+      },
+      {
+        "label": "Voice Coil Material",
+        "value": "TITANIUM"
+      }
+    ],
+    "#ideal_for": [],
+    "applications": [
+      {
+        "label": "LIVE SOUND",
+        "value": "EXCEPTIONAL PERFORMANCE"
+      },
+      {
+        "label": "DJ SYSTEM",
+        "value": "LONG THROW & OUTPUT"
+      },
+      {
+        "label": "ROAD SHOWS",
+        "value": "EXTREMELY HIGH SPL"
+      },
+      {
+        "label": "CINEMA",
+        "value": "CRYSTAL CLEAR SOUND REPRODUCTION"
+      }
+    ],
+    "#peak_power": []
+  }
 }

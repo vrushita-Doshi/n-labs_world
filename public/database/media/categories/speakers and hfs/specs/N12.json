@@ -1,88 +1,86 @@
 {
-    "data": {
-        "title": "N12",
-        "folder_location": "/database/media/categories/speakers and hfs/",
-        "images": [
-            "N12.png"
-        ],
-        "features_top": [
-            {
-                "label": "6.1 MM",
-                "value": "NEO"
-            },
-            {
-                "label": "NEO",
-                "value": "Mid-bass"
-            },
-            {
-                "label": "3.5 \"",
-                "value": "300 mm/12 in"
-            },
-            {
-                "label": "1 YEAR",
-                "value": "8 Ω"
-            },
-            {
-                "label": "21.6 TM",
-                "value": "750 W"
-            },
-            {
-                "label": "750 W RMS",
-                "value": "1500 W PEAK"
-            },
-            {
-                "label": "12\"",
-                "value": "100 dB"
-            }
-        ],
-        "specifications": [
-            {"label":"MAGNET","value":"Neo"},
-{"label":"TYPE","value":"Mid-bass"},
-{"label":"Nominal Diameter","value":"12\" / 300 MM"},
-{"label":"Rated impedance","value":"8 OHMS"},
-{"label":"Nominal (RMS)","value":"750 WATT RMS"},
-{"label":"Continuous Program","value":"1500 WATT"},
-{"label":"Sensitivity(1w/1m)","value":"100 DB"},
-{"label":"Frequency Range","value":"59Hz-3500Hz"},
-{"label":"Voice Coil Diameter","value":"88 mm/3.5 in"},
-{"label":"Voice Coil Material","value":"Copper out/in"},
-{"label":"Fs","value":"59 Hz "},
-{"label":"Re","value":"5.3Ω"},
-{"label":"Qms","value":"7.6357 "},
-{"label":"Qes","value":"0.2810 "},
-{"label":"Qts","value":"0.2700 "},
-{"label":"Vas","value":"45.4.L"},
-{"label":"Sd","value":"0.055 m2"},
-{"label":"Mms","value":"65.7 g"},
-{"label":"BL","value":"21.6 TM"},
-{"label":"XMAX","value":"6.1 MM"},
-{"label":"Overall Diameter (A)","value":"φ317.5 mm/φ12.5 in"},
-{"label":"Bolt Circle Diameter (B)","value":"φ299 mm/φ11.8 in"},
-{"label":"Mount Baffle Cut-out (C)","value":"φ285 mm/φ11.2 in"},
-{"label":"Depth (D)","value":"142 mm/5.6 in"},
-{"label":"Bolt Hole Diameter (E)","value":"8-7 mm/8-0.28 in"},
-{"label":"Shipping   lnformation","value":""},
-{"label":"Net Weight         ( 1unit)","value":"5.1 kg"},
-{"label":"Shipping Weight ( 1unit)","value":"6.3 kg"},
-{"label":"Package Size      ( 1unit)","value":"34x34x18 cm"}
-        ],        
-        "applications": [
-            {
-                "label": "LIVE SOUND",
-                "value": "100% WEATHER PROOF COAN"
-            },
-            {
-                "label": "DJ SYSTEM",
-                "value": "CRYSTAL CLEAR PUNCH "
-            },
-            {
-                "label": "ROAD SHOWS",
-                "value": "LONG THROW"
-            },
-            {
-                "label": "CENIMA",
-                "value": "CRISP AND CLEAR SOUND"
-            }
-        ]        
-    }
+  "data": {
+    "title": "N12",
+    "folder_location": "/database/media/categories/speakers and hfs/",
+    "images": ["N12.png"],
+    "features_top": [
+      {
+        "label": "6.1 MM",
+        "value": "NEO"
+      },
+      {
+        "label": "NEO",
+        "value": "Mid-bass"
+      },
+      {
+        "label": "3.5 \"",
+        "value": "300 mm/12 in"
+      },
+      {
+        "label": "1 YEAR",
+        "value": "8 Ω"
+      },
+      {
+        "label": "21.6 TM",
+        "value": "750 W"
+      },
+      {
+        "label": "750 W RMS",
+        "value": "1500 W PEAK"
+      },
+      {
+        "label": "12\"",
+        "value": "100 dB"
+      }
+    ],
+    "specifications": [
+      { "label": "MAGNET", "value": "Neo" },
+      { "label": "TYPE", "value": "Mid-bass" },
+      { "label": "Nominal Diameter", "value": "12\" / 300 MM" },
+      { "label": "Rated impedance", "value": "8 OHMS" },
+      { "label": "Nominal (RMS)", "value": "750 WATT RMS" },
+      { "label": "Continuous Program", "value": "1500 WATT" },
+      { "label": "Sensitivity(1w/1m)", "value": "100 DB" },
+      { "label": "Frequency Range", "value": "59Hz-3500Hz" },
+      { "label": "Voice Coil Diameter", "value": "88 mm/3.5 in" },
+      { "label": "Voice Coil Material", "value": "Copper out/in" },
+      { "label": "Fs", "value": "59 Hz " },
+      { "label": "Re", "value": "5.3Ω" },
+      { "label": "Qms", "value": "7.6357 " },
+      { "label": "Qes", "value": "0.2810 " },
+      { "label": "Qts", "value": "0.2700 " },
+      { "label": "Vas", "value": "45.4.L" },
+      { "label": "Sd", "value": "0.055 m2" },
+      { "label": "Mms", "value": "65.7 g" },
+      { "label": "BL", "value": "21.6 TM" },
+      { "label": "XMAX", "value": "6.1 MM" },
+      { "label": "Overall Diameter (A)", "value": "φ317.5 mm/φ12.5 in" },
+      { "label": "Bolt Circle Diameter (B)", "value": "φ299 mm/φ11.8 in" },
+      { "label": "Mount Baffle Cut-out (C)", "value": "φ285 mm/φ11.2 in" },
+      { "label": "Depth (D)", "value": "142 mm/5.6 in" },
+      { "label": "Bolt Hole Diameter (E)", "value": "8-7 mm/8-0.28 in" },
+      { "label": "Shipping   Information", "value": "" },
+      { "label": "Net Weight         ( 1unit)", "value": "5.1 kg" },
+      { "label": "Shipping Weight ( 1unit)", "value": "6.3 kg" },
+      { "label": "Package Size      ( 1unit)", "value": "34x34x18 cm" }
+    ],
+    "applications": [
+      {
+        "label": "LIVE SOUND",
+        "value": "100% WEATHER PROOF CONE"
+      },
+      {
+        "label": "DJ SYSTEM",
+        "value": "CRYSTAL CLEAR PUNCH "
+      },
+      {
+        "label": "ROAD SHOWS",
+        "value": "LONG THROW"
+      },
+      {
+        "label": "CINEMA",
+        "value": "CRISP AND CLEAR SOUND"
+      }
+    ]
+  }
 }
