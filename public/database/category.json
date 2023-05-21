@@ -6,8 +6,33 @@
       "banner": "banner.jpg",
       "media_folder": "/database/media/categories/amplifiers/",
       "category_name": "amplifiers",
-      "filter": ["CA Series", "XT Series", "A Series", "X Series"],
+      "filter": [
+        "Cine Series",
+        "CA Series",
+        "XT Series",
+        "A Series",
+        "X Series"
+      ],
       "data": [
+        {
+          "title": "CINE 2",
+          "sub_title": "Cinema amplifier",
+          "banner": "CINE2.png",
+          "filter": "Cine Series"
+        },
+        {
+          "title": "CINE 4",
+          "sub_title": "Cinema amplifier",
+          "banner": "CINE4.png",
+          "filter": "Cine Series"
+        },
+        {
+          "title": "CINE 8",
+          "sub_title": "Cinema amplifier",
+          "banner": "CINE8.png",
+          "filter": "Cine Series"
+        },
+
         {
           "title": "XT2201",
           "sub_title": "8000 watt amplifier",
@@ -381,6 +406,11 @@
           "title": "XP234",
           "sub_title": "Analog Crossover",
           "banner": "XP234.png"
+        },
+        {
+          "title": "XP48",
+          "sub_title": "Digital Crossover",
+          "banner": "XP48.png"
         }
       ]
     }
