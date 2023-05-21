@@ -1,0 +1,51 @@
+{
+  "data": {
+    "title": "XP48 DIGITAL CROSSOVER",
+    "folder_location": "/database/media/categories/processors/",
+    "images": ["XP48.png"],
+    "features_top": [
+      { "label": "4", "value": "INPUTS" },
+      { "label": "8", "value": "OUTPUTS" },
+      { "label": "FREE ", "value": "PRESETS" },
+      { "label": "8 X 4 ", "value": "ROUTING PATTERN" },
+      { "label": "20HZ - 20 KHZ", "value": "FREQ. RESPONSE" },
+      { "label": "ADJUSTABLE", "value": "LIMITERS" },
+      { "label": "PRE / POST", "value": "EQ CONTROL" }
+    ],
+    "features_bottom": [
+      { "label": "Selectable ", "value": "Crossover" },
+      { "label": "Adjustable", "value": "Phase" },
+      { "label": "Mute SWITCHES", "value": "For all In/Out" }
+    ],
+    "ideal_for": [
+      {
+        "label": "SUB-WOOFERS",
+        "value": "HUGE POWER OUTPUT GIVE EXCEPTIONALLY POWERFUL BASS"
+      },
+      { "label": "LINE ARRAYS", "value": "CRISP AND CLEAR SOUND" },
+      { "label": "PREMIUM HIGH-POWER TRANSDUCERS", "value": "LOWEST DISTORTION" }
+    ],
+    "applications": [
+      {
+        "label": "LIVE SOUND",
+        "value": "WORK HORSE TO PERFORM IN EXTREME CONDITIONS"
+      },
+      {
+        "label": "ROAD SHOWS",
+        "value": "ROBUST CONSTRUCTION MADE FOR ROAD SHOWS"
+      },
+      {
+        "label": "PORTABLE AUDIO",
+        "value": "EASY TO TRANSPORT DUE TO LIGHT WEIGHT"
+      },
+      {
+        "label": "INSTALLATIONS",
+        "value": "4 SIDE MOUNTING MAKES IT IDEAL TO BE INSTALLED IN RACKS"
+      },
+      {
+        "label": "CINEMA",
+        "value": "EASY TO CONFIGURE IN ALL YOUR EXISTING CONFIGURATIONS"
+      }
+    ]
+  }
+}
