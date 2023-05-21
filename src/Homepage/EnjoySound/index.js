@@ -30,7 +30,7 @@ export default function EnjoySound() {
             <div className="vspacer3" />
             <a
               target="_blank"
-              href="https://drive.google.com/file/d/1ljTdZQnBY7PiBjmuNvDPoCcCrxi9ByzQ/view"
+              href="/database/media/pdf/N-Labs Product Brochure 2023.pdf"
             >
               DOWNLOAD CATALOGUE <img src={svgRightArrow} />
             </a>
