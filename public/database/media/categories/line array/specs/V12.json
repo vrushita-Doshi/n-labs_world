@@ -13,15 +13,15 @@
       { "label": "IP50", "value": "RATED" }
     ],
     "specifications": [
-      { "label": "COMPONENTS", "value": "SINGLE 12\" DRIVER WITH 3.5\" VC" },
+      { "label": "COMPONENTS", "value": "SINGLE 12\" DRIVER WITH 3\" VC" },
       {
         "label": "COMPONENTS",
         "value": "DUAL 1\" HF DRIVER WITH 1.8\" DIAPHRAGM"
       },
       { "label": "SENSITIVITY @ 1W/1M", "value": "101 DB" },
-      { "label": "RMS WATTAGE", "value": "1000 W" },
+      { "label": "RMS WATTAGE", "value": "800 W" },
       { "label": "IMPEDANCE", "value": "8 Ω" },
-      { "label": "SPL PEAK ", "value": "136 DB" },
+      { "label": "SPL PEAK ", "value": "132 DB" },
       { "label": "FREQ RESPONSE - 10DB", "value": "60 HZ TO 20 KHZ" },
       { "label": "FREQ RESPONSE +6 DB", "value": "75HZ TO 19 KHZ" },
       { "label": "XOVER POINT", "value": "1500HZ @ 24 DB" },

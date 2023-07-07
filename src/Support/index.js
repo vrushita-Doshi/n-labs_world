@@ -58,7 +58,7 @@ function Supports() {
       </Helmet>
       <div style={{ position: "relative" }}>
         <img alt={"support"} src={imgAboutUs} className="banner" />
-        <h3 className="makeToCenter">After Sales Service &amp; Support</h3>
+        <h3 className="makeToCenter">AFTER SALES SERVICE &amp; SUPPORTS</h3>
       </div>
 
       <div className="container main-margin">
@@ -97,7 +97,7 @@ function Supports() {
         <div className="fixWithGrid col2">
           <div>
             <p>
-              <b>N-Labs Headquarter and Factory</b>
+              <b>N-Labs Headquarter</b>
               <br />
               HEMONA ELECTROACOUSTICS PVT LTD
               <br />
@@ -132,7 +132,7 @@ function Supports() {
         <div className="fixWithGrid col2">
           <div>
             <p>
-              <b>Sub Branch</b>
+              <b>Subsidiary</b>
               <br />
               HEMONA ELECTROACOUSTICS PVT LTD
               <br />

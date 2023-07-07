@@ -29,7 +29,7 @@ function MySlideShow() {
     },
     {
       url: img2,
-      title: "CLEAR SOUND ZERO, <br /> DISTORTION",
+      title: "CLEAR SOUND ZERO <br /> DISTORTION",
       redirect: "/products/microphones",
     },
     {

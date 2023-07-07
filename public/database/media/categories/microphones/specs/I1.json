@@ -7,7 +7,7 @@
       { "label": "CARDIOID ", "value": "POLAR PATTERN" },
       { "label": "40HZ - 18 KHZ", "value": "FREQ. RESP" },
       { "label": "GOOSENECK", "value": "CHAISE " },
-      { "label": "1 YEAR", "value": "WARRANTY" },
+      { "label": "1 YEAR",  "value": "MFG WARRANTY" },
       { "label": "RAW ", "value": "CAPSULE" },
       { "label": "RUBBER", "value": "MOUNTING " },
       { "label": "CONDENSER", "value": "CAPSULE TYPE" }

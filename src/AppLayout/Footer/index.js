@@ -25,7 +25,7 @@ function BottomContent() {
           <div>
             <h5>OUR ADDRESS</h5>
             <p>
-              HEMONA ELECTRO ACOUSTICS PVT LTD
+              HEMONA ELECTROACOUSTICS PVT LTD
               <br />
               RS 561 P1, PLOT NO. 4,
               <br />

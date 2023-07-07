@@ -5,7 +5,7 @@
     "images": ["XT1201.png"],
     "features_top": [
       { "label": "H", "value": "CLASS" },
-      { "label": "1 YR", "value": "WARRNTY" },
+      { "label": "1 YR", "value": "WARRANTY" },
       { "label": "100V 10000uF", "value": "12PCS CAPACITORS" },
       { "label": ">1500", "value": "DAMPING" },
       { "label": "5200/1943", "value": "TOSHIBA TRANSISTORS" },

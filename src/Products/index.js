@@ -64,7 +64,6 @@ function Product() {
       </Helmet>
       <div className="main-margin product-category-page container">
         <h2>PRODUCT CATEGORIES</h2>
-        <h4 className="text-normal">All the products are listed below: </h4>
         <div className="vspacer4" />
 
         <div className="fixWithGrid col2">

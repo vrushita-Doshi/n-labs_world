@@ -15,22 +15,47 @@
       ],
       "data": [
         {
-          "title": "CINE 2",
-          "sub_title": "Cinema amplifier",
-          "banner": "CINE2.png",
-          "filter": "Cine Series"
+          "title": "A9000",
+          "sub_title": "9000 watt amplifier",
+          "banner": "A9000.png",
+          "filter": "A Series"
         },
         {
-          "title": "CINE 4",
-          "sub_title": "Cinema amplifier",
-          "banner": "CINE4.png",
-          "filter": "Cine Series"
+          "title": "A7000",
+          "sub_title": "7000 watt amplifier",
+          "banner": "A7000.png",
+          "filter": "A Series"
         },
         {
-          "title": "CINE 8",
-          "sub_title": "Cinema amplifier",
-          "banner": "CINE8.png",
-          "filter": "Cine Series"
+          "title": "A5000",
+          "sub_title": "5000 watt amplifier",
+          "banner": "A5000.png",
+          "filter": "A Series"
+        },
+       
+        {
+          "title": "CA30",
+          "sub_title": "6500 watt amplifier",
+          "banner": "CA30.png",
+          "filter": "CA Series"
+        },
+        {
+          "title": "CA12",
+          "sub_title": "2000 watt amplifier",
+          "banner": "CA12.png",
+          "filter": "CA Series"
+        },
+        {
+          "title": "CA20",
+          "sub_title": "6500 watt amplifier",
+          "banner": "CA20.png",
+          "filter": "CA Series"
+        },
+        {
+          "title": "CA18",
+          "sub_title": "5000 watt amplifier",
+          "banner": "CA18.png",
+          "filter": "CA Series"
         },
 
         {
@@ -64,48 +89,6 @@
           "filter": "XT Series"
         },
         {
-          "title": "CA30",
-          "sub_title": "6500 watt amplifier",
-          "banner": "CA30.png",
-          "filter": "CA Series"
-        },
-        {
-          "title": "CA12",
-          "sub_title": "2000 watt amplifier",
-          "banner": "CA12.png",
-          "filter": "CA Series"
-        },
-        {
-          "title": "CA20",
-          "sub_title": "6500 watt amplifier",
-          "banner": "CA20.png",
-          "filter": "CA Series"
-        },
-        {
-          "title": "CA18",
-          "sub_title": "5000 watt amplifier",
-          "banner": "CA18.png",
-          "filter": "CA Series"
-        },
-        {
-          "title": "A9000",
-          "sub_title": "9000 watt amplifier",
-          "banner": "A9000.png",
-          "filter": "A Series"
-        },
-        {
-          "title": "A7000",
-          "sub_title": "7000 watt amplifier",
-          "banner": "A7000.png",
-          "filter": "A Series"
-        },
-        {
-          "title": "A5000",
-          "sub_title": "5000 watt amplifier",
-          "banner": "A5000.png",
-          "filter": "A Series"
-        },
-        {
           "title": "X3.5D",
           "sub_title": "2000 watt amplifier",
           "banner": "X3.5D.png",
@@ -119,13 +102,13 @@
         },
         {
           "title": "X6",
-          "sub_title": "New Modal",
+          "sub_title": "New Model",
           "banner": "X6.png",
           "filter": "X Series"
         },
         {
           "title": "X4",
-          "sub_title": "New Modal",
+          "sub_title": "New Model",
           "banner": "X6.png",
           "filter": "X Series"
         },
@@ -164,6 +147,24 @@
           "sub_title": "8000 watt digital amplifier",
           "banner": "X8D.png",
           "filter": "X Series"
+        },
+        {
+          "title": "CINE 2",
+          "sub_title": "Cinema amplifier",
+          "banner": "CINE2.png",
+          "filter": "Cine Series"
+        },
+        {
+          "title": "CINE 4",
+          "sub_title": "Cinema amplifier",
+          "banner": "CINE4.png",
+          "filter": "Cine Series"
+        },
+        {
+          "title": "CINE 8",
+          "sub_title": "Cinema amplifier",
+          "banner": "CINE8.png",
+          "filter": "Cine Series"
         }
       ]
     },
@@ -308,6 +309,26 @@
       "filter": ["Wireless", "Wired"],
       "data": [
         {
+          "title": "U1 2CH",
+          "sub_title": "UHF MICROPHONE",
+          "banner": "U1_2 ch.png",
+          "filter": "Wireless"
+        },
+        {
+          "title": "U1 4CH",
+          "sub_title": "UHF MICROPHONE",
+          "banner": "U1_4 ch.png",
+          "filter": "Wireless"
+        },
+
+        {
+          "title": "U1 IEM",
+          "sub_title": "UHF IN-EAR MONITOR",
+          "banner": "U1_IEM.png",
+          "filter": "Wireless"
+        },
+        
+        {
           "title": "iK7",
           "sub_title": "DRUM KIT",
           "banner": "IK7.png",
@@ -349,24 +370,7 @@
           "banner": "I57.png",
           "filter": "Wired"
         },
-        {
-          "title": "U1 IEM",
-          "sub_title": "UHF IN-EAR MONITOR",
-          "banner": "U1_IEM.png",
-          "filter": "Wireless"
-        },
-        {
-          "title": "U1 2CH",
-          "sub_title": "UHF MICROPHONE",
-          "banner": "U1_2 ch.png",
-          "filter": "Wireless"
-        },
-        {
-          "title": "U1 4CH",
-          "sub_title": "UHF MICROPHONE",
-          "banner": "U1_4 ch.png",
-          "filter": "Wireless"
-        },
+
         {
           "title": "U1 ENG",
           "sub_title": "UHF MICROPHONE",
@@ -402,17 +406,18 @@
       "media_folder": "/database/media/categories/processors/",
       "category_name": "Processors",
       "data": [
-        {
-          "title": "XP234",
-          "sub_title": "Analog Crossover",
-          "banner": "XP234.png"
-        },
+        
         {
           "title": "XP48",
           "sub_title": "Digital Crossover",
           "banner": "XP48.png"
+        },
+        {
+          "title": "XP234",
+          "sub_title": "Analog Crossover",
+          "banner": "XP234.png"
         }
       ]
     }
-  ]
+  ]    
 }

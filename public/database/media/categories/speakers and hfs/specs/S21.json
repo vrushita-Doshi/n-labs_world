@@ -17,7 +17,7 @@
         "value": "VOICE COIL"
       },
       {
-        "label": "1 YEAR",
+        "label": "1 YEAR VOICE COIL",
         "value": "WARRANTY"
       },
       {
@@ -61,7 +61,7 @@
       },
       {
         "label": "Sensitivity(1w/1m)",
-        "value": "99 DB"
+        "value": "97 DB"
       },
       {
         "label": "Frequency Range",
@@ -69,7 +69,7 @@
       },
       {
         "label": "Voice Coil Diameter",
-        "value": "152 mm/6 in"
+        "value": "140 mm/5.5 in"
       },
       {
         "label": "Voice Coil Material",
@@ -81,43 +81,43 @@
       },
       {
         "label": "Fs",
-        "value": "27 Hz "
+        "value": "29 Hz "
       },
       {
         "label": "Re",
-        "value": "5.7 ohm"
+        "value": "6.2 ohm"
       },
       {
         "label": "Qms",
-        "value": "7.266"
+        "value": "8.3125"
       },
       {
         "label": "Qes",
-        "value": "0.4353"
+        "value": "0.2729"
       },
       {
         "label": "Qts",
-        "value": "0.41 "
+        "value": "0.26 "
       },
       {
         "label": "Vas",
-        "value": "313 L"
+        "value": "232 L"
       },
       {
         "label": "Sd",
-        "value": "0.181 m2"
+        "value": "0.1735 m2"
       },
       {
         "label": "Mms",
-        "value": "490 g"
+        "value": "556 g"
       },
       {
         "label": "BL",
-        "value": "34 T.M"
+        "value": "48 T.M"
       },
       {
         "label": "XMAX",
-        "value": "16 MM"
+        "value": "10 MM"
       },
       {
         "label": "Mounting Information",
@@ -153,7 +153,7 @@
       },
       {
         "label": "Shipping Weight ( 1unit)",
-        "value": "26.5 kg"
+        "value": "28 kg"
       },
       {
         "label": "Package Size      ( 1unit)",

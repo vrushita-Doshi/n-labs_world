@@ -6,16 +6,26 @@
     "features_top": [
       { "label": "4", "value": "INPUTS" },
       { "label": "8", "value": "OUTPUTS" },
-      { "label": "FREE ", "value": "PRESETS" },
+      { "label": "PEQ ", "value": "ON ALL IN - OUTS" },
       { "label": "8 X 4 ", "value": "ROUTING PATTERN" },
-      { "label": "20HZ - 20 KHZ", "value": "FREQ. RESPONSE" },
-      { "label": "ADJUSTABLE", "value": "LIMITERS" },
-      { "label": "PRE / POST", "value": "EQ CONTROL" }
+      { "label": "192 BIT", "value": "AD / DA CONVERSION" },
+      { "label": "96 KHZ", "value": "DIGITAL AUDIO" },
+      { "label": "GRAPHIC", "value": "EQQ ON INPUTS" }
     ],
     "features_bottom": [
-      { "label": "Selectable ", "value": "Crossover" },
-      { "label": "Adjustable", "value": "Phase" },
-      { "label": "Mute SWITCHES", "value": "For all In/Out" }
+      { "label": "Selectable ", "value": "XOVER" },
+      { "label": "ADJUSTABLE", "value": "PHASE" },
+      { "label": "Mute SWITCHES", "value": "For all In/Out" },
+      { "label": "FREQ. RESPONSE", "value":"20HZ - 20 KHZ"},
+      { "label": "LIMITERS","value": "ADJUSTABLE ON ALL OUTPUTS"},
+      {"label": "TYPE OF CROSSOVERS", "value":"LR / BE / BS 6DB TO 48DB"},
+      {"label": "ADJUSTABLE","value":"LANGUAGE"},
+      {"label": "ADJUSTABLE","value":"INPUT VOLTAGE IN DB"},
+      {"label": "ADJUSTABLE","value":"IN ADDRESS"},
+      {"label":"EQ CONTROL","value":"PRE / POST ON ALL INPUT & OUTPUTS"},
+      {"label":"INBUILT","value":"WIFI WITH 0 - 255 ASSIGNABLE IP"},
+      {"label":"USER FRIENDLY","value":"SOFTWARE FOR PC / PHONE"},
+      {"label":"ADJUSTABLE","value":"LANGUAGE"}
     ],
     "ideal_for": [
       {

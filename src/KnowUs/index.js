@@ -33,47 +33,48 @@ function KnowUs() {
 
       <div className="container main-margin">
         <p>
-          The N-Labs is a registered brand of{" "}
+        We as N-LABS started our journey at 2019 as a part OF {" "}
           <a target="__blank" href="http://hvmhv.in">
-            H V AND COMPANY
+          H.V. AND COMPANY
           </a>{" "}
-          (Now part of HEMONA ELECTROACOUSTICS Pvt. Ltd. ) was launched in 2019,
-          With the presence of over three decades in the audio, We have a legacy
-          of providing assortment of various audio visual equipments,
-          complemented by a pan India network.
+          which has the legacy of providing assortment of various A.V. equipments with pan india presence of over 3 decades in audio.
         </p>
 
         <p>
-          It is a company built on a vision and zeal to design, manufacture, and
-          serve new age audio products. Our aim has always been to deliver
-          innovative high-quality audio equipment with best in class standards
-          in all aspects.
+        our vision is to built, design and manufacture the next generation audio products aimed to deliver innovative high quality equipments which meets international standards, indigenously developed to serve new age audio requirements 
         </p>
 
         <p>
-          From <a href="/products/Microphones">Microphones</a>,&nbsp;
+         Our main products are 
+          <a href="/products/Amplifiers">Power Amplifiers</a>&nbsp;,
           <a href="/products/Speakers+AND+HFS">Speakers</a>,&nbsp;
-          <a href="/products/Amplifiers">Power Amplifiers</a>&nbsp;to&nbsp;
           <a href="/products/Line+array">Line Array Systems</a>,&nbsp;
-          <a href="/products/Cabinets">Cabinets</a>. The N-Labs manufactures
+         <a href="/products/Microphones">Microphones</a>,&nbsp;
+          audio processors & many more...
+         
           audio products for varied applications and everything is done
           in-house. This helps us in controlling the whole process and being a
           truly innovative and cost-effective Indian audio systems brand.
         </p>
+
+        <p>
+        We believe in manufacturing audio products for variety of applications in-house helping us in controlling the whole process  with continuous improvements.
+        </p>
+
+        <p>
+        We believe in providing comprehensive after sales support improving customer experience to the next level.
+        </p>
+
+        <p>
+          After been the most trusted brand for audio products in india, now we are soon coming up with the consumer range of products which will a
+        </p>
+
+        <p>
+          Elevate the  standard of audio experience to the next level
+        </p>
+
       </div>
 
-      <div className="container main-margin" style={{ paddingTop: 0 }}>
-        <h5 className="fixHeading">OUR VISION</h5>
-        <p>
-          N-Labs is a new age{" "}
-          <a href="https://www.n-labs.co.in/">Professional Audio System</a>{" "}
-          manufacturer and a global brand that aims to offer innovative products
-          that will be delivered worldwide at the doorstep of our customers
-          within the assured time. We are a pioneer in providing personalized
-          installation support and OEM manufacturing facility which is
-          deliverable worldwide.
-        </p>
-      </div>
     </div>
   );
 }
