@@ -6,11 +6,11 @@
     "features_top": [
       { "label": "148", "value": "DB SPL" },
       { "label": "12\" NEO", "value": "MF DRIVER" },
-      { "label": "4\" CCAW", "value": "VOICE COIL" },
+      { "label": "IP65", "value": "RATED" },
       { "label": "4 NEO", "value": "HF DRIVERS" },
-      { "label": "4\" ", "value": "TITANIUM DIAPHRAGM" },
       { "label": "2\"", "value": "HF THROAT" },
-      { "label": "IP65", "value": "RATED" }
+      { "label": "4\" ", "value": "TITANIUM DIAPHRAGM" },
+      { "label": "4\" CCAW", "value": "VOICE COIL" }
     ],
     "specifications": [
       {

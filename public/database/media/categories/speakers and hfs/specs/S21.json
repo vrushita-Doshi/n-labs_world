@@ -5,7 +5,7 @@
     "images": ["S21.png"],
     "features_top": [
       {
-        "label": "16 MM",
+        "label": "10 MM",
         "value": "XMAX"
       },
       {
@@ -13,12 +13,12 @@
         "value": "MAGNET"
       },
       {
-        "label": "6\"",
+        "label": "5.5\"",
         "value": "VOICE COIL"
       },
       {
-        "label": "1 YEAR VOICE COIL",
-        "value": "WARRANTY"
+        "label": "6.2 OHM",
+        "value": "RE"
       },
       {
         "label": "34 TM",

@@ -15,7 +15,7 @@ function MySlideShow() {
     {
       url: img1,
       title: "BUILT TO PERFORM AGAINST ALL THE CHALLENGES",
-      redirect: "/products/amplifiers",
+      redirect: "/about",
     },
     {
       url: img7,

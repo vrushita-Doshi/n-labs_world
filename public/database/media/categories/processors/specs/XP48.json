@@ -8,20 +8,20 @@
       { "label": "8", "value": "OUTPUTS" },
       { "label": "PEQ ", "value": "ON ALL IN - OUTS" },
       { "label": "8 X 4 ", "value": "ROUTING PATTERN" },
-      { "label": "192 BIT", "value": "AD / DA CONVERSION" },
+      { "label": "192 KHZ", "value": "AD / DA CONVERSION" },
       { "label": "96 KHZ", "value": "DIGITAL AUDIO" },
-      { "label": "GRAPHIC", "value": "EQQ ON INPUTS" }
+      { "label": "GRAPHIC", "value": "EQ ON INPUTS" }
     ],
-    "features_bottom": [
+    "specifications": [
       { "label": "Selectable ", "value": "XOVER" },
       { "label": "ADJUSTABLE", "value": "PHASE" },
       { "label": "Mute SWITCHES", "value": "For all In/Out" },
       { "label": "FREQ. RESPONSE", "value":"20HZ - 20 KHZ"},
       { "label": "LIMITERS","value": "ADJUSTABLE ON ALL OUTPUTS"},
-      {"label": "TYPE OF CROSSOVERS", "value":"LR / BE / BS 6DB TO 48DB"},
+      {"label": "TYPE OF CROSSOVERS", "value":"LR / BW / BS 6DB TO 48DB"},
       {"label": "ADJUSTABLE","value":"LANGUAGE"},
       {"label": "ADJUSTABLE","value":"INPUT VOLTAGE IN DB"},
-      {"label": "ADJUSTABLE","value":"IN ADDRESS"},
+      {"label": "ADJUSTABLE","value":"IP ADDRESS"},
       {"label":"EQ CONTROL","value":"PRE / POST ON ALL INPUT & OUTPUTS"},
       {"label":"INBUILT","value":"WIFI WITH 0 - 255 ASSIGNABLE IP"},
       {"label":"USER FRIENDLY","value":"SOFTWARE FOR PC / PHONE"},
