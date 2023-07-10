@@ -9,6 +9,7 @@ import img4 from "../../Media/slider/4.jpg";
 import img5 from "../../Media/slider/5.jpg";
 import img6 from "../../Media/slider/6.jpg";
 import img7 from "../../Media/slider/7.jpg";
+import img8 from "../../Media/slider/8.jpg";
 
 function MySlideShow() {
   const [slideImages] = useState([
@@ -18,30 +19,30 @@ function MySlideShow() {
       redirect: "/about",
     },
     {
-      url: img7,
+      url: img8,
       title: "PROUDLY DESIGNED AND BUILT IN INDIA",
       redirect: "/products/amplifiers",
     },
     {
-      url: img6,
+      url: img7,
       title: "YOU SAY AND WE MAKE IT",
       redirect: "/products/amplifiers",
     },
     {
-      url: img2,
+      url: img6,
       title: "CLEAR SOUND ZERO <br /> DISTORTION",
       redirect: "/products/microphones",
     },
     {
-      url: img3,
+      url: img2,
       title: "Whatever is your requirement<br/>we have it",
       redirect: "/products/speakers+and+hfs",
     },
-    {
-      url: img4,
-      title: "EXCELLENT PRECISION LASER CUTTING FOR THAT INTERNATIONAL LOOK",
-      redirect: "/products/cabinets",
-    },
+    // {
+    //   url: img3,
+    //   title: "EXCELLENT PRECISION LASER CUTTING FOR THAT INTERNATIONAL LOOK",
+    //   redirect: "/products/cabinets",
+    // },
     {
       url: img5,
       title: "THE UNIQUE ALL WEATHER CABINETS",
