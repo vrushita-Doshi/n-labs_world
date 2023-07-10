@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Slide as Slider } from "react-slideshow-image";
 import "./style.scss";
 
-import img1 from "../../Media/slider/1.jpg";
+import img1 from "../../Media/slider/8.jpg";
 import img2 from "../../Media/slider/2.jpg";
 import img3 from "../../Media/slider/3.jpg";
 import img4 from "../../Media/slider/4.jpg";
@@ -19,22 +19,22 @@ function MySlideShow() {
       redirect: "/about",
     },
     {
-      url: img8,
+      url: img7,
       title: "PROUDLY DESIGNED AND BUILT IN INDIA",
       redirect: "/products/amplifiers",
     },
     {
-      url: img7,
+      url: img6,
       title: "YOU SAY AND WE MAKE IT",
       redirect: "/products/amplifiers",
     },
     {
-      url: img6,
+      url: img2,
       title: "CLEAR SOUND ZERO <br /> DISTORTION",
       redirect: "/products/microphones",
     },
     {
-      url: img2,
+      url: img3,
       title: "Whatever is your requirement<br/>we have it",
       redirect: "/products/speakers+and+hfs",
     },
