@@ -7,11 +7,11 @@ import "./style.scss";
 // import imgCabinets from "../Homepage/BrowseCategory/images/1.png";
 import imgAmp from "../Homepage/BrowseCategory/images/2.png";
 // import imgSubWoofers from "../Homepage/BrowseCategory/images/3.png";
-import imgArray from "../Homepage/BrowseCategory/images/TRX12 Front.png";
+import imgArray from "../Homepage/BrowseCategory/images/TRX-RESIZE.png";
 import imgSpeakers from "../Homepage/BrowseCategory/images/5.png";
 import imgMics from "../Homepage/BrowseCategory/images/6.png";
 import imgMixer from "../Homepage/BrowseCategory/images/7.png";
-import imgProcessors from "../Homepage/BrowseCategory/images/8.png";
+import imgProcessors from "../Homepage/BrowseCategory/images/XP48 - RESIZE.png";
 
 // const MySlideShow = lazy(() => import("../Homepage/SlideShow"));
 

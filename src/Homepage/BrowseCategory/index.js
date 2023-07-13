@@ -6,7 +6,7 @@ import img4 from "./images/TRX12 Front.png";
 import img5 from "./images/5.png";
 import img6 from "./images/6.png";
 import img7 from "./images/7.png";
-import img8 from "./images/8.png";
+import img8 from "./images/XP48.png";
 
 function BrowseCategory() {
   return (

@@ -2,6 +2,7 @@ import React from "react";
 import "./style.scss";
 import FooterForm from "./Form";
 import SvgRightArrow from "./right-arrow.svg";
+import SvgCertificate from "./lei-certificate.svg"
 
 function Footer() {
   return (
@@ -43,14 +44,18 @@ function BottomContent() {
               <br />
               info@n-labs.co.in
             </p>
+
           </div>
 
           <div>
+          
             <h4 className="social-icons">
               <SvgFacebook />
               {/* <SvgYoutube /> */}
               <SvgInstagram />
+              <img src={SvgCertificate} height={60} />
             </h4>
+
           </div>
         </div>
 
@@ -114,6 +119,7 @@ function LeftSideContent() {
 //     </svg>
 //   );
 // }
+
 
 function SvgFacebook() {
   return (

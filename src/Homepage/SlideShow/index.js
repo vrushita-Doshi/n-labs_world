@@ -45,8 +45,8 @@ function MySlideShow() {
     // },
     {
       url: img5,
-      title: "THE UNIQUE ALL WEATHER CABINETS",
-      redirect: "/products/cabinets",
+      title: "EXCELLENT PRECISION LASER CUTTING FOR THAT INTERNATIONAL LOOK",
+      redirect: "",
     },
   ]);
   const sliderSettings = {
