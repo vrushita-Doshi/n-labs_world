@@ -17,7 +17,7 @@
         "value": "VOICE COIL"
       },
       {
-        "label": "6.5Ω",
+        "label": "5.5Ω",
         "value": "RE"
       },
       {
@@ -85,7 +85,7 @@
       },
       {
         "label": "Re",
-        "value": "6.5Ω"
+        "value": "5.5Ω"
       },
       {
         "label": "Qms",

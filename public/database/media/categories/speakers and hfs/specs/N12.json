@@ -6,15 +6,15 @@
     "features_top": [
       {
         "label": "6.1 MM",
-        "value": "NEO"
+        "value": "XMAX"
       },
       {
         "label": "NEO",
-        "value": "Mid-bass"
+        "value": "MAGNET"
       },
       {
         "label": "3.5 \"",
-        "value": "300 mm/12 in"
+        "value": "VOICE COIL"
       },
       {
         "label": "5.3Ω",
@@ -22,15 +22,15 @@
       },
       {
         "label": "21.6 TM",
-        "value": "750 W"
+        "value": "BL"
       },
       {
         "label": "750 W RMS",
-        "value": "1500 W PEAK"
+        "value": "POWER"
       },
       {
         "label": "12\"",
-        "value": "100 dB"
+        "value": "INCH"
       }
     ],
     "specifications": [
