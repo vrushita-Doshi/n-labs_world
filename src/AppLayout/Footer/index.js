@@ -125,7 +125,7 @@ function SvgFacebook() {
   return (
     <svg
       onClick={() =>
-        window.open("https://www.facebook.com/nlabsindia?mibextid=ZbWKwL")
+        window.open("https://www.facebook.com/nlabs2023/")
       }
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 24 24"
