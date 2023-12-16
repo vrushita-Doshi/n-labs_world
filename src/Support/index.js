@@ -86,10 +86,9 @@ function Supports() {
         <br />
        
 
-        <h5 className="fixHeading">24 X 7 Support Team</h5>
+        <h5 className="fixHeading">Support Team [ Whatsapp Only ] </h5>
         <p>
-          +91-87802 30960 (11 a.m. to 6 p.m.) <br />
-          +91-87809 00547 (6 p.m. to 3 a.m.)
+          +91-94097 67676
         </p>
 
         <hr />

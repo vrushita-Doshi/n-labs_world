@@ -1,0 +1,184 @@
+{
+  "data": {
+    "title": "E15",
+    "folder_location": "/database/media/categories/speakers and hfs/",
+    "images": ["E15.png"],
+    "features_top": [
+      {
+        "label": "7.5 MM",
+        "value": "XMAX"
+      },
+      {
+        "label": "ALNICO",
+        "value": "MAGNET"
+      },
+      {
+        "label": "3\"",
+        "value": "VOICE COIL"
+      },
+      {
+        "label": "COPPER ",
+        "value": "VC MATERIAL"
+      },
+      {
+        "label": "19.2 TM",
+        "value": "BL"
+      },
+      {
+        "label": "500W RMS",
+        "value": "POWER"
+      },
+      {
+        "label": "15\"",
+        "value": "INCH"
+      }
+    ],
+    "#features_bottom": [],
+    "specifications": [
+      {
+        "label": "MAGNET",
+        "value": "ALNICO"
+      },
+      {
+        "label": "TYPE",
+        "value": "Mid-bass"
+      },
+      {
+        "label": "Nominal Diameter",
+        "value": "380 mm/15 in"
+      },
+      {
+        "label": "Rated impedance",
+        "value": "8 Ω"
+      },
+      {
+        "label": "Nominal (RMS)",
+        "value": "500 W"
+      },
+      {
+        "label": "Continuous Program",
+        "value": "1000 W"
+      },
+      {
+        "label": "Sensitivity(1w/1m)",
+        "value": "99 DB"
+      },
+      {
+        "label": "Frequency Range",
+        "value": "40Hz-3000Hz"
+      },
+      {
+        "label": "Voice Coil Diameter",
+        "value": "75MM / 3\""
+      },
+      {
+        "label": "Voice Coil Material",
+        "value": "Copper out"
+      },
+      {
+        "label": "Thiele Small Parameters",
+        "value": ""
+      },
+      {
+        "label": "Fs",
+        "value": "40 HZ"
+      },
+      {
+        "label": "Re",
+        "value": "5.8 OHM"
+      },
+      {
+        "label": "Qms",
+        "value": "7.18"
+      },
+      {
+        "label": "Qes",
+        "value": "0.4"
+      },
+      {
+        "label": "Qts",
+        "value": "0.38 "
+      },
+      {
+        "label": "Vas",
+        "value": "171 L"
+      },
+      {
+        "label": "Sd",
+        "value": "0.087 m2"
+      },
+      {
+        "label": "Mms",
+        "value": "96 g"
+      },
+      {
+        "label": "BL",
+        "value": "19.2 T.M"
+      },
+      {
+        "label": "XMAX",
+        "value": "7.5 MM"
+      },
+      {
+        "label": "Mounting Information",
+        "value": ""
+      },
+      {
+        "label": "Overall Diameter (A)",
+        "value": "φ393mm/φ15.5 in"
+      },
+      {
+        "label": "Bolt Circle Diameter (B)",
+        "value": "φ374 mm/φ14.7 in"
+      },
+      {
+        "label": "Mount Baffle Cut-out (C)",
+        "value": "φ356 mm/φ14 in"
+      },
+      {
+        "label": "Depth (D)",
+        "value": "165mm/6.5 in"
+      },
+      {
+        "label": "Bolt Hole Diameter (E)",
+        "value": "8-7.5mm/8-0.29 in"
+      },
+      {
+        "label": "Shipping   Information",
+        "value": ""
+      },
+      {
+        "label": "Net Weight         ( 1unit)",
+        "value": "6.30 kg"
+      },
+      {
+        "label": "Shipping Weight ( 1unit)",
+        "value": "7  kg"
+      },
+      {
+        "label": "Package Size      ( 1unit)",
+        "value": "39.7x39.5x17.2cm"
+      }
+    ],
+    "#ideal_for": [],
+    "applications": [
+      {
+        "label": "LIVE SOUND",
+        "value": "100% WEATHER PROOF CONE"
+      },
+      {
+        "label": "DJ SYSTEM",
+        "value": "CRYSTAL CLEAR PUNCH "
+      },
+      {
+        "label": "ROAD SHOWS",
+        "value": "LONG THROW"
+      },
+      {
+        "label": "CINEMA",
+        "value": "CRISP AND CLEAR SOUND"
+      }
+    ],
+    "#peak_power": []
+  }
+}

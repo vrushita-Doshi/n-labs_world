@@ -5,10 +5,10 @@ import { DataContext } from "../AppLayout";
 import "./style.scss";
 
 // import imgCabinets from "../Homepage/BrowseCategory/images/1.png";
-import imgAmp from "../Homepage/BrowseCategory/images/2.png";
+import imgAmp from "../Homepage/BrowseCategory/images/X9-RESIZE.png";
 // import imgSubWoofers from "../Homepage/BrowseCategory/images/3.png";
 import imgArray from "../Homepage/BrowseCategory/images/TRX-RESIZE.png";
-import imgSpeakers from "../Homepage/BrowseCategory/images/5.png";
+import imgSpeakers from "../Homepage/BrowseCategory/images/S12N-RESIZE.png";
 import imgMics from "../Homepage/BrowseCategory/images/6.png";
 import imgMixer from "../Homepage/BrowseCategory/images/7.png";
 import imgProcessors from "../Homepage/BrowseCategory/images/XP48 - RESIZE.png";
@@ -23,7 +23,7 @@ function Product() {
     { title: "Amplifiers", banner: imgAmp, loc: url + "/amplifiers" },
     { title: "Microphones", banner: imgMics, loc: url + "/microphones" },
     {
-      title: "Speakers AND HFs",
+      title: "TRANSDUCERS",
       banner: imgSpeakers,
       loc: url + "/speakers+and+hfs",
     },

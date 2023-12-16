@@ -1,0 +1,184 @@
+{
+  "data": {
+    "title": "Z2160",
+    "folder_location": "/database/media/categories/speakers and hfs/",
+    "images": ["Z2160.png"],
+    "features_top": [
+      {
+        "label": "13 MM",
+        "value": "XMAX"
+      },
+      {
+        "label": "ALNICO",
+        "value": "MAGNET"
+      },
+      {
+        "label": "6\"",
+        "value": "VOICE COIL"
+      },
+      {
+        "label": "COPPER",
+        "value": "VC MATERIAL"
+      },
+      {
+        "label": "36 TM",
+        "value": "BL"
+      },
+      {
+        "label": "2700 W RMS",
+        "value": "POWER"
+      },
+      {
+        "label": "21\"",
+        "value": "INCH"
+      }
+    ],
+    "#features_bottom": [],
+    "specifications": [
+      {
+        "label": "MAGNET",
+        "value": "ALNICO"
+      },
+      {
+        "label": "TYPE",
+        "value": "SUBWOOFER"
+      },
+      {
+        "label": "Nominal Diameter",
+        "value": "550 mm/21 in"
+      },
+      {
+        "label": "Rated impedance",
+        "value": "8 ohm"
+      },
+      {
+        "label": "Nominal (RMS)",
+        "value": "2700 W"
+      },
+      {
+        "label": "Continuous Program",
+        "value": "5000 W PEAK"
+      },
+      {
+        "label": "Sensitivity(1w/1m)",
+        "value": "98 DB"
+      },
+      {
+        "label": "Frequency Range",
+        "value": "33Hz-150Hz"
+      },
+      {
+        "label": "Voice Coil Diameter",
+        "value": "152 mm/6 in"
+      },
+      {
+        "label": "Voice Coil Material",
+        "value": "Copper out/in"
+      },
+      {
+        "label": "Thiele Small Parameters",
+        "value": ""
+      },
+      {
+        "label": "Fs",
+        "value": "31 Hz "
+      },
+      {
+        "label": "Re",
+        "value": "5.8 ohm"
+      },
+      {
+        "label": "Qms",
+        "value": "7.1"
+      },
+      {
+        "label": "Qes",
+        "value": "0.38"
+      },
+      {
+        "label": "Qts",
+        "value": "0.36 "
+      },
+      {
+        "label": "Vas",
+        "value": "276 L"
+      },
+      {
+        "label": "Sd",
+        "value": "0.181 m2"
+      },
+      {
+        "label": "Mms",
+        "value": "434 g"
+      },
+      {
+        "label": "BL",
+        "value": "36 T.M"
+      },
+      {
+        "label": "XMAX",
+        "value": "13 MM"
+      },
+      {
+        "label": "Mounting Information",
+        "value": ""
+      },
+      {
+        "label": "Overall Diameter (A)",
+        "value": "φ568*550 mm/φ22.4*21.7 in"
+      },
+      {
+        "label": "Bolt Circle Diameter (B)",
+        "value": "φ552 mm/φ21.73 in"
+      },
+      {
+        "label": "Mount Baffle Cut-out (C)",
+        "value": "φ498 mm/φ16.7 in"
+      },
+      {
+        "label": "Depth (D)",
+        "value": "225 mm/8.26 in"
+      },
+      {
+        "label": "Bolt Hole Diameter (E)",
+        "value": "12.7 - 7 MM / 12 - 0.28 IN"
+      },
+      {
+        "label": "Shipping   Information",
+        "value": ""
+      },
+      {
+        "label": "Net Weight         ( 1unit)",
+        "value": "27 kg"
+      },
+      {
+        "label": "Shipping Weight ( 1unit)",
+        "value": "32 kg"
+      },
+      {
+        "label": "Package Size      ( 1unit)",
+        "value": "60X60X33"
+      }
+    ],
+    "#ideal_for": [],
+    "applications": [
+      {
+        "label": "PLAZMA",
+        "value": "CABINETS"
+      },
+      {
+        "label": "DJ SYSTEM",
+        "value": "CRYSTAL CLEAR PUNCH "
+      },
+      {
+        "label": "ROAD SHOWS",
+        "value": "LONG THROW"
+      },
+      {
+        "label": "HIGH",
+        "value": "VIBRATION"
+      }
+    ],
+    "#peak_power": []
+  }
+}

@@ -81,7 +81,7 @@ function FooterForm() {
         <div className="vspacer4" />
         <div className="vspacer2" />
         <div className="fixWithGrid col2">
-          <div className="text">Let us know how we can help you?</div>
+          <div className="text"></div>
           <div className="align-right">
             <button onClick={handelSubmit}>
               SEND MESSAGE

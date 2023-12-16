@@ -2,40 +2,40 @@ import { useState } from "react";
 import { Slide as Slider } from "react-slideshow-image";
 import "./style.scss";
 
-import img1 from "../../Media/slider/8.jpg";
-import img2 from "../../Media/slider/2.jpg";
-import img3 from "../../Media/slider/3.jpg";
-import img4 from "../../Media/slider/4.jpg";
-import img5 from "../../Media/slider/5.jpg";
-import img6 from "../../Media/slider/6.jpg";
-import img7 from "../../Media/slider/7.jpg";
-import img8 from "../../Media/slider/8.jpg";
+import img1 from "../../Media/slider/webp-psd/1.webp";
+import img2 from "../../Media/slider/webp-psd/2.webp";
+import img3 from "../../Media/slider/webp-psd/3.webp";
+import img4 from "../../Media/slider/webp-psd/4.webp";
+import img5 from "../../Media/slider/webp-psd/5.webp";
+import img6 from "../../Media/slider/webp-psd/6.webp";
+import img7 from "../../Media/slider/webp-psd/7.webp";
+// import img8 from "../../Media/slider/webp-psd/8.webp";
 
 function MySlideShow() {
   const [slideImages] = useState([
     {
-      url: img1,
-      title: "BUILT TO PERFORM AGAINST ALL THE CHALLENGES",
+      url: img6,
+      title: "YOUR RELIABLE AMPLIFICATION PARTNER",
       redirect: "/about",
     },
     {
-      url: img7,
-      title: "PROUDLY DESIGNED AND BUILT IN INDIA",
-      redirect: "/products/amplifiers",
-    },
-    {
-      url: img6,
-      title: "YOU SAY AND WE MAKE IT",
-      redirect: "/products/amplifiers",
-    },
-    {
       url: img2,
-      title: "CLEAR SOUND ZERO <br /> DISTORTION",
-      redirect: "/products/microphones",
+      title: "DESIGNED AND BUILT FOR INDIAN CONDITIONS",
+      redirect: "/products/amplifiers",
     },
     {
       url: img3,
-      title: "Whatever is your requirement<br/>we have it",
+      title: "WORLD'S MOST POWERFUL AUDIO SYSTEM DESIGNED FOR ROAD-SHOWS ",
+      redirect: "/products/amplifiers",
+    },
+    {
+      url: img7,
+      title: "THE WORK HORSE WHICH NEVER REST",
+      redirect: "/products/microphones",
+    },
+    {
+      url: img5,
+      title: "THE SUBWOOFERS, ALMOST UNBREAKABLE",
       redirect: "/products/speakers+and+hfs",
     },
     // {
@@ -44,10 +44,11 @@ function MySlideShow() {
     //   redirect: "/products/cabinets",
     // },
     {
-      url: img5,
-      title: "EXCELLENT PRECISION LASER CUTTING FOR THAT INTERNATIONAL LOOK",
+      url: img4,
+      title: "AUTHENTIC AUDIO TRANSMISSION WITHOUT DISTORTION",
       redirect: "",
     },
+  
   ]);
   const sliderSettings = {
     indicators: true,

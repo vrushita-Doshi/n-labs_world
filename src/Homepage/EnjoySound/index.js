@@ -1,5 +1,5 @@
 import "./style.scss";
-import imgProduct from "./product.png";
+import imgProduct from "./a-series.webp";
 import svgRightArrow from "./right-arrow.svg";
 
 export default function EnjoySound() {

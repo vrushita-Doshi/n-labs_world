@@ -47,9 +47,9 @@ function KnowUs() {
         <p>
          Our main products are 
           <a href="/products/Amplifiers">Power Amplifiers</a>&nbsp;,
-          <a href="/products/Speakers+AND+HFS">Speakers</a>,&nbsp;
-          <a href="/products/Line+array">Line Array Systems</a>,&nbsp;
-         <a href="/products/Microphones">Microphones</a>,&nbsp;
+          <a href="/products/speakers+and+hfs">Speakers</a>,&nbsp;
+          <a href="/products/line+array">Line Array Systems</a>,&nbsp;
+         <a href="/products/microphones">Microphones</a>,&nbsp;
           audio processors & many more...
          
           audio products for varied applications and everything is done

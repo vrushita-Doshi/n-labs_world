@@ -84,7 +84,7 @@ function LeftSideContent() {
           <div className="fixWithGrid f-col">
             <div>
               <h3>
-                are you ready for a <i>"</i> sound<i>"</i> upgrade?
+                your reliable <i></i> sound<i></i> PARTNER
               </h3>
               <p>
                 We are delivering world-className coverage and consistency by

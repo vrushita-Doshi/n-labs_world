@@ -149,6 +149,12 @@
           "filter": "X Series"
         },
         {
+          "title": "X9",
+          "sub_title": "SUBWOOFER amplifier",
+          "banner": "X9.png",
+          "filter": "X Series"
+        },
+        {
           "title": "CINE 2",
           "sub_title": "Cinema amplifier",
           "banner": "CINE2.png",
@@ -212,7 +218,7 @@
       "banner": "banner.jpg",
       "media_folder": "/database/media/categories/speakers and hfs/",
       "category_name": "Speakers AND HFS",
-      "filter": ["Neo", "Ferrite", "HFs"],
+      "filter": ["Neo", "Ferrite","Z-SERIES","E-SERIES", "HFs"],
       "data": [
         {
           "title": "S12N",
@@ -263,16 +269,28 @@
           "filter": "Neo"
         },
         {
-          "title": "N18XL",
-          "sub_title": "1800 WATT SPEAKER",
-          "banner": "N18XL.png",
-          "filter": "Neo"
-        },
-        {
           "title": "S21",
           "sub_title": "2500 WATT SPEAKER",
           "banner": "S21.png",
           "filter": "Ferrite"
+        },
+        {
+          "title": "E15",
+          "sub_title": "500 WATT SPEAKER",
+          "banner": "E15.png",
+          "filter": "E-SERIES"
+        },
+        {
+          "title": "Z1860",
+          "sub_title": "2500 WATT SPEAKER",
+          "banner": "Z-1860.png",
+          "filter": "Z-SERIES"
+        },
+        {
+          "title": "Z2160",
+          "sub_title": "2700 WATT SPEAKER",
+          "banner": "Z2160.png",
+          "filter": "Z-SERIES"
         },
         {
           "title": "HFS2",
@@ -285,19 +303,8 @@
           "sub_title": "80 WATT HF",
           "banner": "HFN18T.png",
           "filter": "HFs"
-        },
-        {
-          "title": "HFN32T",
-          "sub_title": "160 WATT HF",
-          "banner": "HFN32T.png",
-          "filter": "HFs"
-        },
-        {
-          "title": "HFN42T",
-          "sub_title": "220 WATT HF",
-          "banner": "HFN42T.png",
-          "filter": "HFs"
         }
+        
       ]
     },
     {
