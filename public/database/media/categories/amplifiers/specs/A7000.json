@@ -7,7 +7,7 @@
       { "label": "H", "value": "CLASS" },
       { "label": "ZERO CLIP", "value": "TECHNOLOGY" },
       { "label": "SMT", "value": "CIRCUIT" },
-      { "label": "1 YEAR", "value": "WARRANTY" },
+      { "label": "2 YEAR", "value": "WARRANTY" },
       { "label": "BIS", "value": "CERTIFIED" },
       { "label": "4", "value": "FANS" },
       { "label": "150HZ", "value": "SUB XOVER" }
@@ -61,7 +61,9 @@
       {
         "label": "Multiple operation modes and Sensitivity Selector switches backside"
       },
-      { "label": "3 U design with 19” rack mounting" }
+      { "label": "3 U design with 19” rack mounting"
+     },
+      { "label": "* 1 + 1 year extended warranty for purchase after 14 jan 2024 till 31st may 2024" }
     ],
     "specifications": [
       { "label": "8 Ω POWER OUTPUT *", "value": "2 X 2100 W" },

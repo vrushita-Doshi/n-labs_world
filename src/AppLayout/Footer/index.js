@@ -69,6 +69,10 @@ function BottomContent() {
             <a target="_blank" href="/database/media/policies/privacy.html">
               Privacy Policy
             </a>
+            &nbsp;&nbsp;|&nbsp;&nbsp;
+            <a target="_blank" href="/database/media/policies/warranty-statement.pdf">
+              warranty statement
+            </a>
           </div>
         </div>
       </div>
