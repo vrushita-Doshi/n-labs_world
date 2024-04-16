@@ -7,7 +7,7 @@ import "./style.scss";
 // import imgCabinets from "../Homepage/BrowseCategory/images/1.png";
 import imgAmp from "../Homepage/BrowseCategory/images/X9-RESIZE.png";
 // import imgSubWoofers from "../Homepage/BrowseCategory/images/3.png";
-import imgArray from "../Homepage/BrowseCategory/images/TRX-RESIZE.png";
+import imgArray from "../Homepage/BrowseCategory/images/QLA-FRONT.webp";
 import imgSpeakers from "../Homepage/BrowseCategory/images/S12N-RESIZE.png";
 import imgMics from "../Homepage/BrowseCategory/images/6.png";
 import imgMixer from "../Homepage/BrowseCategory/images/7.png";
