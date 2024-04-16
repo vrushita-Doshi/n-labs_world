@@ -7,19 +7,19 @@
       { "label": "134", "value": "DB SPL" },
       { "label": "12\" NEO", "value": "LMF DRIVER" },
       { "label": "CLASS D", "value": "ACTIVE AMPLIFIER" },
-      { "label": "3", "value": "CH. AMPS" },
-      { "label": "3\"", "value": "TITANIUM DIAPHRAGM" },
-      { "label": "2\" ", "value": "HF THROAT" },
+      { "label": "3", "value": "CH. AMP" },
+      { "label": "3 HF \"", "value": "TITANIUM DIAPHRAGM" },
+      { "label": "Ai APC ", "value": "ONBOARD" },
       { "label": "32", "value": "PRESET BANK" }
     ],
     "specifications": [
       {
-        "label": "MF DRIVER",
+        "label": "LMF DRIVER",
         "value": "DUAL 12\" NEO DRIVER WITH 3\" IDC CONE"
       },
       {
         "label": "HF DRIVER",
-        "value": "4 PCS  2\" NEO HF DRIVER WITH 4\" DIAPHRAGM"
+        "value": "3\" TITANIUM DIAPHRAGM"
       },
       { "label": "SENSITIVITY @ 1W/1M", "value": "99 DB MF @ 1 M" },
       { "label": "SENSITIVITY @ 1W/1M", "value": "108 DB HF @ 1 M" },
@@ -35,12 +35,12 @@
       { "label": "FINISH", "value": "SAND TEX SPLASHPROOF FINISH" },
       {
         "label": "HARDWARE",
-        "value": "OPTIONAL STAINLESS STILL HARDWARE WITH 30 MM PINS"
+        "value": "AL. HARDWARE WITH 30 MM PINS"
       },
       { "label": "FLY ANGLES", "value": "13" },
       { "label": "INPUT CONNECTORS", "value": "XLR" },
       { "label": "DATA CONNECTOR", "value": "RS232 / USB / RS485" },
-      { "label": "PRESET BANK ", "value": "30" },
+      { "label": "PRESET BANK ", "value": "32" },
       { "label": "HF PROTECTION", "value": "YES" },
       { "label": "MAX ARRAY PER FRAME", "value": "16" },
       { "label": "WORKING TEMPERATURE", "value": "10°C TO 45° C" },

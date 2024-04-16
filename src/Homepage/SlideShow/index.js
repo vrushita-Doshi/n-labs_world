@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Slide as Slider } from "react-slideshow-image";
 import "./style.scss";
 
-import img1 from "../../Media/slider/webp-psd/8.webp";
+import img1 from "../../Media/slider/webp-psd/12.gif";
 import img2 from "../../Media/slider/webp-psd/2.webp";
 import img3 from "../../Media/slider/webp-psd/3.webp";
 import img4 from "../../Media/slider/webp-psd/4.webp";
@@ -15,8 +15,8 @@ function MySlideShow() {
   const [slideImages] = useState([
     {
       url: img1,
-      title: "YOUR RELIABLE AMPLIFICATION PARTNER",
-      redirect: "/about",
+      title: "",
+      redirect: "https://hyve.promarcom.agency/palm-expo",
     },
     {
       url: img2,
@@ -69,7 +69,7 @@ function MySlideShow() {
                 <div className="align-center">
                   <a href={redirect}>
                     <h5 className="label-container">
-                      KNOW MORE <SvgArrowRight />
+                      REGISTER FOR FREE NOW WITH OUR COUPON CODE 4S9HP8 <SvgArrowRight />
                     </h5>
                   </a>
                 </div>
