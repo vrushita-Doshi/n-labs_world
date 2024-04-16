@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Slide as Slider } from "react-slideshow-image";
 import "./style.scss";
 
-import img1 from "../../Media/slider/webp-psd/1.webp";
+import img1 from "../../Media/slider/webp-psd/8.webp";
 import img2 from "../../Media/slider/webp-psd/2.webp";
 import img3 from "../../Media/slider/webp-psd/3.webp";
 import img4 from "../../Media/slider/webp-psd/4.webp";
@@ -14,7 +14,7 @@ import img7 from "../../Media/slider/webp-psd/7.webp";
 function MySlideShow() {
   const [slideImages] = useState([
     {
-      url: img6,
+      url: img1,
       title: "YOUR RELIABLE AMPLIFICATION PARTNER",
       redirect: "/about",
     },
