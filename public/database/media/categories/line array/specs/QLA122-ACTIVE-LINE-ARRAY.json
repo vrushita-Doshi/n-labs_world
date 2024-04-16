@@ -1,0 +1,72 @@
+{
+  "data": {
+    "title": "QLA122",
+    "folder_location": "/database/media/categories/line array/",
+    "images": ["QLA-FRONT.webp"],
+    "features_top": [
+      { "label": "134", "value": "DB SPL" },
+      { "label": "12\" NEO", "value": "LMF DRIVER" },
+      { "label": "CLASS D", "value": "ACTIVE AMPLIFIER" },
+      { "label": "3", "value": "CH. AMPS" },
+      { "label": "3\"", "value": "TITANIUM DIAPHRAGM" },
+      { "label": "2\" ", "value": "HF THROAT" },
+      { "label": "32", "value": "PRESET BANK" }
+    ],
+    "specifications": [
+      {
+        "label": "MF DRIVER",
+        "value": "DUAL 12\" NEO DRIVER WITH 3\" IDC CONE"
+      },
+      {
+        "label": "HF DRIVER",
+        "value": "4 PCS  2\" NEO HF DRIVER WITH 4\" DIAPHRAGM"
+      },
+      { "label": "SENSITIVITY @ 1W/1M", "value": "99 DB MF @ 1 M" },
+      { "label": "SENSITIVITY @ 1W/1M", "value": "108 DB HF @ 1 M" },
+      { "label": "SPL PEAK ", "value": "134" },
+      { "label": "FREQ RESPONSE - 10DB", "value": "63 HZ TO 21 KHZ" },
+      { "label": "FREQ RESPONSE  +6 DB", "value": "100HZ TO 20 KHZ" },
+      { "label": "XOVER POINT", "value": "SELECTABLE" },
+      { "label": "AMPLIFIER TYPE", "value": "CLASS D" },
+      { "label": "INPUT POWER ", "value": "180 - 260 VAC" },
+      { "label": "NET WEIGHT", "value": " KG" },
+      { "label": "POWER CONNECTOR", "value": "POWERCONE IN & OUT" },
+      { "label": "GRILL", "value": "2 MM SS GRILL WITH 6 MM HEX HOLES" },
+      { "label": "FINISH", "value": "SAND TEX SPLASHPROOF FINISH" },
+      {
+        "label": "HARDWARE",
+        "value": "OPTIONAL STAINLESS STILL HARDWARE WITH 30 MM PINS"
+      },
+      { "label": "FLY ANGLES", "value": "13" },
+      { "label": "INPUT CONNECTORS", "value": "XLR" },
+      { "label": "DATA CONNECTOR", "value": "RS232 / USB / RS485" },
+      { "label": "PRESET BANK ", "value": "30" },
+      { "label": "HF PROTECTION", "value": "YES" },
+      { "label": "MAX ARRAY PER FRAME", "value": "16" },
+      { "label": "WORKING TEMPERATURE", "value": "10°C TO 45° C" },
+      { "label": "HANDLES", "value": "2" },
+      { "label": "RECOMMENDED CONFIGURATION", "value": "4 + 4 TOPS MINIMUM" },
+      { "label": "RECOMMENDED VENUE", "value": "MINIMUM 34 METERS" }
+    ],
+    "applications": [
+      {
+        "label": "DJ SYSTEM",
+        "value": "CRYSTAL CLEAR MIDS & HIGHS FOR YOUR MUSICS"
+      },
+      { "label": "LIVE SOUND", "value": "CAPACITY TO PERFORM IN EVERY VENUE " },
+      {
+        "label": "PORTABLE AUDIO",
+        "value": "EASY TO FLY THANKS TO OUR OWN MADE RIGGING"
+      },
+      {
+        "label": "INSTALLATIONS",
+        "value": "FAIL SAFE HARD DESIGNED FOR USER SAFETY "
+      }
+    ],
+    "power_title": "POWER OUTPUT",
+    "peak_power": [
+      { "label": "1100W", "value": "AMP LMF RMS" },
+      { "label": "300W", "value": "AMP HF RMS" }
+    ]
+  }
+}
