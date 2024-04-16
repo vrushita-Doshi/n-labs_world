@@ -2,7 +2,7 @@
   "data": {
     "title": "QLA122",
     "folder_location": "/database/media/categories/line array/",
-    "images": ["QLA-FRONT.webp"],
+    "images": ["QLA-SIDE-ANGLE.webp"],
     "features_top": [
       { "label": "134", "value": "DB SPL" },
       { "label": "12\" NEO", "value": "LMF DRIVER" },
