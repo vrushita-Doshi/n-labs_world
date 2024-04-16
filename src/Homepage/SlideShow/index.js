@@ -52,7 +52,7 @@ function MySlideShow() {
   ]);
   const sliderSettings = {
     indicators: true,
-    autoplay: false,
+    autoplay: true,
     arrows: false,
   };
 
