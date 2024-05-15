@@ -53,12 +53,6 @@ function BrowseCategory() {
             <img src={img6} alt={"microphones"} />
             <h4>MICROPHONES</h4>
           </div>
-
-          <div onClick={() => (window.location = "/products/mixers")}>
-            <img src={img7} alt={"mixers"} />
-            <h4>Mixers </h4>
-          </div>
-
           <div onClick={() => (window.location = "/products/processors")}>
             <img src={img8} alt={"processors"} />
             <h4>Processors </h4>

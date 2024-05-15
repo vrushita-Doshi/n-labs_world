@@ -11,7 +11,8 @@
         "CA Series",
         "XT Series",
         "A Series",
-        "X Series"
+        "X Series",
+        "Q series"
       ],
       "data": [
         {
@@ -95,24 +96,6 @@
           "filter": "X Series"
         },
         {
-          "title": "X1",
-          "sub_title": "11000 watt amplifier",
-          "banner": "X1.png",
-          "filter": "X Series"
-        },
-        {
-          "title": "X6",
-          "sub_title": "New Model",
-          "banner": "X6.png",
-          "filter": "X Series"
-        },
-        {
-          "title": "X4",
-          "sub_title": "New Model",
-          "banner": "X4.png",
-          "filter": "X Series"
-        },
-        {
           "title": "X2",
           "sub_title": "2000 watt amplifier",
           "banner": "X2.png",
@@ -171,6 +154,24 @@
           "sub_title": "Cinema amplifier",
           "banner": "CINE8.png",
           "filter": "Cine Series"
+        },
+        {
+          "title": "Q5",
+          "sub_title": "2950 WATT AUDIO LIMITING AMPLIFIER",
+          "banner": "coming.png",
+          "filter": "Q series"
+        },
+        {
+          "title": "Q7",
+          "sub_title": "2950 WATT AUDIO LIMITING AMPLIFIER",
+          "banner": "coming.png",
+          "filter": "Q series"
+        },
+        {
+          "title": "Q9",
+          "sub_title": "4950 WATT AUDIO LIMITING AMPLIFIER",
+          "banner": "coming.png",
+          "filter": "Q series"
         }
       ]
     },
@@ -209,6 +210,11 @@
           "title": "QLA122",
           "sub_title": "1400 Watt Line Array",
           "banner": "QLA-FRONT.webp"
+        },
+        {
+          "title": "QLX315",
+          "sub_title": "1400 Watt Line Array",
+          "banner": "coming.png"
         },
         {
           "title": "V12",
@@ -309,6 +315,12 @@
           "filter": "Wireless"
         },
         {
+          "title": "U7",
+          "sub_title": "UHF MICROPHONE",
+          "banner": "coming.png",
+          "filter": "Wireless"
+        },
+        {
           "title": "U1 4CH",
           "sub_title": "UHF MICROPHONE",
           "banner": "U1_4 ch.png",
@@ -376,20 +388,6 @@
           "sub_title": "Drum Microphone",
           "banner": "I1.png",
           "filter": "Wired"
-        }
-      ]
-    },
-    {
-      "id": 7,
-      "text": "There are few surer ways to ruin an excellent speech, a play, an interview, or a concert than by sound distortion which a substandard sound system causes. The extensive user-friendly interface of our wireless microphones; is easy to use as their functioning is  simple to understand. There is zero distortion, thereby ensuring clear sound. Small wonder then that ours is considered to be the best wireless microphone in India. While it is true that a microphone is only as good as the person using it; it is best to test every wireless microphone that is to be used at a function to ensure that it is the correct kind needed for your application. To shoot an episode for the TV, you might need to attach a wireless microphone to an individual’s lapel, or dress. For a concert or music contest, a handheld wireless microphone would be the preferred variety for best output.",
-      "banner": "banner.jpg",
-      "media_folder": "/database/media/categories/mixers/",
-      "category_name": "Mixers",
-      "data": [
-        {
-          "title": "M4",
-          "sub_title": "Analog Mixer",
-          "banner": "M4.png"
         }
       ]
     },

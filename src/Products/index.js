@@ -10,7 +10,6 @@ import imgAmp from "../Homepage/BrowseCategory/images/X9-RESIZE.png";
 import imgArray from "../Homepage/BrowseCategory/images/QLA-FRONT.webp";
 import imgSpeakers from "../Homepage/BrowseCategory/images/S12N-RESIZE.png";
 import imgMics from "../Homepage/BrowseCategory/images/6.png";
-import imgMixer from "../Homepage/BrowseCategory/images/7.png";
 import imgProcessors from "../Homepage/BrowseCategory/images/XP48 - RESIZE.png";
 
 // const MySlideShow = lazy(() => import("../Homepage/SlideShow"));
@@ -30,11 +29,6 @@ function Product() {
     { title: "Line array", banner: imgArray, loc: url + "/line+array" },
     // { title: "Cabinets", banner: imgCabinets, loc: url + "/cabinets" },
     // { title: "Woofers", banner: imgSubWoofers, loc: url + "/sub+woofers" },
-    {
-      title: "Mixers",
-      banner: imgMixer,
-      loc: url + "/mixers",
-    },
     {
       title: "Processors",
       banner: imgProcessors,
