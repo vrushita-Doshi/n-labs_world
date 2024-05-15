@@ -36,7 +36,7 @@
     ],
     "specifications": [
       { "label": "8 Ω POWER OUTPUT *", "value": "4 X 400 W" },
-      { "label": "4 Ω POWER OUTPUT *", "value": "2 X 600 W " },
+      { "label": "4 Ω POWER OUTPUT *", "value": "4 X 600 W " },
       { "label": "2 Ω POWER OUTPUT *", "value": "N/A" },
       { "label": "8 Ω POWER OUTPUT PEAK*", "value": "N/A" },
       { "label": "4 Ω POWER OUTPUT PEAK *", "value": "N/A" },
@@ -58,7 +58,7 @@
     ],
     "ideal_for": [
       { "label": "LINE ARRAYS", "value": "CRISP AND CLEAR SOUND" },
-      { "label": "PREMIUM HIGHPOWER TRANSDUCERS", "value": "LOWEST DISTORTION" }
+      { "label": "LOWEST DISTORTION", "value": "PREMIUM HIGHPOWER TRANSDUCERS" }
     ],
     "applications": [
       {

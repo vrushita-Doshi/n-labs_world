@@ -5,7 +5,7 @@
     "images": ["coming.png"],
     "features_top": [
       { "label": "136", "value": "DB SPL" },
-      { "label": "15\" NEO", "value": "LOW DRIVER" },
+      { "label": "15\" NEO", "value": "LF DRIVER" },
       { "label": "CLASS D", "value": "ACTIVE AMPLIFIER" },
       { "label": "3 CH", "value": "CLASS D AMP" },
       { "label": "3 HF \"", "value": "TITANIUM DIAPHRAGM" },
@@ -34,7 +34,7 @@
       { "label": "AMPLIFIER TYPE", "value": "CLASS D+" },
       { "label": "INPUT POWER ", "value": "100 - 260 VAC" },
       { "label": "NET WEIGHT", "value": " KG" },
-      { "label": "POWER CONNECTOR", "value": "POWERCONE IN & OUT" },
+      { "label": "POWER CONNECTOR", "value": "POWERCON IN & OUT" },
       { "label": "GRILL", "value": "2 MM SS GRILL WITH 6 MM HEX HOLES" },
       { "label": "FINISH", "value": "SAND TEX SPLASHPROOF FINISH" },
       {

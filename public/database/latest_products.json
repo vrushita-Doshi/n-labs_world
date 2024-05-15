@@ -7,22 +7,22 @@
       "link": "/products/amplifiers/X9"
     },
      {
-      "banner": "/database/media/categories/speakers and hfs/Z-1860.png",
-      "title": "Z1860",
-      "subtitle": "2500 WATT ",
-      "link": "/products/speakers+and+hfs/z1860"
+      "banner": "/database/media/categories/speakers and hfs/Z-2160.png",
+      "title": "Z2160",
+      "subtitle": "2700 WATT ",
+      "link": "/products/speakers+and+hfs/z2160"
     },
     {
-      "banner": "/database/media/categories/speakers and hfs/S12N.png",
-      "title": "S12N",
-      "subtitle": "550 WATT NEO MAGNET SPEAKER",
-      "link": "/products/speakers+and+hfs/S12N"
+      "banner": "/database/media/categories/line array/QLA-FRONT.webp",
+      "title": "QLA122",
+      "subtitle": "1400 WATT LINE ARRAY",
+      "link": "/products/line+array/qla122"
     },
     {
-      "banner": "/database/media/categories/microphones/U1_4 ch.png",
-      "title": "U14CH",
-      "subtitle": "UHF MICROPHONE",
-      "link": "/products/microphones/u1+4CH"
+      "banner": "/database/media/categories/processors/XP48.png",
+      "title": "XP48",
+      "subtitle": "XP48 DIGITAL CROSSOVER",
+      "link": "/products/processors/XP48"
     }
   ]
 }
