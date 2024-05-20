@@ -1,6 +1,6 @@
 {
   "data": {
-    "title": "Q7",
+    "title": "Q9",
     "folder_location": "/database/media/categories/amplifiers/",
     "images": ["coming.png"],
     "features_top": [
@@ -50,12 +50,12 @@
       { "label": "THD", "value": "<0.01 DB @ 8Ω 1 KHZ" },
       { "label": "SN RATIO", "value": "106 DB" },
       { "label": "SLEW RATE", "value": "61V / US" },
-      { "label": "Damping Factor", "value": ">800" },
+      { "label": "Damping Factor", "value": ">1000" },
       { "label": "Crosstalk", "value": "<-70 DB" },
       { "label": "TOTAL FANS", "value": "4" },
       { "label": "Input Impedance", "value": "10K / 20K" },
       { "label": "Input Sensitivity", "value": "1.4V" },
-      { "label": "PEAK OUTPUT VOLTAGE", "value": "63 V" },
+      { "label": "PEAK OUTPUT VOLTAGE", "value": "89 V" },
       { "label": "Working voltage", "value": "190V - 263 V 50/60 HZ" },
       { "label": "Net weight", "value": "29 KG" }
     ],
