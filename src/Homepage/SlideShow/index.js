@@ -2,9 +2,9 @@ import { useState } from "react";
 import { Slide as Slider } from "react-slideshow-image";
 import "./style.scss";
 
-import img1 from "../../Media/slider/webp-psd/12.gif";
+import img1 from "../../Media/slider/webp-psd/10.webp";
 import img2 from "../../Media/slider/webp-psd/2.webp";
-import img3 from "../../Media/slider/webp-psd/3.webp";
+import img3 from "../../Media/slider/webp-psd/11.webp";
 import img4 from "../../Media/slider/webp-psd/4.webp";
 import img5 from "../../Media/slider/webp-psd/5.webp";
 import img6 from "../../Media/slider/webp-psd/6.webp";
@@ -15,8 +15,8 @@ function MySlideShow() {
   const [slideImages] = useState([
     {
       url: img1,
-      title: "",
-      redirect: "https://hyve.promarcom.agency/palm-expo",
+      title: "WORLD MOST POWERFUL SUBWOOFER AMPLIFIER",
+      redirect: "/products/amplifiers",
     },
     {
       url: img2,
@@ -25,8 +25,8 @@ function MySlideShow() {
     },
     {
       url: img3,
-      title: "WORLD'S MOST POWERFUL AUDIO SYSTEM DESIGNED FOR ROAD-SHOWS ",
-      redirect: "/products/amplifiers",
+      title: "THE RANGE OF ACTIVE PRO AUDIO SYSTEMS",
+      redirect: "/products/line+array",
     },
     {
       url: img7,
@@ -43,11 +43,11 @@ function MySlideShow() {
     //   title: "EXCELLENT PRECISION LASER CUTTING FOR THAT INTERNATIONAL LOOK",
     //   redirect: "/products/cabinets",
     // },
-    {
-      url: img4,
-      title: "AUTHENTIC AUDIO TRANSMISSION WITHOUT DISTORTION",
-      redirect: "",
-    },
+    // {
+    //   url: img4,
+    //   title: "AUTHENTIC AUDIO TRANSMISSION WITHOUT DISTORTION",
+    //   redirect: "",
+    // },
   
   ]);
   const sliderSettings = {
@@ -69,7 +69,7 @@ function MySlideShow() {
                 <div className="align-center">
                   <a href={redirect}>
                     <h5 className="label-container">
-                      REGISTER FOR FREE NOW WITH OUR COUPON CODE 4S9HP8 <SvgArrowRight />
+                      CLICK HERE TO KNOW MORE <SvgArrowRight />
                     </h5>
                   </a>
                 </div>
