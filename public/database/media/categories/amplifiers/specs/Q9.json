@@ -2,7 +2,7 @@
   "data": {
     "title": "Q9",
     "folder_location": "/database/media/categories/amplifiers/",
-    "images": ["coming.png"],
+    "images": ["Q9.png"],
     "features_top": [
       { "label": "D+", "value": "CLASS" },
       { "label": "2.4\" X 1.8\"", "value": "TECHNOLOGY" },

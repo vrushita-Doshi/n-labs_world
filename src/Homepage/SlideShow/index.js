@@ -5,7 +5,7 @@ import "./style.scss";
 import img1 from "../../Media/slider/webp-psd/10.webp";
 import img2 from "../../Media/slider/webp-psd/2.webp";
 import img3 from "../../Media/slider/webp-psd/11.webp";
-import img4 from "../../Media/slider/webp-psd/4.webp";
+import img4 from "../../Media/slider/webp-psd/8.png";
 import img5 from "../../Media/slider/webp-psd/5.webp";
 import img6 from "../../Media/slider/webp-psd/6.webp";
 import img7 from "../../Media/slider/webp-psd/7.webp";
@@ -14,13 +14,8 @@ import img7 from "../../Media/slider/webp-psd/7.webp";
 function MySlideShow() {
   const [slideImages] = useState([
     {
-      url: img1,
-      title: "WORLD MOST POWERFUL SUBWOOFER AMPLIFIER",
-      redirect: "/products/amplifiers",
-    },
-    {
-      url: img2,
-      title: "DESIGNED AND BUILT FOR INDIAN CONDITIONS",
+      url: img4,
+      title: "DISCOVER THE NEXT - GEN TECH OF 4 CH AMPS",
       redirect: "/products/amplifiers",
     },
     {
@@ -29,15 +24,28 @@ function MySlideShow() {
       redirect: "/products/line+array",
     },
     {
-      url: img7,
-      title: "THE WORK HORSE WHICH NEVER REST",
-      redirect: "/products/microphones",
-    },
-    {
       url: img5,
       title: "THE SUBWOOFERS, ALMOST UNBREAKABLE",
       redirect: "/products/speakers+and+hfs",
     },
+    {
+      url: img2,
+      title: "DESIGNED AND BUILT FOR INDIAN CONDITIONS",
+      redirect: "/products/amplifiers",
+    },
+    {
+      url: img1,
+      title: "WORLD MOST POWERFUL SUBWOOFER AMPLIFIER",
+      redirect: "/products/amplifiers",
+    },
+   
+   
+    {
+      url: img7,
+      title: "THE WORK HORSE WHICH NEVER REST",
+      redirect: "/products/microphones",
+    },
+   
     // {
     //   url: img3,
     //   title: "EXCELLENT PRECISION LASER CUTTING FOR THAT INTERNATIONAL LOOK",
