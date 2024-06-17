@@ -50,6 +50,7 @@ function KnowUs() {
           <a href="/products/speakers+and+hfs">Speakers</a>,&nbsp;
           <a href="/products/line+array">Line Array Systems</a>,&nbsp;
          <a href="/products/microphones">Microphones</a>,&nbsp;
+         <a href="/products/mixers">mixers</a>,&nbsp;
           audio processors & many more...
          
           audio products for varied applications and everything is done
