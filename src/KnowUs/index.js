@@ -33,9 +33,9 @@ function KnowUs() {
 
       <div className="container main-margin">
         <p>
-        We as N-LABS started our journey at 2019 as a part OF {" "}
+        We as “N-LABS” started our journey in 2019 as a part OF {" "}
           <a target="__blank" href="http://hvmhv.in">
-          H.V. AND COMPANY
+          H.V. AND COMPANY 
           </a>{" "}
           which has the legacy of providing assortment of various A.V. equipments with pan india presence of over 3 decades in audio.
         </p>
@@ -46,7 +46,7 @@ function KnowUs() {
 
         <p>
          Our main products are 
-          <a href="/products/Amplifiers">Power Amplifiers</a>&nbsp;,
+          <a href="/products/Amplifiers"> Power Amplifiers</a>&nbsp;,
           <a href="/products/speakers+and+hfs">Speakers</a>,&nbsp;
           <a href="/products/line+array">Line Array Systems</a>,&nbsp;
          <a href="/products/microphones">Microphones</a>,&nbsp;
@@ -59,21 +59,25 @@ function KnowUs() {
         </p>
 
         <p>
-        We believe in manufacturing audio products for variety of applications in-house helping us in controlling the whole process  with continuous improvements.
+        We believe in manufacturing audio products for a variety of applications in-house helping us in controlling the whole process  with continuous improvements.
         </p>
 
         <p>
-        We believe in providing comprehensive after sales support improving customer experience to the next level.
+        We are Committed in providing comprehensive after sales Service & support improving customer experience to the Highest level in the industry keeping the “USER FIRST Approach” 
         </p>
 
         <p>
-          After been the most trusted brand for audio products in india, now we are soon coming up with the consumer range of products which will a
+        We are Awarded by Palm Sound & Lights Awards in the Year 2023 in its 11th Edition  as the “Best Indigenous Design and Manufacturer of Amplifier Components meeting international Standards and Adequately Fulfilling the Demands of Domestic Amplifier Market”  
         </p>
 
         <p>
-          Elevate the  standard of audio experience to the next level
+        After being the most trusted brand for audio products in India with Maximum Market Share, now we are up with the consumer range of products which will Elevates the  standard of Life-Style one Step Ahead with our New Venture, “NBUZZ” a Subsidiary  of N-Labs !! 
         </p>
 
+        <p>
+        Don't Forget to Check out our Consumer Range of Products at our Website :- <a target="__blank" href="https://nbuzzavl.com/">nbuzzavl</a>  
+
+        </p>
       </div>
 
     </div>

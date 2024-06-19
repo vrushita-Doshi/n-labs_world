@@ -63,6 +63,7 @@ function Supports() {
 
       <div className="container main-margin">
         <div className="sopLinks">
+          
           <h5 className="fixHeading">
             To send amplifiers for service purposes, please follow the below
             guidelines only:
