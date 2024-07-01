@@ -5,7 +5,7 @@
     "images": ["Q9.png"],
     "features_top": [
       { "label": "D+", "value": "CLASS" },
-      { "label": "2.4\" X 1.8\"", "value": "TECHNOLOGY" },
+      { "label": "2.4\" X 1.8\"", "value": "DISPLAY" },
       { "label": "PWM", "value": "CIRCUIT" },
       { "label": ">1000", "value": "DAMPING" },
       { "label": "BIS", "value": "CERTIFIED" },
