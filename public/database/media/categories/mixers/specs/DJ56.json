@@ -1,0 +1,49 @@
+{
+  "data": {
+    "title": "DJ56",
+    "folder_location": "/database/media/categories/mixers/",
+    "images": ["dj56.png"],
+    "features_top": [
+      { "label": "2 + 2", "value": "INPUTS" },
+      { "label": "2 + 2 ", "value": "output" },
+      { "label": "TALKOVER", "value": "FUNCTION" },
+      { "label": "XLR", "value": "INPUTS" },
+      { "label": "1", "value": "MIC INPUT" },
+      { "label": "KILL", "value": "EQ" },
+      { "label": "CABLES", "value": "FREE" }
+    ],
+    "features_bottom": [
+      { "label": "GAIN CONTROL"},
+      { "label": " LF / MF / HF CONTROLS"},
+      { "label": "USB / OTG / BLUETOOTH "},
+      { "label": "HEADPHONE OUTPUT" },
+      { "label": "HIGHER HEADROOM" },
+      { "label": "WORKS ON ANY ADAPTORS" },
+      { "label": "2 TRACK SOUND CARD INBUIT" },
+      { "label": "RCA INPUT & OUTPUT" },
+      { "label": "PURE STEREO OPRATIONS" },
+      { "label": "ADJUSTABLE AUDIO OUT FROM +80 TO -10 DB " },
+      { "label": "INPUT GAIN CONTROL FROM 0DB TO -80 DB" },
+      { "label": "SIGNAL & CLIP INDICATORS" }
+    ],
+    "#specifications": [],
+    "#applications": [
+      {
+        "label": "4 LINE & 1  MIC",
+        "value": "XLR INPUT"
+      },
+      {
+        "label": "RCA & XLR",
+        "value": "OUTPUT"
+      },
+      {
+        "label": "VCA",
+        "value": "CROSSFADER"
+      }
+    ],
+    "#power_title": "POWER OUTPUT",
+    "#peak_power": []
+     
+  }
+}
+ 

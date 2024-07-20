@@ -3,7 +3,7 @@ import { Slide as Slider } from "react-slideshow-image";
 import "./style.scss";
 
 import img1 from "../../Media/slider/webp-psd/10.webp";
-import img2 from "../../Media/slider/webp-psd/2.webp";
+import img2 from "../../Media/slider/webp-psd/18.webp";
 import img3 from "../../Media/slider/webp-psd/11.webp";
 import img4 from "../../Media/slider/webp-psd/8.png";
 import img5 from "../../Media/slider/webp-psd/5.webp";
