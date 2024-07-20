@@ -34,9 +34,9 @@ function KnowUs() {
       <div className="container main-margin">
         <p>
         We as “N-LABS” started our journey in 2019 as a part OF {" "}
-          <a target="__blank" href="http://hvmhv.in">
+          
           H.V. AND COMPANY 
-          </a>{" "}
+          {" "}
           which has the legacy of providing assortment of various A.V. equipments with pan india presence of over 3 decades in audio.
         </p>
 
@@ -46,7 +46,7 @@ function KnowUs() {
 
         <p>
          Our main products are 
-          <a href="/products/Amplifiers"> Power Amplifiers</a>&nbsp;,
+          <a href="/products/amplifiers"> Power Amplifiers</a>&nbsp;,
           <a href="/products/speakers+and+hfs">Speakers</a>,&nbsp;
           <a href="/products/line+array">Line Array Systems</a>,&nbsp;
          <a href="/products/microphones">Microphones</a>,&nbsp;
