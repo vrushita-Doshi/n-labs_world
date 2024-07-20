@@ -5,7 +5,7 @@ import img2 from "./images/X9-RESIZE.png";
 import img4 from "./images/QLA-FRONT.webp";
 import img5 from "./images/S12N.png";
 import img6 from "./images/6.png";
-import img7 from "./images/dj56.png";
+import img7 from "./images/DJ56.png";
 import img8 from "./images/XP48.png";
 
 function BrowseCategory() {
