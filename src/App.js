@@ -9,6 +9,7 @@ const Home = lazy(() => import("./Homepage"));
 const Downloads = lazy(() => import("./Downloads"));
 const KnowUs = lazy(() => import("./KnowUs"));
 const Support = lazy(() => import("./Support"));
+const Press = lazy(() => import("./Press"));
 const ProcessData = lazy(() => import("./ProcessData"));
 
 function App() {
@@ -21,6 +22,7 @@ function App() {
             <Route exact path="/downloads" element={<Downloads />} />
             <Route exact path="/about" element={<KnowUs />} />
             <Route exact path="/support" element={<Support />} />
+            <Route exact path="/press" element={<Press />} />
             <Route
               exact
               path="/products/:category/:modalNo"

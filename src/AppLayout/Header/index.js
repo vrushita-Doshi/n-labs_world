@@ -7,6 +7,7 @@ function Header({ isVariant = false, activeIndex = 0 }) {
     { title: "Downloads", url: "/downloads" },
     { title: "Support", url: "/support" },
     { title: "Know Us", url: "/about" },
+    { title: "Press", url: "/press" },
   ];
 
   return (
