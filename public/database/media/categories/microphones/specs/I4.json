@@ -7,7 +7,7 @@
       { "label": "SUPER CARDIOID", "value": "POLAR PATTERN" },
       { "label": "22HZ - 1 KHZ", "value": "FREQ. RESP" },
       { "label": "ZINC", "value": "BODY" },
-      { "label": "1 YEAR",  "value": "MFG WARRANTY" },
+      { "label": "1 YEAR", "value": "MFG WARRANTY" },
       { "label": "BALANCED", "value": "CIRCUIT TYPE" },
       { "label": "UNIQUE", "value": "MOUNTING" },
       { "label": "DYNAMIC", "value": "CAPSULE TYPE" }

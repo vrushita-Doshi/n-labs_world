@@ -44,9 +44,7 @@ function BrowseCategory() {
 
           <div onClick={() => (window.location = "/products/speakers+and+hfs")}>
             <img src={img5} alt={"speakers and high frequency drivers or hf"} />
-            <h4>
-              TRANSDUCERS
-            </h4>
+            <h4>TRANSDUCERS</h4>
           </div>
 
           <div onClick={() => (window.location = "/products/microphones")}>

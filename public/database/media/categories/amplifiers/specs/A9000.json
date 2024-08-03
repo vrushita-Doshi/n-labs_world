@@ -61,9 +61,10 @@
       {
         "label": "Multiple operation modes and Sensitivity Selector switches backside"
       },
-      { "label": "3 U design with 19” rack mounting" }
-      ,
-      { "label": "* 1 + 1 year extended warranty for purchase after 14 jan 2024 till 31st dec 2024" }
+      { "label": "3 U design with 19” rack mounting" },
+      {
+        "label": "* 1 + 1 year extended warranty for purchase after 14 jan 2024 till 31st dec 2024"
+      }
     ],
     "specifications": [
       { "label": "8 Ω POWER OUTPUT *", "value": "2 X 2150 W" },

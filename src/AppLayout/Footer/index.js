@@ -2,7 +2,7 @@ import React from "react";
 import "./style.scss";
 import FooterForm from "./Form";
 import SvgRightArrow from "./right-arrow.svg";
-import SvgCertificate from "./lei-certificate.svg"
+import SvgCertificate from "./lei-certificate.svg";
 
 function Footer() {
   return (
@@ -44,18 +44,15 @@ function BottomContent() {
               <br />
               info@n-labs.co.in
             </p>
-
           </div>
 
           <div>
-          
             <h4 className="social-icons">
               <SvgFacebook />
               {/* <SvgYoutube /> */}
               <SvgInstagram />
               <img src={SvgCertificate} height={60} />
             </h4>
-
           </div>
         </div>
 
@@ -70,7 +67,10 @@ function BottomContent() {
               Privacy Policy
             </a>
             &nbsp;&nbsp;|&nbsp;&nbsp;
-            <a target="_blank" href="/database/media/policies/WARRANTY STATEMNENT.pdf">
+            <a
+              target="_blank"
+              href="/database/media/policies/WARRANTY STATEMNENT.pdf"
+            >
               warranty statement
             </a>
           </div>
@@ -124,13 +124,10 @@ function LeftSideContent() {
 //   );
 // }
 
-
 function SvgFacebook() {
   return (
     <svg
-      onClick={() =>
-        window.open("https://www.facebook.com/nlabs2023/")
-      }
+      onClick={() => window.open("https://www.facebook.com/nlabs2023/")}
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 24 24"
     >

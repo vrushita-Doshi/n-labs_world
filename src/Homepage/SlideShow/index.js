@@ -38,14 +38,13 @@ function MySlideShow() {
       title: "WORLD MOST POWERFUL SUBWOOFER AMPLIFIER",
       redirect: "/products/amplifiers",
     },
-   
-   
+
     {
       url: img7,
       title: "THE WORK HORSE WHICH NEVER REST",
       redirect: "/products/microphones",
     },
-   
+
     // {
     //   url: img3,
     //   title: "EXCELLENT PRECISION LASER CUTTING FOR THAT INTERNATIONAL LOOK",
@@ -56,7 +55,6 @@ function MySlideShow() {
     //   title: "AUTHENTIC AUDIO TRANSMISSION WITHOUT DISTORTION",
     //   redirect: "",
     // },
-  
   ]);
   const sliderSettings = {
     indicators: true,

@@ -33,7 +33,7 @@
           "banner": "A5000.png",
           "filter": "A Series"
         },
-       
+
         {
           "title": "CA30",
           "sub_title": "7000 watt amplifier",
@@ -229,7 +229,7 @@
       "banner": "banner.jpg",
       "media_folder": "/database/media/categories/speakers and hfs/",
       "category_name": "Speakers AND HFS",
-      "filter": ["Neo", "Ferrite","Z-SERIES","E-SERIES", "HFs"],
+      "filter": ["Neo", "Ferrite", "Z-SERIES", "E-SERIES", "HFs"],
       "data": [
         {
           "title": "S12N",
@@ -303,7 +303,6 @@
           "banner": "HFN18T.png",
           "filter": "HFs"
         }
-        
       ]
     },
     {
@@ -339,7 +338,7 @@
           "banner": "U1_IEM.png",
           "filter": "Wireless"
         },
-        
+
         {
           "title": "iK7",
           "sub_title": "DRUM KIT",
@@ -404,7 +403,6 @@
       "media_folder": "/database/media/categories/processors/",
       "category_name": "Processors",
       "data": [
-        
         {
           "title": "XP48",
           "sub_title": "Digital Crossover",
@@ -424,7 +422,6 @@
       "media_folder": "/database/media/categories/mixers/",
       "category_name": "mixers",
       "data": [
-        
         {
           "title": "DJ56",
           "sub_title": "DJ MIXER",
@@ -432,5 +429,5 @@
         }
       ]
     }
-  ]    
+  ]
 }

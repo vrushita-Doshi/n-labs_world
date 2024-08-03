@@ -13,9 +13,9 @@
       { "label": "CABLES", "value": "FREE" }
     ],
     "features_bottom": [
-      { "label": "GAIN CONTROL"},
-      { "label": " LF / MF / HF CONTROLS"},
-      { "label": "USB / OTG / BLUETOOTH "},
+      { "label": "GAIN CONTROL" },
+      { "label": " LF / MF / HF CONTROLS" },
+      { "label": "USB / OTG / BLUETOOTH " },
       { "label": "HEADPHONE OUTPUT" },
       { "label": "HIGHER HEADROOM" },
       { "label": "WORKS ON ANY ADAPTORS" },
@@ -43,7 +43,5 @@
     ],
     "#power_title": "POWER OUTPUT",
     "#peak_power": []
-     
   }
 }
- 

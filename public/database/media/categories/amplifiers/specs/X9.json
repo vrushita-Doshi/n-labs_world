@@ -1,228 +1,227 @@
 {
-    "data": {
-      "title": "X9 SUBWOOFER AMPLIFIER",
-      "folder_location": "/database/media/categories/amplifiers/",
-      "images": ["X9.png"],
-      "features_top": [
-        {
-          "label": "H",
-          "value": "CLASS"
-        },
-        {
-          "label": "TPC",
-          "value": "TECHNOLOGY"
-        },
-        {
-          "label": "SMT",
-          "value": "CIRCUIT"
-        },
-        {
-          "label": "3 YEAR",
-          "value": "WARRANTY"
-        },
-        {
-          "label": "BIS",
-          "value": "CERTIFIED"
-        },
-        {
-          "label": "4",
-          "value": "SPEAKONS"
-        },
-        {
-          "label": ">2700",
-          "value": "DAMPING FACTOR"
-        }
-      ],
-      "features_bottom": [
-        {
-          "label": "Short circuit, overload, over heat, high Voltage, output Dc, Over current fuse protections with the soft start",
-          "value": ""
-        },
-        {
-          "label": "Separate fuse boards inside to protect input and output supplies from damage",
-          "value": ""
-        },
-        {
-          "label": "Automatic temperature Sensors inside which regulates the Fan speed reducing noise",
-          "value": ""
-        },
-        {
-          "label": "PURE CLASS H TECHNOLOGY for higher output and efficiency and ideal for Low Frequency Response",
-          "value": ""
-        },
-        {
-          "label": "The unique TITR Circuit design loaded with 4 special Variable speed Coil Fans with High density Radiator Design Used in Aviation helps amplifiers stay cool and Stable for Long term usage",
-          "value": ""
-        },
-        {
-          "label": "New and Unique SMT circuit design to improve the Long Duration Operations without any issues.",
-          "value": ""
-        },
-        {
-          "label": "Eco Friendly BIS approved Powersupply for Lowest Power Consumption and Highest Output Power",
-          "value": ""
-        },
-        {
-          "label": "4 step Output power Circuit which works Perfect even at lower Voltage without any Issue",
-          "value": ""
-        },
-        {
-          "label": "Tunnel state Cooling design for Heatsinks confirms force cooling inside with a special Audio Cutout Feature in each channel which Shuts down the audio in case of Wrong Wiring or short circuit and handle the same in Realtime with PRESET",
-          "value": ""
-        },
-        {
-          "label": "Separate Volumes for channels with power, Input, Clip and Protect Led on front Panel",
-          "value": ""
-        },
-        {
-          "label": "Inbuilt SUB-SYNTH filter with  Extended Low Frequency Response for Extremely Clear Subs",
-          "value": ""
-        },
-        {
-          "label": "Balance 4 METAL NEUTRIK Speakons &  30 A wire terminals Output Connectors",
-          "value": ""
-        },
-        {
-          "label": "Balance XLR input / output ",
-          "value": ""
-        },
-        {
-          "label": "Multiple operation modes and Sensitivity Selector switches backisde",
-          "value": ""
-        },
-        {
-          "label": "3 U design with 19” rack mounting",
-          "value": ""
-        }
-      ],
-      "specifications": [
-        {
-          "label": "8 Ω POWER OUTPUT *",
-          "value": "2 X 3000 W"
-        },
-        {
-          "label": "4 Ω POWER OUTPUT *",
-          "value": "2 X 6000 W"
-        },
-        {
-          "label": "2.6 Ω POWER OUTPUT *",
-          "value": "2 X 9250 W"
-        },
-        {
-          "label": "8 Ω POWER OUTPUT PEAK*",
-          "value": "2 X 3500 W"
-        },
-        {
-          "label": "4 Ω POWER OUTPUT PEAK *",
-          "value": "2 X 7200 W"
-        },
-        {
-          "label": "CLASS",
-          "value": "H STAGE 3"
-        },
-        {
-          "label": "8 Ω BRIDGE *",
-          "value": "N / A"
-        },
-        {
-          "label": "4 Ω BRIDGE *",
-          "value": "N / A"
-        },
-        {
-          "label": "FREQUENCY RESPONSE",
-          "value": " 0.1DB +/- @  20HZ – 200HZ"
-        },
-        {
-          "label": "THD",
-          "value": "<0.01 DB @ 8Ω 100 HZ"
-        },
-        {
-          "label": "SN RATIO",
-          "value": "109 DB"
-        },
-        {
-          "label": "SLEW RATE",
-          "value": "60V / US"
-        },
-        {
-          "label": "Damping Factor",
-          "value": ">2700"
-        },
-        {
-          "label": "Crosstalk",
-          "value": "<-70 DB"
-        },
-        {
-          "label": "TOTAL FANS",
-          "value": "4"
-        },
-        {
-          "label": "Input Impedance",
-          "value": "10K / 20K"
-        },
-        {
-          "label": "Input Sensitivity",
-          "value": "0.775V / 1.4V"
-        },
-        {
-          "label": "PEAK OUTPUT VOLTAGE",
-          "value": "155V"
-        },
-        {
-          "label": "Working voltage",
-          "value": "200V – 263 V 50/60 HZ"
-        },
-        {
-          "label": "Net weight",
-          "value": "50 KG"
-        }
-      ],
-      "ideal_for": [
-        {
-          "label": "SUBWOOFERS",
-          "value": "HUGE POWER OUTPUT GIVE EXCEPTIONALLY POWERFUL BASS"
-        },
-        {
-          "label": "21 & 24",
-          "value": "DESIGNED FOR  HIGH POWER HEAVY WEIGHT MASS  SUBWOOFERS"
-        },
-        {
-          "label": "LOWEST DISTORTION",
-          "value": "PREMIUM HIGHPOWER TRANSDUCERS"
-        }
-      ],
-      "applications": [
-        {
-          "label": "LIVE SOUND",
-          "value": "ROBUST HORSE TO PERFORM IN EXTREME CONDITIONS"
-        },
-        {
-          "label": "ROAD SHOWS",
-          "value": "ROBUST CONSTRUCTION MADE FOR ROAD SHOWS"
-        },
-        {
-          "label": "PORTABLE AUDIO",
-          "value": "EASY TO TRANSPORT DUE TO LIGHT WEIGHT"
-        },
-        {
-          "label": "INSTALLATIONS",
-          "value": "4 SIDE MOUNTING MAKES IT IDEAL TO BE INSTALLED IN RACKS"
-        },
-        {
-          "label": "CINEMA",
-          "value": "EASY TO CONFIGURE IN ALL YOUR EXISTING CONFIGURATIONS"
-        }
-      ],
-      "peak_power": [
-        {
-          "label": "8Ω",
-          "value": "2 X 3500 W"
-        },
-        {
-          "label": "4Ω",
-          "value": "2 X 7200 W"
-        }
-      ]
-    }
+  "data": {
+    "title": "X9 SUBWOOFER AMPLIFIER",
+    "folder_location": "/database/media/categories/amplifiers/",
+    "images": ["X9.png"],
+    "features_top": [
+      {
+        "label": "H",
+        "value": "CLASS"
+      },
+      {
+        "label": "TPC",
+        "value": "TECHNOLOGY"
+      },
+      {
+        "label": "SMT",
+        "value": "CIRCUIT"
+      },
+      {
+        "label": "3 YEAR",
+        "value": "WARRANTY"
+      },
+      {
+        "label": "BIS",
+        "value": "CERTIFIED"
+      },
+      {
+        "label": "4",
+        "value": "SPEAKONS"
+      },
+      {
+        "label": ">2700",
+        "value": "DAMPING FACTOR"
+      }
+    ],
+    "features_bottom": [
+      {
+        "label": "Short circuit, overload, over heat, high Voltage, output Dc, Over current fuse protections with the soft start",
+        "value": ""
+      },
+      {
+        "label": "Separate fuse boards inside to protect input and output supplies from damage",
+        "value": ""
+      },
+      {
+        "label": "Automatic temperature Sensors inside which regulates the Fan speed reducing noise",
+        "value": ""
+      },
+      {
+        "label": "PURE CLASS H TECHNOLOGY for higher output and efficiency and ideal for Low Frequency Response",
+        "value": ""
+      },
+      {
+        "label": "The unique TITR Circuit design loaded with 4 special Variable speed Coil Fans with High density Radiator Design Used in Aviation helps amplifiers stay cool and Stable for Long term usage",
+        "value": ""
+      },
+      {
+        "label": "New and Unique SMT circuit design to improve the Long Duration Operations without any issues.",
+        "value": ""
+      },
+      {
+        "label": "Eco Friendly BIS approved Powersupply for Lowest Power Consumption and Highest Output Power",
+        "value": ""
+      },
+      {
+        "label": "4 step Output power Circuit which works Perfect even at lower Voltage without any Issue",
+        "value": ""
+      },
+      {
+        "label": "Tunnel state Cooling design for Heatsinks confirms force cooling inside with a special Audio Cutout Feature in each channel which Shuts down the audio in case of Wrong Wiring or short circuit and handle the same in Realtime with PRESET",
+        "value": ""
+      },
+      {
+        "label": "Separate Volumes for channels with power, Input, Clip and Protect Led on front Panel",
+        "value": ""
+      },
+      {
+        "label": "Inbuilt SUB-SYNTH filter with  Extended Low Frequency Response for Extremely Clear Subs",
+        "value": ""
+      },
+      {
+        "label": "Balance 4 METAL NEUTRIK Speakons &  30 A wire terminals Output Connectors",
+        "value": ""
+      },
+      {
+        "label": "Balance XLR input / output ",
+        "value": ""
+      },
+      {
+        "label": "Multiple operation modes and Sensitivity Selector switches backisde",
+        "value": ""
+      },
+      {
+        "label": "3 U design with 19” rack mounting",
+        "value": ""
+      }
+    ],
+    "specifications": [
+      {
+        "label": "8 Ω POWER OUTPUT *",
+        "value": "2 X 3000 W"
+      },
+      {
+        "label": "4 Ω POWER OUTPUT *",
+        "value": "2 X 6000 W"
+      },
+      {
+        "label": "2.6 Ω POWER OUTPUT *",
+        "value": "2 X 9250 W"
+      },
+      {
+        "label": "8 Ω POWER OUTPUT PEAK*",
+        "value": "2 X 3500 W"
+      },
+      {
+        "label": "4 Ω POWER OUTPUT PEAK *",
+        "value": "2 X 7200 W"
+      },
+      {
+        "label": "CLASS",
+        "value": "H STAGE 3"
+      },
+      {
+        "label": "8 Ω BRIDGE *",
+        "value": "N / A"
+      },
+      {
+        "label": "4 Ω BRIDGE *",
+        "value": "N / A"
+      },
+      {
+        "label": "FREQUENCY RESPONSE",
+        "value": " 0.1DB +/- @  20HZ – 200HZ"
+      },
+      {
+        "label": "THD",
+        "value": "<0.01 DB @ 8Ω 100 HZ"
+      },
+      {
+        "label": "SN RATIO",
+        "value": "109 DB"
+      },
+      {
+        "label": "SLEW RATE",
+        "value": "60V / US"
+      },
+      {
+        "label": "Damping Factor",
+        "value": ">2700"
+      },
+      {
+        "label": "Crosstalk",
+        "value": "<-70 DB"
+      },
+      {
+        "label": "TOTAL FANS",
+        "value": "4"
+      },
+      {
+        "label": "Input Impedance",
+        "value": "10K / 20K"
+      },
+      {
+        "label": "Input Sensitivity",
+        "value": "0.775V / 1.4V"
+      },
+      {
+        "label": "PEAK OUTPUT VOLTAGE",
+        "value": "155V"
+      },
+      {
+        "label": "Working voltage",
+        "value": "200V – 263 V 50/60 HZ"
+      },
+      {
+        "label": "Net weight",
+        "value": "50 KG"
+      }
+    ],
+    "ideal_for": [
+      {
+        "label": "SUBWOOFERS",
+        "value": "HUGE POWER OUTPUT GIVE EXCEPTIONALLY POWERFUL BASS"
+      },
+      {
+        "label": "21 & 24",
+        "value": "DESIGNED FOR  HIGH POWER HEAVY WEIGHT MASS  SUBWOOFERS"
+      },
+      {
+        "label": "LOWEST DISTORTION",
+        "value": "PREMIUM HIGHPOWER TRANSDUCERS"
+      }
+    ],
+    "applications": [
+      {
+        "label": "LIVE SOUND",
+        "value": "ROBUST HORSE TO PERFORM IN EXTREME CONDITIONS"
+      },
+      {
+        "label": "ROAD SHOWS",
+        "value": "ROBUST CONSTRUCTION MADE FOR ROAD SHOWS"
+      },
+      {
+        "label": "PORTABLE AUDIO",
+        "value": "EASY TO TRANSPORT DUE TO LIGHT WEIGHT"
+      },
+      {
+        "label": "INSTALLATIONS",
+        "value": "4 SIDE MOUNTING MAKES IT IDEAL TO BE INSTALLED IN RACKS"
+      },
+      {
+        "label": "CINEMA",
+        "value": "EASY TO CONFIGURE IN ALL YOUR EXISTING CONFIGURATIONS"
+      }
+    ],
+    "peak_power": [
+      {
+        "label": "8Ω",
+        "value": "2 X 3500 W"
+      },
+      {
+        "label": "4Ω",
+        "value": "2 X 7200 W"
+      }
+    ]
   }
-  
+}

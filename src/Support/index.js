@@ -63,7 +63,6 @@ function Supports() {
 
       <div className="container main-margin">
         <div className="sopLinks">
-          
           <h5 className="fixHeading">
             To send amplifiers for service purposes, please follow the below
             guidelines only:
@@ -85,12 +84,9 @@ function Supports() {
         </div>
 
         <br />
-       
 
         <h5 className="fixHeading">Support Team [ Whatsapp Only ] </h5>
-        <p>
-          +91-94097 67676
-        </p>
+        <p>+91-94097 67676</p>
 
         <hr />
         <br />

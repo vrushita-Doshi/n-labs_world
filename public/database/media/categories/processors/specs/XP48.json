@@ -16,15 +16,15 @@
       { "label": "Selectable ", "value": "XOVER" },
       { "label": "ADJUSTABLE", "value": "PHASE" },
       { "label": "Mute SWITCHES", "value": "For all In/Out" },
-      { "label": "FREQ. RESPONSE", "value":"20HZ - 20 KHZ"},
-      { "label": "LIMITERS","value": "ADJUSTABLE ON ALL OUTPUTS"},
-      {"label": "TYPE OF CROSSOVERS", "value":"LR / BW / BS 6DB TO 48DB"},
-      {"label": "ADJUSTABLE","value":"LANGUAGE"},
-      {"label": "ADJUSTABLE","value":"INPUT VOLTAGE IN DB"},
-      {"label": "ADJUSTABLE","value":"IP ADDRESS"},
-      {"label":"EQ CONTROL","value":"PRE / POST ON ALL INPUT & OUTPUTS"},
-      {"label":"INBUILT","value":"WIFI WITH 0 - 255 ASSIGNABLE IP"},
-      {"label":"USER FRIENDLY","value":"SOFTWARE FOR PC / PHONE"}
+      { "label": "FREQ. RESPONSE", "value": "20HZ - 20 KHZ" },
+      { "label": "LIMITERS", "value": "ADJUSTABLE ON ALL OUTPUTS" },
+      { "label": "TYPE OF CROSSOVERS", "value": "LR / BW / BS 6DB TO 48DB" },
+      { "label": "ADJUSTABLE", "value": "LANGUAGE" },
+      { "label": "ADJUSTABLE", "value": "INPUT VOLTAGE IN DB" },
+      { "label": "ADJUSTABLE", "value": "IP ADDRESS" },
+      { "label": "EQ CONTROL", "value": "PRE / POST ON ALL INPUT & OUTPUTS" },
+      { "label": "INBUILT", "value": "WIFI WITH 0 - 255 ASSIGNABLE IP" },
+      { "label": "USER FRIENDLY", "value": "SOFTWARE FOR PC / PHONE" }
     ],
     "ideal_for": [
       {
@@ -32,7 +32,10 @@
         "value": "HUGE POWER OUTPUT GIVE EXCEPTIONALLY POWERFUL BASS"
       },
       { "label": "LINE ARRAYS", "value": "CRISP AND CLEAR SOUND" },
-      { "label": "PREMIUM HIGH-POWER TRANSDUCERS", "value": "LOWEST DISTORTION" }
+      {
+        "label": "PREMIUM HIGH-POWER TRANSDUCERS",
+        "value": "LOWEST DISTORTION"
+      }
     ],
     "applications": [
       {

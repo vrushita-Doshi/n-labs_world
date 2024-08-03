@@ -35,7 +35,9 @@
         "label": "Separate Volumes for all 4 channels with Input, Clip and Protect Led on front Panel and Output Power mode Switch on Back Panel"
       },
       { "label": "Balance XLR input and Speakon Output Connectors" },
-      { "label": "Three working modes: stereo, parallel and bridge can be selected" }
+      {
+        "label": "Three working modes: stereo, parallel and bridge can be selected"
+      }
     ],
     "specifications": [
       { "label": "8 Ω POWER OUTPUT *", "value": "4 X 700 W" },

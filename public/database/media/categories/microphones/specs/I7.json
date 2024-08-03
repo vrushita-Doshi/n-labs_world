@@ -7,7 +7,7 @@
       { "label": "CARDIOID", "value": "POLAR PATTERN" },
       { "label": "50HZ - 18 KHZ", "value": "FREQ. RESP" },
       { "label": "CU", "value": "BODY" },
-      { "label": "1 YEAR",  "value": "MFG WARRANTY" },
+      { "label": "1 YEAR", "value": "MFG WARRANTY" },
       { "label": "BALANCED", "value": "CIRCUIT TYPE" },
       { "label": "DYNAMIC", "value": "CAPSULE TYPE" }
     ],
