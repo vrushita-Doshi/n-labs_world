@@ -38,7 +38,7 @@ function Presss() {
         <div className="sopLinks">
           
           <h5 className="fixHeading">
-        public notice 
+        PUBLIC NOTICE
           </h5>
           <br />
           
@@ -49,7 +49,7 @@ function Presss() {
                   <img src={iconDownload} />
                   &nbsp;&nbsp;
                   <a target="_blank" href={SOPLinksPrefix + fileName}>
-                    {title}
+                  {title}
                   </a>
                 </div>
               </>
@@ -70,7 +70,7 @@ function Presss() {
           
           <div>
           <h5 className="fixHeading">
-       press release
+          PRESS RELEASE
           </h5>
           </div>
         </div>
@@ -79,7 +79,7 @@ function Presss() {
       
           <div>
         <h5>
-            other information
+            OTHER INFORMATION
         </h5>
             
           </div>

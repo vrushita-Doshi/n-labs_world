@@ -1,16 +1,16 @@
 {
   "data": [
    {
-      "banner": "/database/media/categories/amplifiers/X9.png",
-      "title": "X9",
-      "subtitle": "SUBWOOFER AMPLIFIER",
-      "link": "/products/amplifiers/X9"
+      "banner": "/database/media/categories/amplifiers/Q9-2.png",
+      "title": "Q9",
+      "subtitle": "AUDIO LIMITING AMPLIFIER",
+      "link": "/products/amplifiers/q9"
     },
      {
-      "banner": "/database/media/categories/speakers and hfs/Z2160.png",
-      "title": "Z2160",
-      "subtitle": "2700 WATT ",
-      "link": "/products/speakers+and+hfs/z2160"
+      "banner": "/database/media/categories/speakers and hfs/Z-1860.png",
+      "title": "Z1860",
+      "subtitle": "2500 WATT ",
+      "link": "/products/speakers+and+hfs/z1860"
     },
     {
       "banner": "/database/media/categories/line array/QLA-FRONT.webp",
@@ -19,10 +19,10 @@
       "link": "/products/line+array/qla122"
     },
     {
-      "banner": "/database/media/categories/processors/XP48.png",
-      "title": "XP48",
-      "subtitle": "XP48 DIGITAL CROSSOVER",
-      "link": "/products/processors/XP48"
+      "banner": "/database/media/categories/microphones/U7.png",
+      "title": "U7",
+      "subtitle": "UHF MICROPHONE",
+      "link": "/products/processors/u7"
     }
   ]
 }
