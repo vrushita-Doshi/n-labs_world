@@ -19,7 +19,7 @@ function Presss() {
 
   useEffect(() => {
     setVariant(true);
-    setActiveIndex(3);
+    setActiveIndex(5);
     setLoading(false);
   }, []);
 
@@ -27,7 +27,7 @@ function Presss() {
     <div className="press-page">
       <Helmet>
         <title>Press | N-Labs</title>
-     
+
       </Helmet>
       <div style={{ position: "relative" }}>
         <img alt={"press"} src={about} className="banner" />
@@ -36,20 +36,20 @@ function Presss() {
 
       <div className="container main-margin">
         <div className="sopLinks">
-          
+
           <h5 className="fixHeading">
-        PUBLIC NOTICE
+            PUBLIC NOTICE
           </h5>
           <br />
-          
+
           {SopLinks.map(({ fileName, title }, index) => {
             return (
               <>
                 <div class="aDiv">
                   <img src={iconDownload} />
                   &nbsp;&nbsp;
-                  <a target="_blank" href={SOPLinksPrefix + fileName}>
-                  {title}
+                  <a style={{ fontSize: 'var(--fsize6)' }} target="_blank" href={SOPLinksPrefix + fileName}>
+                    {title}
                   </a>
                 </div>
               </>
@@ -58,30 +58,30 @@ function Presss() {
         </div>
 
         <br />
-       
 
-    
+
+
 
         <hr />
         <br />
-      
+
 
         <div className="fixWithGrid col2">
-          
+
           <div>
-          <h5 className="fixHeading">
-          PRESS RELEASE
-          </h5>
+            <h5 className="fixHeading">
+              PRESS RELEASE
+            </h5>
           </div>
         </div>
         <br />
         <div className="fixWithGrid col2">
-      
+
           <div>
-        <h5>
-            OTHER INFORMATION
-        </h5>
-            
+            <div style={{ fontSize: 'var(--fsize6)' }}>
+              OTHER INFORMATION
+            </div>
+
           </div>
         </div>
       </div>
