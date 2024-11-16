@@ -8,6 +8,7 @@ function Header({ isVariant = false, activeIndex = 0 }) {
     { title: "Support", url: "/support" },
     { title: "Know Us", url: "/about" },
     { title: "Press", url: "/press" },
+    { title: "OEM", url: "/oem" },
   ];
 
   return (
@@ -27,7 +28,7 @@ function Header({ isVariant = false, activeIndex = 0 }) {
               <a
                 key={"header_link_" + index}
                 href={item["url"]}
-                className={index == activeIndex ? "active" : ""}
+                className={index === activeIndex ? "active" : ""}
               >
                 {item["title"]}
               </a>
@@ -37,7 +38,7 @@ function Header({ isVariant = false, activeIndex = 0 }) {
         </div>
       </div>
       <a
-        className="message-icon"
+        className="whatme"
         href="https://wa.me/+919409767676"
         target="__blank"
       >
@@ -83,7 +84,7 @@ function MobileMenu(props) {
               <a
                 key={"mobile_link_" + index}
                 href={item["url"]}
-                className={index == activeIndex ? "active" : ""}
+                className={index === activeIndex ? "active" : ""}
               >
                 {item["title"]}
               </a>

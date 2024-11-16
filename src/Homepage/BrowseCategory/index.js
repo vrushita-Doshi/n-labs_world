@@ -1,12 +1,13 @@
 import "./style.scss";
 // import img1 from "./images/1.png";
-import img2 from "./images/Q9.png";
+import img2 from "./images/QX7D.png";
 // import img3 from "./images/3.png";
-import img4 from "./images/QLA-FRONT.webp";
-import img5 from "./images/S12N.png";
-import img6 from "./images/U7.png";
+import img4 from "./images/QLA122.png";
+import img5 from "./images/N18XL.png";
+import img6 from "./images/U1V2.png";
 import img7 from "./images/DJ56.png";
 import img8 from "./images/XP48.png";
+
 
 function BrowseCategory() {
   return (
@@ -27,15 +28,15 @@ function BrowseCategory() {
             <img src={img2} alt={"amplifiers"} />
             <h4>Amplifiers</h4>
           </div>
-
+           
           {/* <div onClick={() => (window.location = "/products/cabinets")}>
-            <img src={img1} alt={"speakers and cabinets"} />
-            <h4>
+           <img src={img1} alt={"speakers and cabinets"} />
+             <h4>
               SPEAKER
-              <br />
+               <br />
               CABINETS
             </h4>
-          </div> */}
+            </div> */}
 
           <div onClick={() => (window.location = "/products/line+array")}>
             <img src={img4} alt={"line array"} />

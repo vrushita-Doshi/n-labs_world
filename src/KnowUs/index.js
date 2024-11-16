@@ -1,7 +1,7 @@
 import { Helmet } from "react-helmet";
 import { useContext, useEffect } from "react";
 import { DataContext } from "../AppLayout";
-import imgAboutUs from "./about-us.jpeg";
+import imgAboutUs from "./KNOW US.png";
 import "./style.scss";
 
 function KnowUs() {
@@ -11,7 +11,7 @@ function KnowUs() {
     setVariant(true);
     setActiveIndex(4);
     setLoading(false);
-  }, []);
+  }, [setVariant, setActiveIndex, setLoading]);
 
   return (
     <div className="know-us-page">
@@ -28,7 +28,7 @@ function KnowUs() {
       </Helmet>
       <div style={{ position: "relative" }}>
         <img alt={"about us"} src={imgAboutUs} className="banner" />
-        <h2 className="makeToCenter">KNOW US</h2>
+             {/** <h1 className="heading"></h1> IF NEED HEADING RIGHT HERE */}
       </div>
 
       <div className="container main-margin">

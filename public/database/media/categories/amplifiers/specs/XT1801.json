@@ -1,11 +1,11 @@
 {
   "data": {
     "title": "XT1801 AMPLIFIER",
-    "folder_location": "/database/media/categories/amplifiers/",
-    "images": ["XT1801.png"],
+    "folder_location": "/database/media/categories/amplifiers/hd/",
+    "images": ["HDXT1801.png"],
     "features_top": [
       { "label": "H", "value": "CLASS" },
-      { "label": "2 YEAR", "value": "WARRANTY" },
+      { "label": "3 YEAR", "value": "WARRANTY" },
       { "label": ">2000", "value": "DAMPING" },
       { "label": "BIS", "value": "CERTIFIED" },
       { "label": "5200/1943", "value": "TOSHIBA TRANSISTORS" },

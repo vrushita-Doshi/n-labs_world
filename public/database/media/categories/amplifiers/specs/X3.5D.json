@@ -1,8 +1,8 @@
 {
   "data": {
     "title": "X3.5D 3500 WATT AMPLIFIER",
-    "folder_location": "/database/media/categories/amplifiers/",
-    "images": ["X3.5D.png"],
+    "folder_location": "/database/media/categories/amplifiers/hd/",
+    "images": ["HDX35D.png"],
     "features_top": [
       { "label": "H+", "value": "CLASS" },
       { "label": "ZERO CLIP", "value": "TECHNOLOGY" },

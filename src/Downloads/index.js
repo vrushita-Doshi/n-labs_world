@@ -10,8 +10,7 @@ function DownloadsPage() {
   const [downloadList, setDownloadList] = useState(null);
 
   useEffect(() => {
-    getDataFromApi();
-  }, []);
+   
 
   const getDataFromApi = async () => {
     let res = await fetch("/database/downloads.json", {
@@ -23,7 +22,8 @@ function DownloadsPage() {
     setVariant(true);
     setActiveIndex(2);
   };
-
+  getDataFromApi();
+}, [setLoading, setVariant, setActiveIndex]);
   if (downloadList == null) return null;
 
   return (
@@ -41,7 +41,7 @@ function DownloadsPage() {
       </Helmet>
       <div style={{ position: "relative" }}>
         <img alt={"downloads"} className="banner" src={imgDownloads} />
-        <h1 className="heading">Downloads</h1>
+      {/** <h1 className="heading"></h1> IF NEED HEADING RIGHT HERE */}
       </div>
 
       <div className="container main-margin2">
@@ -51,7 +51,7 @@ function DownloadsPage() {
             return (
               <div key={"download_link_" + index}>
                 <a target="__blank" href={url}>
-                  <img src={svgDownloads} />
+                  <img src={svgDownloads} alt={"download"} />
                   &nbsp;&nbsp;{title}
                 </a>
               </div>

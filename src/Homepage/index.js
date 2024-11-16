@@ -13,7 +13,7 @@ function Home() {
 
   useEffect(() => {
     setLoading(false);
-  }, []);
+  }, [setLoading]);
 
   return (
     <div>

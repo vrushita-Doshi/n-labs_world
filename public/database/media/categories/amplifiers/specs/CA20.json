@@ -1,8 +1,8 @@
 {
   "data": {
     "title": "CA20 AMPLIFIER",
-    "folder_location": "/database/media/categories/amplifiers/",
-    "images": ["CA20.png"],
+    "folder_location": "/database/media/categories/amplifiers/hd/",
+    "images": ["HDCA20.png"],
     "features_top": [
       { "label": "H", "value": "CLASS" },
       { "label": "ZERO CLIP", "value": "TECHNOLOGY" },

@@ -9,7 +9,7 @@ function ProcessData() {
   useEffect(() => {
     setLoading(false);
     setVariant(true);
-  }, []);
+  }, [setLoading, setVariant]);
 
   const convertData = () => {
     let str = input.current.value;

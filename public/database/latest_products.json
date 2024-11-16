@@ -1,28 +1,28 @@
 {
   "data": [
     {
-      "banner": "/database/media/categories/amplifiers/Q9-2.png",
-      "title": "Q9",
-      "subtitle": "AUDIO LIMITING AMPLIFIER",
-      "link": "/products/amplifiers/q9"
+      "banner": "/database/media/categories/amplifiers/QX7D.png",
+      "title": "QX7D",
+      "subtitle": "7000 WATT LIMITING AMPLIFIER",
+      "link": "/products/amplifiers/QX7D"
     },
     {
-      "banner": "/database/media/categories/speakers and hfs/Z-1860.png",
-      "title": "Z1860",
-      "subtitle": "2500 WATT ",
-      "link": "/products/speakers+and+hfs/z1860"
+      "banner": "/database/media/categories/speakers and hfs/N18XL.png",
+      "title": "N18XL",
+      "subtitle": "1800 WATT SPEAKER",
+      "link": "/products/speakers+and+hfs/N18XL"
     },
     {
-      "banner": "/database/media/categories/line array/QLA-FRONT.webp",
+      "banner": "/database/media/categories/line array/QLA122.png",
       "title": "QLA122",
       "subtitle": "1400 WATT LINE ARRAY",
       "link": "/products/line+array/qla122"
     },
     {
-      "banner": "/database/media/categories/microphones/U7.png",
-      "title": "U7",
+      "banner": "/database/media/categories/microphones/U1V2.png",
+      "title": "U1 v2",
       "subtitle": "UHF MICROPHONE",
-      "link": "/products/processors/u7"
+      "link": "/products/processors/U1 v2"
     }
   ]
 }

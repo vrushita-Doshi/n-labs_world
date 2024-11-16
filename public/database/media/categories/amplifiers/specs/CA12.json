@@ -1,8 +1,8 @@
 {
   "data": {
     "title": "CA12 AMPLIFIER",
-    "folder_location": "/database/media/categories/amplifiers/",
-    "images": ["CA12.png"],
+    "folder_location": "/database/media/categories/amplifiers/hd/",
+    "images": ["HDCA12.png"],
     "features_top": [
       { "label": "AB", "value": "CLASS" },
       { "label": "ZERO CLIP", "value": "TECHNOLOGY" },

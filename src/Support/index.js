@@ -2,7 +2,7 @@ import { Helmet } from "react-helmet";
 import { useContext, useEffect } from "react";
 import { DataContext } from "../AppLayout";
 import iconDownload from "../Downloads/download.svg";
-import imgAboutUs from "./about-us.jpeg";
+import imgAboutUs from "./SUPPORT.png";
 
 import "./style.scss";
 
@@ -25,10 +25,10 @@ function Supports() {
     },
     {
       title: "SOP FOR AFTER SALES & SERVICE IN GUJARAT - ENGLISH",
-      fileName: "SOP GUJARAT.pdf",
+      fileName: "SOP GUJARAT.pdf", 
     },
     {
-      title: "SOP FOR AFTER SALES & SERVICE IN GUJARAT - GUJARATI",
+      title: "SOP FOR AFTER SALES & SERVICE IN GUJARAT - GUJARATI",  
       fileName: "SOP GUJARATI.pdf",
     },
     {
@@ -41,7 +41,7 @@ function Supports() {
     setVariant(true);
     setActiveIndex(3);
     setLoading(false);
-  }, []);
+  }, [setVariant, setActiveIndex, setLoading]);
 
   return (
     <div className="support-page">
@@ -49,7 +49,7 @@ function Supports() {
         <title>Support | N-Labs</title>
         <meta
           name="keywords"
-          content="history, hemona, company, support, address, headquarter, sub, main, branch, office, n labs, mobile, number"
+          content="history, hemona, company, support, address, headquarter, ratan, tata, sub, main, branch, office, n labs, mobile, number"
         />
         <meta
           name="description"
@@ -57,8 +57,9 @@ function Supports() {
         />
       </Helmet>
       <div style={{ position: "relative" }}>
-        <img alt={"support"} src={imgAboutUs} className="banner" />
-        <h3 className="makeToCenter">AFTER SALES SERVICE &amp; SUPPORTS</h3>
+        <img src={imgAboutUs}  alt={"AFTER SALES SERVICE SUPPORTS"} className="banner" />
+             {/** <h1 className="heading"></h1> IF NEED HEADING RIGHT HERE */}
+
       </div>
 
       <div className="container main-margin">
@@ -72,11 +73,19 @@ function Supports() {
             return (
               <>
                 <div class="aDiv">
-                  <img src={iconDownload} />
+                  <img src={iconDownload} alt={"download"} />
                   &nbsp;&nbsp;
-                  <a target="_blank" href={SOPLinksPrefix + fileName}>
-                    {title}
-                  </a>
+                  <a 
+  target="_blank" 
+  rel="noreferrer" 
+  href={SOPLinksPrefix + fileName}
+  onClick={(e) => {
+    e.preventDefault();
+    window.open(SOPLinksPrefix + fileName, '_blank', 'noopener,noreferrer');
+  }}
+>
+  {title}
+</a>
                 </div>
               </>
             );
@@ -90,7 +99,7 @@ function Supports() {
 
         <hr />
         <br />
-        <h5 className="fixHeading">Addresses</h5>
+        <h5 className="fixHeading">Address</h5>
 
         <div className="fixWithGrid col2">
           <div>
@@ -105,9 +114,9 @@ function Supports() {
               Mahuva (364290)
               <br />
               <br />
-              Mr. Vivek R.
+              Mr. BHAVIK BHATT
               <br />
-              Mo. 9687324462 <br />
+              Mo. 9638701801 <br />
               Delivery Time: 11 a.m. to 5 p.m.
               <br />
             </p>
@@ -117,6 +126,7 @@ function Supports() {
               src={
                 "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d34371.52431332404!2d71.74392560345585!3d21.130999361512295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be225158eb4e409%3A0x74a0793f5769b005!2sN-Labs%20INDIA%20LTD!5e0!3m2!1sen!2sin!4v1681645415762!5m2!1sen!2sin"
               }
+              title="HEMONA ELECTROACOUSTICS PVT LTD"
               style={{ border: 0 }}
               width={"100%"}
               height={250}
@@ -155,6 +165,7 @@ function Supports() {
               src={
                 "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d17320.183179714335!2d72.61598051183488!3d22.961767468105553!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e8937bbb7f401%3A0x986fdd37f21e4722!2sN-Labs%20INDIA%20SERVICE%20CENTER!5e0!3m2!1sen!2sin!4v1681645475736!5m2!1sen!2sin"
               }
+               title="HEMONA PVT LTD"
               style={{ border: 0 }}
               width={"100%"}
               height={250}
@@ -164,6 +175,115 @@ function Supports() {
             />
           </div>
         </div>
+        <hr />
+        <br />
+        <h5 className="fixHeading">Service Center</h5>
+
+        <div className="fixWithGrid col2">
+          <div>
+            <p>
+              <b>N-Labs Service Center chhattisgarh</b>
+              <br />
+              NEARBY SUMEET BAZAR MAIN ROAD,<br />
+              BIRGAON, RAIPUR CG
+              <br />
+              <br />
+              Mr. Dushyant
+              <br />
+              Mo. 9806685083 <br />
+              Additional charges: Rs.590 claim fee to be paid to the service center directly per Amplifier
+              <br />
+            </p>
+          </div>
+          <div>
+                <iframe 
+                src={
+                  "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14867.041152148691!2d81.62274968016357!3d21.32048624724998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a28e73a772f98cd%3A0x7ca59789f514cc3e!2sDJ%20Dushyant%20ALL%20TYPE%20SOUND!5e0!3m2!1sen!2sin!4v1725274873707!5m2!1sen!2sin"
+                }
+                 title="N-Labs Service Center chhattisgarh"
+              style={{ border: 0 }}
+              width={"100%"}
+              height={250}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+          </div>
+        </div>
+        <br />
+
+        <div className="fixWithGrid col2">
+          <div>
+            <p>
+              <b>N-Labs Service Center Madhya Pradesh</b>
+              <br />
+              ANNU REPAIRING CENTRE
+              <br />
+              27,Bansal Chemer 2nd Floor <br />
+              MAHARANI ROAD, INDORE 
+              <br />
+              Madhya Pradesh (452001)
+
+              <br />
+              <br />
+              Mo. 7314989950 <br />
+              Additional charges: Rs.590 claim fee to be paid to the service center directly per Amplifier
+              <br />
+            </p>
+          </div>
+          <div>
+                <iframe 
+                src={
+                 "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3680.293164548593!2d75.86296257704367!3d22.717342379388928!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fd11e6797129%3A0xd72cfd0b85c21bdb!2sMaharani%20Rd%2C%20Indore%2C%20Madhya%20Pradesh%20452007!5e0!3m2!1sen!2sin!4v1725276342654!5m2!1sen!2sin" 
+                }
+                 title="N-Labs Service Center Madhya Pradesh"
+              style={{ border: 0 }}
+              width={"100%"}
+              height={250}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+          </div>
+        </div>
+        <br />       
+
+        <div className="fixWithGrid col2">
+          <div>
+            <p>
+              <b>N-Labs Service Center Hyderabad</b>
+              <br />
+              SONIC PRO AUDIO AND LIGHTING <br />
+            4-2-308 & 309, Sultan Bazar Rd,  <br />
+            opp. Balaji Tiffins,  Rajamohallah, <br />
+            Sultan Bazar, 
+             Koti, Hyderabad,   <br />
+             Telangana (500095)
+              <br />
+              nlabscare@gmail.com
+              <br/>
+  
+              <br />
+              Mo. 9701789789 <br />
+              Additional charges: Rs.590 claim fee to be paid to the service center directly per Amplifier
+              <br />
+            </p>
+          </div>
+          <div>
+               <iframe 
+                src={
+                "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.4830821310607!2d78.48347587668503!3d17.388589383498818!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb9988da005ff9%3A0xa7a9f3b54c39b65a!2sSONIC%20PRO%20AUDIO%20AND%20LIGHTING!5e0!3m2!1sen!2sin!4v1726137339827!5m2!1sen!2sin"   }
+                 title="N-Labs Service Center Madhya Pradesh"
+              style={{ border: 0 }}
+              width={"100%"}
+              height={250}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+          </div>
+        </div>
+        <br />  
       </div>
     </div>
   );

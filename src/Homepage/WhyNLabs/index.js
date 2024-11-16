@@ -1,6 +1,6 @@
 import "./style.scss";
 import svg1 from "./svgs/5.svg";
-import svg2 from "./svgs/2.png";
+import svg2 from "./svgs/2.svg";
 import svg3 from "./svgs/7.svg";
 import svg4 from "./svgs/6.svg";
 

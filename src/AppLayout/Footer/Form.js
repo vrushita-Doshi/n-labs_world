@@ -15,19 +15,19 @@ function FooterForm() {
   const isValid = () => {
     let flag = true;
     let error = [];
-    if (data.name.length == 0) {
+    if (data.name.length === 0) {
       error.push("Please enter name");
       flag = false;
     }
-    if (data.phone.length == 0) {
+    if (data.phone.length === 0) {
       error.push("Please enter phone");
       flag = false;
     }
-    if (data.email.length == 0) {
+    if (data.email.length === 0) {
       error.push("Please enter email");
       flag = false;
     }
-    if (data.message.length == 0) {
+    if (data.message.length === 0) {
       error.push("Please enter message");
       flag = false;
     }

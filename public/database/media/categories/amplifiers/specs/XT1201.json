@@ -1,11 +1,11 @@
 {
   "data": {
     "title": "XT1201 AMPLIFIER",
-    "folder_location": "/database/media/categories/amplifiers/",
-    "images": ["XT1201.png"],
+    "folder_location": "/database/media/categories/amplifiers/hd/",
+    "images": ["HDXT1201.png"],
     "features_top": [
       { "label": "H", "value": "CLASS" },
-      { "label": "2 YEAR", "value": "WARRANTY" },
+      { "label": "3 YEAR", "value": "WARRANTY" },
       { "label": ">1500", "value": "DAMPING" },
       { "label": "5200/1943", "value": "TOSHIBA TRANSISTORS" },
       { "label": "4", "value": "FANS" },

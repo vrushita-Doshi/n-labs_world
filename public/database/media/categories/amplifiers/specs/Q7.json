@@ -1,8 +1,8 @@
 {
   "data": {
     "title": "Q7",
-    "folder_location": "/database/media/categories/amplifiers/",
-    "images": ["Q7.png"],
+    "folder_location": "/database/media/categories/amplifiers/hd/",
+    "images": ["HDQ7.png"],
     "features_top": [
       { "label": "D+", "value": "CLASS" },
       { "label": "2.4\" X 1.8\"", "value": "DISPLAY" },

@@ -1,0 +1,123 @@
+{
+    "data": {
+      "title": "U1 v2 MICROPHONE",
+      "folder_location": "/database/media/categories/microphones/",
+      "images": ["U1V2.png"],
+      "features_top": [
+        {
+          "label": "50 mV",
+          "value": "RF POWER"
+        },
+        {
+          "label": "UHF",
+          "value": "TECHNOLOGY"
+        },
+        {
+          "label": "Ai",
+          "value": "CHIP"
+        },
+        {
+          "label": "3 YEAR",
+          "value": "WARRANTY"
+        },
+        {
+          "label": "FREE",
+          "value": "FLIGHT CASE"
+        },
+        {
+          "label": "1000 ft",
+          "value": "WORKING DISTANCE"
+        },
+        {
+          "label": "DUAL  ",
+          "value": "CHANNEL"
+        }
+      ],
+      "features_bottom": [
+        {
+          "label": "Nbuzz Digital Enc Ai Enabled Audio Chip for Vocals enhancement",
+          "value": ""
+        },
+        {
+          "label": "Unique license band for interference free sound",
+          "value": ""
+        },
+        {
+          "label": "Advanced digital pilot technology",
+          "value": ""
+        },
+        {
+          "label": "Single clip Circuit with 200 useable frequency options in real time",
+          "value": ""
+        },
+        {
+          "label": "Working distance of more than 1000 ft in ideal conditions",
+          "value": ""
+        },
+        {
+          "label": "Adopting the highly advanced PLL synthesized technique ",
+          "value": ""
+        },
+        {
+          "label": "Automatic RF power adjustmentto enhance the signal according to venue",
+          "value": ""
+        },
+        {
+          "label": "Fully automatic frequency Scan function with User Friendly Interface",
+          "value": ""
+        },
+        {
+          "label": " Real time Daylight display of frequency, battery & Signal display ",
+          "value": ""
+        },
+        {
+          "label": "50mV RF power with Battery Backup of 10 Hours* ",
+          "value": ""
+        },
+        {
+          "label": "High Quality Capsule for Zero Feedback with Balanced Individual Output and Mix output as well",
+          "value": ""
+        },
+        {
+          "label": "3 YEARS LIMITED WARRANTY",
+          "value": ""
+        }
+      ],
+      "#specifications": [],
+      "applications": [
+        {
+          "label": "LIVE SOUND",
+          "value": "200 FREQ. TO CHOOSE FROM"
+        },
+        {
+          "label": "PORTABLE AUDIO",
+          "value": "EASY TO USE AND CONFIGURE"
+        },
+        {
+          "label": "INSTALLATIONS",
+          "value": "IDEAL FOR MULTIPLE USAGES"
+        }
+      ],
+      "ideal_for": [
+        {
+          "label": "HOUSE OF WORSHIP",
+          "value": "CAPTURES MINUTE VOICES OF EACH AND EVERY INSTRUMENTS"
+        },
+        {
+          "label": "INSTALLATIONS",
+          "value": "FAIL SAFE OPERATIONS DURNING LARGE GATHERINGS"
+        },
+        {
+          "label": "PORTABLE APPLICATIONS",
+          "value": "EASY TO USE AND CONFIGURE"
+        }
+      ],
+      "power_title": "VARIANTS",
+      "peak_power": [
+        {
+          "label": "DUAL HAND"
+        }
+      ]
+    }
+  }
+  

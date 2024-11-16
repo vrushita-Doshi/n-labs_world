@@ -22,7 +22,7 @@ function LatestProduct() {
         <h2>LATEST PRODUCTS</h2>
 
         {productList.map(({ title, banner, subtitle, link }, index) => {
-          let flag = (index + 1) % 2 == 0;
+          let flag = (index + 1) % 2 === 0;
 
           return (
             <div key={"latest_product_" + index}>
@@ -32,7 +32,7 @@ function LatestProduct() {
                   <img alt={title} src={banner} />
                 </div>
                 <div className={flag ? "order-1 t-center" : "t-center"}>
-                  <h1>{title}</h1>
+                  <h1>{title} </h1>
                   <div className="vspacer3" />
                   <h4 className="text-normal">{subtitle}</h4>
                   <div className="vspacer4" />

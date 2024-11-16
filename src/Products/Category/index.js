@@ -19,8 +19,7 @@ function CategoryPage() {
   const [selectedFilter, setSelectedFilter] = useState("All");
 
   useEffect(() => {
-    getDataFromApi();
-  }, []);
+   
 
   const getDataFromApi = async () => {
     setActiveIndex(1);
@@ -33,7 +32,7 @@ function CategoryPage() {
     Categories.forEach((item) => {
       let label = String(item["category_name"]).toLowerCase();
       let condition = String(category).replaceAll("+", " ");
-      if (condition == label) {
+      if (condition === label) {
         let keywords = item.data.map(({ title }) => {
           return title;
         });
@@ -49,6 +48,9 @@ function CategoryPage() {
 
     setLoading(false);
   };
+
+  getDataFromApi();
+}, [setLoading, setActiveIndex, setVariant, category]);
 
   return (
     <div className="category_page">
@@ -100,7 +102,7 @@ function CategoryPage() {
                 }
               })
               .map(({ banner, title, sub_title }, index) => {
-                let flag = index % 2 == 0;
+                let flag = index % 2 === 0;
                 let imgUrl = mediaFolder + banner;
                 let updated_title = String(title)
                   .replaceAll(" ", "+")
@@ -117,7 +119,7 @@ function CategoryPage() {
                       <img alt={title} src={imgUrl} />
                     </div>
                     <div className={flag ? "order-1" : ""}>
-                      <h1>{title}</h1>
+                      <h1 >{title}</h1>
                       <h3 className="text-normal">{sub_title}</h3>
                       <div className="vspacer3" />
                       <button>Learn More</button>

@@ -1,11 +1,11 @@
 {
   "data": {
     "title": "XT701 AMPLIFIER",
-    "folder_location": "/database/media/categories/amplifiers/",
-    "images": ["XT701.png"],
+    "folder_location": "/database/media/categories/amplifiers/hd/",
+    "images": ["HDXT701.png"],
     "features_top": [
       { "label": "H", "value": "CLASS" },
-      { "label": "2 YEAR", "value": "WARRANTY" },
+      { "label": "3 YEAR", "value": "WARRANTY" },
       { "label": ">1000", "value": "DAMPING" },
       { "label": "5200/1943", "value": "TOSHIBA TRANSISTORS" },
       { "label": "4", "value": "FANS" },

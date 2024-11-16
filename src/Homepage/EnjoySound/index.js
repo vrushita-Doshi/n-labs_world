@@ -1,5 +1,5 @@
 import "./style.scss";
-import imgProduct from "./a-series.webp";
+import imgProduct from "./qa-series.png";
 import svgRightArrow from "./right-arrow.svg";
 
 export default function EnjoySound() {
@@ -32,7 +32,7 @@ export default function EnjoySound() {
               target="_blank"
               href="/database/media/pdf/Print Catlouge 2023.pdf"
             >
-              DOWNLOAD CATALOGUE <img src={svgRightArrow} />
+              DOWNLOAD CATALOGUE <img src={svgRightArrow} alt={"right arrow"} />
             </a>
           </div>
 

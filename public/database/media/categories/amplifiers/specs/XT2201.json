@@ -1,12 +1,12 @@
 {
   "data": {
     "title": "XT2201 AMPLIFIER",
-    "folder_location": "/database/media/categories/amplifiers/",
-    "images": ["XT2201.png"],
+    "folder_location": "/database/media/categories/amplifiers/hd/",
+    "images": ["HDXT2201.png"],
     "features_top": [
       { "label": "H", "value": "CLASS" },
       { "label": "SUBDRIVE", "value": "TECHNOLOGY" },
-      { "label": "2 YEAR", "value": "WARRANTY" },
+      { "label": "3 YEAR", "value": "WARRANTY" },
       { "label": "21195 - 96", "value": "TRANSISTORS" },
       { "label": ">2000", "value": "DAMPING" },
       { "label": "21\" SUBS", "value": "IDEAL FOR" },

@@ -51,7 +51,7 @@ function BottomContent() {
               <SvgFacebook />
               {/* <SvgYoutube /> */}
               <SvgInstagram />
-              <img src={SvgCertificate} height={60} />
+              <img src={SvgCertificate} height={60} alt={"certificate"} />
             </h4>
           </div>
         </div>
@@ -101,7 +101,7 @@ function LeftSideContent() {
                 <div className="vspacer4" />
               </div>
               <a href="/products">
-                BROWSE CATEGORY <img src={SvgRightArrow} />
+                BROWSE CATEGORY <img src={SvgRightArrow} alt={"right arrow"} />
               </a>
             </div>
           </div>

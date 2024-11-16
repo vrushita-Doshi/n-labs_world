@@ -21,10 +21,7 @@ const Specifications = () => {
   });
 
   useEffect(() => {
-    getDataFromApi();
-  }, []);
-
-  const getDataFromApi = async () => {
+      const getDataFromApi = async () => {
     setVariant(true);
     setActiveIndex(1);
     let url = `/database/media/categories/${category.replaceAll(
@@ -38,6 +35,9 @@ const Specifications = () => {
     setFolderLocation(productData["folder_location"]);
     setLoading(false);
   };
+
+  getDataFromApi();
+  }, [category, modalNo, setVariant, setActiveIndex, setLoading]);
 
   let {
     images,
@@ -96,7 +96,7 @@ const Specifications = () => {
           content={
             modalNo.toUpperCase() +
             ", " +
-            "n-labs, ohm, warranty, class, specifications, peak, rms, continues, power, features, ideal for, applications, 8,4,2"
+            "n-labs, ohm, warranty, class, specifications, peak, rms, continues, ratan, tata, power, features, ideal for, applications, 8,4,2"
           }
         />
         <meta
@@ -117,7 +117,7 @@ const Specifications = () => {
           <div className="slider" style={{ width: sliderWidth }}>
             {images && (
               <div>
-                <a href={folderLocation + images[0]} target="_blank">
+                <a href={folderLocation + images[0]} target="_blank" rel="noreferrer">
                   <img
                     alt={"n-labs " + productData["title"]}
                     src={folderLocation + images[0]}

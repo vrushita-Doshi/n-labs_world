@@ -1,11 +1,11 @@
 {
   "data": {
-    "title": "U1 2CH MICROPHONE",
+    "title": "U1 v2 MICROPHONE",
     "folder_location": "/database/media/categories/microphones/",
     "images": ["U1_2 ch.png"],
     "features_top": [
       {
-        "label": "30 MV",
+        "label": "50 MV",
         "value": "RF POWER"
       },
       {
@@ -13,19 +13,19 @@
         "value": "TECHNOLOGY"
       },
       {
-        "label": "SMT",
-        "value": "CIRCUIT"
+        "label": "AI",
+        "value": "CHIP"
       },
       {
         "label": "3 YEAR",
         "value": "WARRANTY"
       },
       {
-        "label": "ETA",
-        "value": "APPROVED"
+        "label": "FREE",
+        "value": "FLIGHT CASE"
       },
       {
-        "label": "200M ",
+        "label": "1000 ft",
         "value": "WORKING DISTANCE"
       },
       {
@@ -34,6 +34,10 @@
       }
     ],
     "features_bottom": [
+      {
+        "label": "Nbuzz Digital Enc Ai Enabled Audio Chip for Vocals enhancement",
+        "value": ""
+      },
       {
         "label": "Unique license band for interference free sound",
         "value": ""
@@ -47,7 +51,7 @@
         "value": ""
       },
       {
-        "label": "Working distance of more than 200m in ideal conditions",
+        "label": "Working distance of more than 1000 ft in ideal conditions",
         "value": ""
       },
       {
@@ -55,7 +59,7 @@
         "value": ""
       },
       {
-        "label": "Adjustable RF power in H/L mode to enhance the signal according to venue",
+        "label": "Automatic RF power adjustmentto enhance the signal according to venue",
         "value": ""
       },
       {
@@ -63,11 +67,11 @@
         "value": ""
       },
       {
-        "label": " Real time display of frequency, battery & Signal display ",
+        "label": " Real time Daylight display of frequency, battery & Signal display ",
         "value": ""
       },
       {
-        "label": "30mV RF power with Battery Backup of 10 Hours* ",
+        "label": "50mV RF power with Battery Backup of 10 Hours* ",
         "value": ""
       },
       {
@@ -112,12 +116,6 @@
     "peak_power": [
       {
         "label": "DUAL HAND"
-      },
-      {
-        "label": "HAND + LAPEL"
-      },
-      {
-        "label": "HAND + HEADSET"
       }
     ]
   }

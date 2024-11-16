@@ -1,8 +1,8 @@
 {
   "data": {
-    "title": "X8D 8000 WATT AMPLIFIER",
-    "folder_location": "/database/media/categories/amplifiers/",
-    "images": ["X8D.png"],
+    "title": "X8D",
+    "folder_location": "/database/media/categories/amplifiers/hd/",
+    "images": ["HDQX8.png"],
     "features_top": [
       {
         "label": "H+",
@@ -13,8 +13,8 @@
         "value": "TECHNOLOGY"
       },
       {
-        "label": "SMT",
-        "value": "CIRCUIT"
+        "label": "PRELOADED",
+        "value": "LIMITER"
       },
       {
         "label": "3 YEAR",
@@ -103,14 +103,6 @@
       {
         "label": "CLASS",
         "value": "H+"
-      },
-      {
-        "label": "8 Ω BRIDGE *",
-        "value": "1 X 8000 W"
-      },
-      {
-        "label": "4 Ω BRIDGE *",
-        "value": "1 X 5000 W"
       },
       {
         "label": "FREQUENCY RESPONSE",

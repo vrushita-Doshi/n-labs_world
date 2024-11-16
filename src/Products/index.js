@@ -5,11 +5,11 @@ import { DataContext } from "../AppLayout";
 import "./style.scss";
 
 // import imgCabinets from "../Homepage/BrowseCategory/images/1.png";
-import imgAmp from "../Homepage/BrowseCategory/images/Q9.png";
+import imgAmp from "../Homepage/BrowseCategory/images/QA9000.png";
 // import imgSubWoofers from "../Homepage/BrowseCategory/images/3.png";
-import imgArray from "../Homepage/BrowseCategory/images/QLA-FRONT.webp";
-import imgSpeakers from "../Homepage/BrowseCategory/images/S12N-RESIZE.png";
-import imgMics from "../Homepage/BrowseCategory/images/U7.png";
+import imgArray from "../Homepage/BrowseCategory/images/QLA122.png";
+import imgSpeakers from "../Homepage/BrowseCategory/images/N18XL.png";
+import imgMics from "../Homepage/BrowseCategory/images/U1V2.png";
 import imgMixer from "../Homepage/BrowseCategory/images/DJ56.png";
 import imgProcessors from "../Homepage/BrowseCategory/images/XP48 - RESIZE.png";
 
@@ -46,7 +46,7 @@ function Product() {
     setActiveIndex(1);
     setLoading(false);
     setVariant(true);
-  }, []);
+  }, [setActiveIndex, setLoading, setVariant]);
 
   return (
     <>

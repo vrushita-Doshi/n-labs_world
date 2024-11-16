@@ -3,62 +3,61 @@
     {
       "id": 1,
       "text": "An audio power amplifier is just what you want when you want to enjoy your music. After all, what is the fun of listening to music if half the neighborhood doesn’t get to enjoy it too? Here you get to see the onboard digital signaling process (DSP) features of the amplifiers which measure, filter, or compress continuous real-world analog signals. You get to enjoy sound which is truer to the original than most systems offer. Real time changes are made possible by the XOVER. The FIR filters on board per channel give you a stronger control over output accuracy. Their power consumption is very low as low input power has a higher conversion of input to output of voltage.",
-      "banner": "banner.jpg",
+      "banner": "banner3.jpg",
       "media_folder": "/database/media/categories/amplifiers/",
       "category_name": "amplifiers",
       "filter": [
-        "Cine Series",
-        "CA Series",
+        "Q-X Series",
         "XT Series",
         "A Series",
+        "Q series",
+        "CA Series",
         "X Series",
-        "Q series"
+        "Cine Series"
       ],
       "data": [
         {
-          "title": "A9000",
-          "sub_title": "9000 watt amplifier",
-          "banner": "A9000.png",
-          "filter": "A Series"
+          "title": "QX2D",
+          "sub_title": "2000 watt Limiting amplifier",
+          "banner": "QX2D.png",
+          "filter": "Q-X Series"
         },
         {
-          "title": "A7000",
-          "sub_title": "7000 watt amplifier",
-          "banner": "A7000.png",
-          "filter": "A Series"
+          "title": "QX3D",
+          "sub_title": "3000 watt Limiting amplifier",
+          "banner": "QX3D.png",
+          "filter": "Q-X Series"
         },
         {
-          "title": "A5000",
-          "sub_title": "5000 watt amplifier",
-          "banner": "A5000.png",
-          "filter": "A Series"
-        },
-
-        {
-          "title": "CA30",
-          "sub_title": "7000 watt amplifier",
-          "banner": "CA30.png",
-          "filter": "CA Series"
+          "title": "QX5D",
+          "sub_title": "5000 watt Limiting amplifier",
+          "banner": "QX5D.png",
+          "filter": "Q-X Series"
         },
         {
-          "title": "CA12",
-          "sub_title": "2000 watt amplifier",
-          "banner": "CA12.png",
-          "filter": "CA Series"
+          "title": "QX7D",
+          "sub_title": "7000 watt Limiting amplifier",
+          "banner": "QX7D.png",
+          "filter": "Q-X Series"
         },
         {
-          "title": "CA20",
-          "sub_title": "6500 watt amplifier",
-          "banner": "CA20.png",
-          "filter": "CA Series"
+          "title": "QX5",
+          "sub_title": "5000 watt Limiting amplifier",
+          "banner": "QX5.png",
+          "filter": "Q-X Series"
         },
         {
-          "title": "CA18",
-          "sub_title": "5000 watt amplifier",
-          "banner": "CA18.png",
-          "filter": "CA Series"
+          "title": "QX7",
+          "sub_title": "7000 watt Limiting amplifier",
+          "banner": "QX7.png",
+          "filter": "Q-X Series"
         },
-
+        {
+          "title": "QX8",
+          "sub_title": "8000 watt Limiting amplifier",
+          "banner": "QX8.png",
+          "filter": "Q-X Series"
+        },
         {
           "title": "XT2201",
           "sub_title": "8000 watt amplifier",
@@ -89,6 +88,79 @@
           "banner": "XT701.png",
           "filter": "XT Series"
         },
+      
+        {
+          "title": "QA9000",
+          "sub_title": "9000 watt  Limiting amplifier",
+          "banner": "QA9000.png",
+          "filter": "A Series"
+        },
+        {
+          "title": "QA7000",
+          "sub_title": "7000 watt  Limiting amplifier",
+          "banner": "QA7000.png",
+          "filter": "A Series"
+        },
+        {
+          "title": "QA5000",
+          "sub_title": "5000 watt  Limiting amplifier",
+          "banner": "QA5000.png",
+          "filter": "A Series"
+        },
+        {
+          "title": "A7000",
+          "sub_title": "7000 watt amplifier",
+          "banner": "A7000.png",
+          "filter": "A Series"
+        },
+        {
+          "title": "A5000",
+          "sub_title": "5000 watt amplifier",
+          "banner": "A5000.png",
+          "filter": "A Series"
+        },
+        {
+          "title": "Q5",
+          "sub_title": "2950 WATT AUDIO LIMITING AMPLIFIER",
+          "banner": "Q5.png",
+          "filter": "Q series"
+        },
+        {
+          "title": "Q7",
+          "sub_title": "2950 WATT AUDIO LIMITING AMPLIFIER",
+          "banner": "Q7.png",
+          "filter": "Q series"
+        },
+        {
+          "title": "Q9",
+          "sub_title": "4950 WATT AUDIO LIMITING AMPLIFIER",
+          "banner": "Q9.png",
+          "filter": "Q series"
+        },
+        {
+          "title": "CA30",
+          "sub_title": "7000 watt amplifier",
+          "banner": "CA30.png",
+          "filter": "CA Series"
+        },
+        {
+          "title": "CA12",
+          "sub_title": "2000 watt amplifier",
+          "banner": "CA12.png",
+          "filter": "CA Series"
+        },
+        {
+          "title": "CA20",
+          "sub_title": "6500 watt amplifier",
+          "banner": "CA20.png",
+          "filter": "CA Series"
+        },
+        {
+          "title": "CA18",
+          "sub_title": "5000 watt amplifier",
+          "banner": "CA18.png",
+          "filter": "CA Series"
+        },
         {
           "title": "X3.5D",
           "sub_title": "3500 watt amplifier",
@@ -114,29 +186,25 @@
           "filter": "X Series"
         },
         {
-          "title": "X5.5D",
-          "sub_title": "5500 watt digital amplifier",
-          "banner": "X5.5D.png",
-          "filter": "X Series"
-        },
-        {
           "title": "X7",
           "sub_title": "7000 watt amplifier",
           "banner": "X7.png",
           "filter": "X Series"
         },
         {
-          "title": "X8D",
-          "sub_title": "8000 watt digital amplifier",
-          "banner": "X8D.png",
+          "title": "X5.5D",
+          "sub_title": "5500 watt digital amplifier",
+          "banner": "X5.5D.png",
           "filter": "X Series"
         },
+     
         {
           "title": "X9",
           "sub_title": "SUBWOOFER amplifier",
           "banner": "X9.png",
           "filter": "X Series"
         },
+      
         {
           "title": "CINE 2",
           "sub_title": "Cinema amplifier",
@@ -154,25 +222,8 @@
           "sub_title": "Cinema amplifier",
           "banner": "CINE8.png",
           "filter": "Cine Series"
-        },
-        {
-          "title": "Q5",
-          "sub_title": "2950 WATT AUDIO LIMITING AMPLIFIER",
-          "banner": "Q5.png",
-          "filter": "Q series"
-        },
-        {
-          "title": "Q7",
-          "sub_title": "2950 WATT AUDIO LIMITING AMPLIFIER",
-          "banner": "Q7.png",
-          "filter": "Q series"
-        },
-        {
-          "title": "Q9",
-          "sub_title": "4950 WATT AUDIO LIMITING AMPLIFIER",
-          "banner": "Q9.png",
-          "filter": "Q series"
         }
+       
       ]
     },
     {
@@ -197,7 +248,7 @@
     {
       "id": 4,
       "text": "We offer you every kind of speaker — subwoofer, center channel speaker, computer speaker, studio monitor, bookshelf speaker, loudspeaker, even floor standing speaker. You need superb quality speakers to be heard clearly from a distance, especially when your target audience is spread over a large area. This is what sets our speakers apart as they are designed to give wide-ranging quality. Their clear sound can cause confusion in the minds of listeners, who might imagine that the speaker, singer, or DJ is near at hand. The premium quality of our professional audio speakers owes to the dual magnet technology. This leads to high specialty sound quality. They are specially designed for Indian conditions as they can handle thrice as much heat as those made by our competitors. Ours is the only company in India to have 100% weather proof, and IP68 rating in speakers.",
-      "banner": "banner.jpg",
+      "banner": "banner3.jpg",
       "media_folder": "/database/media/categories/line array/",
       "category_name": "Line Array",
       "data": [
@@ -209,7 +260,7 @@
         {
           "title": "QLA122",
           "sub_title": "1400 Watt Line Array",
-          "banner": "QLA-FRONT.webp"
+          "banner": "QLA122.png"
         },
         {
           "title": "QLX315",
@@ -226,7 +277,7 @@
     {
       "id": 5,
       "text": "We offer you every kind of speaker — subwoofer, center channel speaker, computer speaker, studio monitor, bookshelf speaker, loudspeaker, even floor standing speaker. You need superb quality speakers to be heard clearly from a distance, especially when your target audience is spread over a large area. This is what sets our speakers apart as they are designed to give wide-ranging quality. Their clear sound can cause confusion in the minds of listeners, who might imagine that the speaker, singer, or DJ is near at hand. The premium quality of our professional audio speakers owes to the dual magnet technology. This leads to high specialty sound quality. They are specially designed for Indian conditions as they can handle thrice as much heat as those made by our competitors. Ours is the only company in India to have 100% weather proof, and IP68 rating in speakers.",
-      "banner": "banner.jpg",
+      "banner": "banner3.jpg",
       "media_folder": "/database/media/categories/speakers and hfs/",
       "category_name": "Speakers AND HFS",
       "filter": ["Neo", "Ferrite", "Z-SERIES", "E-SERIES", "HFs"],
@@ -241,6 +292,12 @@
           "title": "S12",
           "sub_title": "500 WATT SPEAKER",
           "banner": "S12.png",
+          "filter": "Ferrite"
+        },
+        {
+          "title": "S15",
+          "sub_title": "600 WATT SPEAKER",
+          "banner": "S15.png",
           "filter": "Ferrite"
         },
         {
@@ -277,7 +334,7 @@
           "title": "N18XL",
           "sub_title": "1800 WATT SPEAKER",
           "banner": "N18XL.png",
-          "filter": "E-SERIES"
+          "filter": "Neo"
         },
         {
           "title": "Z1860",
@@ -314,11 +371,12 @@
       "filter": ["Wireless", "Wired"],
       "data": [
         {
-          "title": "U1 2CH",
+          "title": "U1 v2",
           "sub_title": "UHF MICROPHONE",
-          "banner": "U1_2 ch.png",
+          "banner": "U1V2.png",
           "filter": "Wireless"
         },
+         
         {
           "title": "U7",
           "sub_title": "UHF MICROPHONE",
