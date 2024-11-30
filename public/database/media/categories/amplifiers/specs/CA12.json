@@ -7,7 +7,7 @@
       { "label": "AB", "value": "CLASS" },
       { "label": "ZERO CLIP", "value": "TECHNOLOGY" },
       { "label": "SMT", "value": "CIRCUIT" },
-      { "label": ">1000", "value": "DAMPING" },
+      { "label": ">1000", "value": "DAMPING FACTOR" },
       { "label": "BIS", "value": "CERTIFIED" },
       { "label": "4", "value": "FANS" },
       { "label": "150HZ", "value": "SUB XOVER" }

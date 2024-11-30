@@ -12,8 +12,7 @@
         "A Series",
         "Q series",
         "CA Series",
-        "X Series",
-        "Cine Series"
+        "X Series"
       ],
       "data": [
         {
@@ -35,9 +34,27 @@
           "filter": "Q-X Series"
         },
         {
+          "title": "QX55D",
+          "sub_title": "5500 watt digital amplifier",
+          "banner": "QX55D.png",
+          "filter": "Q-X Series"
+        },
+        {
           "title": "QX7D",
           "sub_title": "7000 watt Limiting amplifier",
           "banner": "QX7D.png",
+          "filter": "Q-X Series"
+        },
+        {
+          "title": "QX2",
+          "sub_title": "2000 watt Limiting amplifier",
+          "banner": "QX2.png",
+          "filter": "Q-X Series"
+        },
+        {
+          "title": "QX3",
+          "sub_title": "3000 watt Limiting amplifier",
+          "banner": "QX3.png",
           "filter": "Q-X Series"
         },
         {
@@ -88,7 +105,7 @@
           "banner": "XT701.png",
           "filter": "XT Series"
         },
-      
+
         {
           "title": "QA9000",
           "sub_title": "9000 watt  Limiting amplifier",
@@ -144,12 +161,6 @@
           "filter": "CA Series"
         },
         {
-          "title": "CA12",
-          "sub_title": "2000 watt amplifier",
-          "banner": "CA12.png",
-          "filter": "CA Series"
-        },
-        {
           "title": "CA20",
           "sub_title": "6500 watt amplifier",
           "banner": "CA20.png",
@@ -168,62 +179,11 @@
           "filter": "X Series"
         },
         {
-          "title": "X2",
-          "sub_title": "2000 watt amplifier",
-          "banner": "X2.png",
-          "filter": "X Series"
-        },
-        {
-          "title": "X3",
-          "sub_title": "3000 watt amplifier",
-          "banner": "X3.png",
-          "filter": "X Series"
-        },
-        {
-          "title": "X5",
-          "sub_title": "5000 watt amplifier",
-          "banner": "X5.png",
-          "filter": "X Series"
-        },
-        {
-          "title": "X7",
-          "sub_title": "7000 watt amplifier",
-          "banner": "X7.png",
-          "filter": "X Series"
-        },
-        {
-          "title": "X5.5D",
-          "sub_title": "5500 watt digital amplifier",
-          "banner": "X5.5D.png",
-          "filter": "X Series"
-        },
-     
-        {
           "title": "X9",
           "sub_title": "SUBWOOFER amplifier",
           "banner": "X9.png",
           "filter": "X Series"
-        },
-      
-        {
-          "title": "CINE 2",
-          "sub_title": "Cinema amplifier",
-          "banner": "CINE2.png",
-          "filter": "Cine Series"
-        },
-        {
-          "title": "CINE 4",
-          "sub_title": "Cinema amplifier",
-          "banner": "CINE4.png",
-          "filter": "Cine Series"
-        },
-        {
-          "title": "CINE 8",
-          "sub_title": "Cinema amplifier",
-          "banner": "CINE8.png",
-          "filter": "Cine Series"
         }
-       
       ]
     },
     {
@@ -337,6 +297,12 @@
           "filter": "Neo"
         },
         {
+          "title": "Z1850",
+          "sub_title": "2250 WATT SPEAKER",
+          "banner": "Z1850.png",
+          "filter": "Z-SERIES"
+        },
+        {
           "title": "Z1860",
           "sub_title": "2500 WATT SPEAKER",
           "banner": "Z-1860.png",
@@ -376,7 +342,7 @@
           "banner": "U1V2.png",
           "filter": "Wireless"
         },
-         
+
         {
           "title": "U7",
           "sub_title": "UHF MICROPHONE",

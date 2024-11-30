@@ -6,7 +6,7 @@
     "features_top": [
       { "label": "H", "value": "CLASS" },
       { "label": "3 YEAR", "value": "WARRANTY" },
-      { "label": ">1000", "value": "DAMPING" },
+      { "label": ">1000", "value": "DAMPING FACTOR" },
       { "label": "5200/1943", "value": "TOSHIBA TRANSISTORS" },
       { "label": "4", "value": "FANS" },
       { "label": "2 OHMS", "value": "STABLE" },
@@ -63,7 +63,7 @@
       },
       { "label": "3 U design with 19” rack mounting" },
       {
-        "label": "* 1 + 1 year extended warranty for purchase after 14 jan 2024 till 31st dec 2024"
+        "label": "3 year warranty"
       }
     ],
     "specifications": [
@@ -118,9 +118,6 @@
         "value": "EASY TO CONFIGURE IN ALL YOUR EXISTING CONFIGURATIONS"
       }
     ],
-    "peak_power": [
-      { "label": "4 OHMS", "value": "2 X 1600 W" },
-      { "label": "2 OHMS ", "value": "2 X 2000 W" }
-    ]
+    "#peak_power": []
   }
 }

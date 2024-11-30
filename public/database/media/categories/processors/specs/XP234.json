@@ -16,7 +16,6 @@
       { "label": "x10 SWITCH XOVER", "value": "XOVER" },
       { "label": "PHASE SWITCH", "value": "SWITCH" },
       { "label": "MONO STEREO LED", "value": "LED" },
-      { "label": "OTHER FEATURES", "value": "" },
       { "label": "SEPARATE GAIN", "value": "" },
       { "label": "MUTE SWITCHES", "value": "" },
       { "label": "20HZ TO 20 KHZ RANGE", "value": "" }

@@ -1,228 +1,231 @@
 {
-    "data": {
-      "title": "QX2D",
-      "folder_location": "/database/media/categories/amplifiers/hd/",
-      "images": ["HDQX2D.png"],
-      "features_top": [
-        {
-          "label": "AB",
-          "value": "CLASS"
-        },
-        {
-            "label": "NEXT-GEN",
-            "value": "TECHNOLOGY"
-        },  
-        {
-          "label": "SMT",
-          "value": "CIRCUIT"
-        },
-        {
-          "label": "3 YEAR",
-          "value": "WARRANTY"
-        },
-        {
-          "label": "BIS",
-          "value": "CERTIFIED"
-        },
-        {
-          "label": "DIGITAL",
-          "value": "DISPLAY"
-        },
-        {
-            "label": "PRELOADED",
-            "value": "LIMITER"
-        }
-      ],
-      "features_bottom": [
-        {
-          "label": "Short circuit, overload, over heat, high Voltage, output Dc, Over current fuse protections with the soft start",
-          "value": ""
-        },
-        {
-          "label": "Separate fuse boards inside to protect input and output supplies from damage",
-          "value": ""
-        },
-        {
-          "label": "Automatic temperature Sensors inside which regulates the Fan speed reducing noise",
-          "value": ""
-        },
-        {
-          "label": "PURE CLASS AB TECHNOLOGY for higher output and efficiency and ideal for Mid and High Frequency Response",
-          "value": ""
-        },
-        {
-          "label": "The unique TITR Circuit design loaded with 2 special Variable speed Coil Fans with High density Radiator Design Used in Aviation helps amplifiers stay cool and Stable for Long term usage",
-          "value": ""
-        },
-        {
-          "label": "New and Unique SMT circuit design to improve the Long Duration Operations without any issues.",
-          "value": ""
-        },
-        {
-          "label": "  Eco Friendly BIS approved Power supply for Lowest Power Consumption and Highest Output Power",
-          "value": ""
-        },
-        {
-          "label": "4 step Output power Circuit which works Perfect even at lower Voltage without any Issue",
-          "value": ""
-        },
-        {
-          "label": "Tunnel state Cooling design for Heatsinks confirms force cooling inside with a special Audio Cutout Feature in each channel which Shuts down the audio in case of Wrong Wiring or short circuit and handle the same for as long as 30 Min. and Automatic Operations once all ok in Realtime without Reseating the settings",
-          "value": ""
-        },
-        {
-          "label": "Separate Volumes for channels with power, Input, Clip and Protect Led on front Panel",
-          "value": ""
-        },
-        {
-          "label": "Inbuilt low pass filter with 120hz Extended Low Frequency Response for Extremely Clear Subs",
-          "value": ""
-        },
-        {
-          "label": "Inbuilt Limiter function which Protect the amplifier from Delivering Over Voltage output",
-          "value": ""
-        },
-        {
-          "label": "Balance XLR input / output and Speakon / wire terminals Output Connectors",
-          "value": ""
-        },
-        {
-          "label": "Multiple operation modes and Sensitivity Selector switches backside",
-          "value": ""
-        },
-        {
-          "label": "2 U design with 19” rack mounting",
-          "value": ""
-        },
-        {
-          "label": "3 YEARS LIMITED WARRANTY PROGRAM",
-          "value": ""
-        }
-      ],
-      "specifications": [
-        {
-          "label": "8 Ω POWER OUTPUT *",
-          "value": "2 X 500 W"
-        },
-        {
-          "label": "4 Ω POWER OUTPUT *",
-          "value": "2 X 800 W"
-        },
-        {
-          "label": "2 Ω POWER OUTPUT *",
-          "value": "2 X 1000 W"
-        },
-        {
-          "label": "8 Ω POWER OUTPUT PEAK*",
-          "value": "2 X 650 W"
-        },
-        {
-          "label": "4 Ω POWER OUTPUT PEAK *",
-          "value": "2 X 1000 W"
-        },
-        {
-          "label": "TYPE",
-          "value": "AB"
-        },
-        {
-          "label": "FREQUENCY RESPONSE",
-          "value": "+/- 0.1DB 20HZ - 20KHZ"
-        },
-        {
-          "label": "THD",
-          "value": "<0.01 DB @ 8Ω 1 KHZ"
-        },
-        {
-          "label": "SN RATIO",
-          "value": "105 DB"
-        },
-        {
-          "label": "SLEW RATE",
-          "value": "60V / US"
-        },
-        {
-          "label": "Damping Factor",
-          "value": ">500"
-        },
-        {
-          "label": "Crosstalk",
-          "value": "<-70 DB"
-        },
-        {
-          "label": "TOTAL FANS",
-          "value": "4"
-        },
-        {
-          "label": "Input Impedance",
-          "value": "10K / 20K"
-        },
-        {
-          "label": "Input Sensitivity",
-          "value": "0.775V / 1.0V / 1.4V"
-        },
-        {
-          "label": "PEAK OUTPUT VOLTAGE",
-          "value": "69 V"
-        },
-        {
-          "label": "Working voltage",
-          "value": "190V - 263 V 50/60 HZ"
-        },
-        {
-          "label": "Net weight",
-          "value": "18 KG"
-        }
-      ],
-      "ideal_for": [
-        {
-          "label": "MID & HIGH FREQUENCY",
-          "value": "PROVIDES CRISP AND CLEAR OUTPUT"
-        },
-        {
-          "label": "PORTABLE AUDIO",
-          "value": "EASY TO TRANSPORT"
-        },
-        {
-          "label": "STAGE MONITORS",
-          "value": "REDUCES DISTORTION TO PREVENT FEEDBACK"
-        }
-      ],
-      "applications": [
-        {
-          "label": "LIVE SOUND",
-          "value": "MADE TO PERFORM IN EXTREME CONDITIONS"
-        },
-        {
-          "label": "ROAD SHOWS",
-          "value": "EXTREMELY ROBUST CONSTRUCTION"
-        },
-        {
-          "label": "PORTABLE AUDIO",
-          "value": "VERY LIGHT WEIGHT"
-        },
-        {
-          "label": "INSTALLATIONS",
-          "value": "4 SIDE MOUNTING MAKES IT PERFECT FOR YOUR RACKS"
-        },
-        {
-          "label": "CINEMA",
-          "value": "FLEXIBILITY TO CONFIGURE WITH ANY SYSTEM"
-        }
-      ],
-      "peak_power": [
-        {
-          "label": "8Ω",
-          "value": "2 X 650 W"
-        },
-        {
-          "label": "4Ω",
-          "value": "2 X 1000 W"
-        },
-        {
-          "label": "2Ω",
-          "value": "2 X 1250 W"
-        }
-      ]
-    }
+  "data": {
+    "title": "QX2D",
+    "folder_location": "/database/media/categories/amplifiers/hd/",
+    "images": ["HDQX2D.png"],
+    "features_top": [
+      {
+        "label": "AB",
+        "value": "CLASS"
+      },
+      {
+        "label": "NEXT-GEN",
+        "value": "TECHNOLOGY"
+      },
+      {
+        "label": "SMT",
+        "value": "CIRCUIT"
+      },
+      {
+        "label": "3 YEAR",
+        "value": "WARRANTY"
+      },
+      {
+        "label": "BIS",
+        "value": "CERTIFIED"
+      },
+      {
+        "label": "DIGITAL",
+        "value": "DISPLAY"
+      },
+      {
+        "label": "PRELOADED",
+        "value": "LIMITER"
+      }
+    ],
+    "features_bottom": [
+      {
+        "label": "Short circuit, overload, over heat, high Voltage, output Dc, Over current fuse protections with the soft start",
+        "value": ""
+      },
+      {
+        "label": "Separate fuse boards inside to protect input and output supplies from damage",
+        "value": ""
+      },
+      {
+        "label": "Automatic temperature Sensors inside which regulates the Fan speed reducing noise",
+        "value": ""
+      },
+      {
+        "label": "PURE CLASS AB TECHNOLOGY for higher output and efficiency and ideal for Mid and High Frequency Response",
+        "value": ""
+      },
+      {
+        "label": "The unique TITR Circuit design loaded with 2 special Variable speed Coil Fans with High density Radiator Design Used in Aviation helps amplifiers stay cool and Stable for Long term usage",
+        "value": ""
+      },
+      {
+        "label": "New and Unique SMT circuit design to improve the Long Duration Operations without any issues.",
+        "value": ""
+      },
+      {
+        "label": "  Eco Friendly BIS approved Power supply for Lowest Power Consumption and Highest Output Power",
+        "value": ""
+      },
+      {
+        "label": "4 step Output power Circuit which works Perfect even at lower Voltage without any Issue",
+        "value": ""
+      },
+      {
+        "label": "Tunnel state Cooling design for Heatsinks confirms force cooling inside with a special Audio Cutout Feature in each channel which Shuts down the audio in case of Wrong Wiring or short circuit and handle the same for as long as 30 Min. and Automatic Operations once all ok in Realtime without Reseating the settings",
+        "value": ""
+      },
+      {
+        "label": "Separate Volumes for channels with power, Input, Clip and Protect Led on front Panel",
+        "value": ""
+      },
+      {
+        "label": "Inbuilt low pass filter with 120hz Extended Low Frequency Response for Extremely Clear Subs",
+        "value": ""
+      },
+      {
+        "label": "Inbuilt Limiter function which Protect the amplifier from Delivering Over Voltage output",
+        "value": ""
+      },
+      {
+        "label": "Balance XLR input / output and Speakon / wire terminals Output Connectors",
+        "value": ""
+      },
+      {
+        "label": "Multiple operation modes and Sensitivity Selector switches backside",
+        "value": ""
+      },
+      {
+        "label": "2 U design with 19” rack mounting",
+        "value": ""
+      },
+      {
+        "label": "3 YEARS LIMITED WARRANTY PROGRAM",
+        "value": ""
+      }
+    ],
+    "specifications": [
+      {
+        "label": "8 Ω POWER OUTPUT *",
+        "value": "2 X 500 W"
+      },
+      {
+        "label": "4 Ω POWER OUTPUT *",
+        "value": "2 X 800 W"
+      },
+      {
+        "label": "2 Ω POWER OUTPUT *",
+        "value": "2 X 1000 W"
+      },
+      {
+        "label": "8 Ω POWER OUTPUT PEAK*",
+        "value": "2 X 650 W"
+      },
+      {
+        "label": "4 Ω POWER OUTPUT PEAK *",
+        "value": "2 X 1000 W"
+      },
+      {
+        "label": "2 Ω POWER OUTPUT PEAK *",
+        "value": "2 X 1250 W"
+      },
+      {
+        "label": "TYPE",
+        "value": "AB"
+      },
+      {
+        "label": "FREQUENCY RESPONSE",
+        "value": "+/- 0.1DB 20HZ - 20KHZ"
+      },
+      {
+        "label": "THD",
+        "value": "<0.01 DB @ 8Ω 1 KHZ"
+      },
+      {
+        "label": "SN RATIO",
+        "value": "105 DB"
+      },
+      {
+        "label": "SLEW RATE",
+        "value": "60V / US"
+      },
+      {
+        "label": "Damping Factor",
+        "value": ">500"
+      },
+      {
+        "label": "Crosstalk",
+        "value": "<-70 DB"
+      },
+      {
+        "label": "TOTAL FANS",
+        "value": "4"
+      },
+      {
+        "label": "Input Impedance",
+        "value": "10K / 20K"
+      },
+      {
+        "label": "Input Sensitivity",
+        "value": "0.775V / 1.0V / 1.4V"
+      },
+      {
+        "label": "PEAK OUTPUT VOLTAGE",
+        "value": "69 V"
+      },
+      {
+        "label": "Working voltage",
+        "value": "190V - 263 V 50/60 HZ"
+      },
+      {
+        "label": "Net weight",
+        "value": "18 KG"
+      }
+    ],
+    "ideal_for": [
+      {
+        "label": "MID & HIGH FREQUENCY",
+        "value": "PROVIDES CRISP AND CLEAR OUTPUT"
+      },
+      {
+        "label": "PORTABLE AUDIO",
+        "value": "EASY TO TRANSPORT"
+      },
+      {
+        "label": "STAGE MONITORS",
+        "value": "REDUCES DISTORTION TO PREVENT FEEDBACK"
+      }
+    ],
+    "applications": [
+      {
+        "label": "LIVE SOUND",
+        "value": "MADE TO PERFORM IN EXTREME CONDITIONS"
+      },
+      {
+        "label": "ROAD SHOWS",
+        "value": "EXTREMELY ROBUST CONSTRUCTION"
+      },
+      {
+        "label": "PORTABLE AUDIO",
+        "value": "VERY LIGHT WEIGHT"
+      },
+      {
+        "label": "INSTALLATIONS",
+        "value": "4 SIDE MOUNTING MAKES IT PERFECT FOR YOUR RACKS"
+      },
+      {
+        "label": "CINEMA",
+        "value": "FLEXIBILITY TO CONFIGURE WITH ANY SYSTEM"
+      }
+    ],
+    "peak_power": [
+      {
+        "label": "8Ω",
+        "value": "2 X 650 W"
+      },
+      {
+        "label": "4Ω",
+        "value": "2 X 1000 W"
+      },
+      {
+        "label": "2Ω",
+        "value": "2 X 1250 W"
+      }
+    ]
   }
-  
+}

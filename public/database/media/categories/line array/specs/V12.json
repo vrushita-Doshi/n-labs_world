@@ -33,8 +33,10 @@
       { "label": "CONNECTORS", "value": "NEUTRIK  SPEAKON " },
       { "label": "HF PROTECTION", "value": "NTC" },
       { "label": "HANDLES", "value": "2" },
-      { "label": "RECOMMENDED AMPLIFICATION", "value": "1 X2.5D FOR 12 TOPS" },
-      { "label": "", "value": "1 X5.5D FOR 6 - 8 TOPS" }
+      {
+        "label": "RECOMMENDED AMPLIFICATION",
+        "value": "1 X5.5D FOR 6 - 8 TOPS"
+      }
     ],
     "applications": [
       {
@@ -65,11 +67,11 @@
     "power_title": "POWER OUTPUT",
     "peak_power": [
       {
-        "label": "1000W RMS",
+        "label": "800W RMS",
         "value": "PASSIVE"
       },
       {
-        "label": "2000W PEAK",
+        "label": "1600W PEAK",
         "value": "PASSIVE"
       }
     ]

@@ -45,7 +45,6 @@
       { "label": "MAX ARRAY PER FRAME", "value": "4" },
       { "label": "WORKING TEMPERATURE", "value": "0°C TO 75° C" },
       { "label": "HANDLES", "value": "2" },
-      { "label": "RECOMMENDED AMPLIFICATION", "value": "1 X2.5D FOR 2 TOPS" },
       { "label": "RECOMMENDED AMPLIFICATION", "value": "1 X5.5D FOR 1 TOPS" }
     ],
     "applications": [

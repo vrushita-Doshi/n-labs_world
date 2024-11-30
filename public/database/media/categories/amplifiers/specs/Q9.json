@@ -7,7 +7,7 @@
       { "label": "D+", "value": "CLASS" },
       { "label": "2.4\" X 1.8\"", "value": "DISPLAY" },
       { "label": "PWM", "value": "CIRCUIT" },
-      { "label": ">1000", "value": "DAMPING" },
+      { "label": ">1000", "value": "DAMPING FACTOR" },
       { "label": "BIS", "value": "CERTIFIED" },
       { "label": "4", "value": "FANS" },
       { "label": "4", "value": "CHANNELS" }
@@ -36,16 +36,14 @@
       },
       { "label": "Balance XLR input and Speakon Output Connectors" },
       {
-        "label": "Three working modes: stereo, parallel and bridge can be selected"
+        "label": "Two working modes: stereo and parallel can be selected"
       }
     ],
     "specifications": [
       { "label": "8 Ω POWER OUTPUT *", "value": "4 X 700 W" },
       { "label": "4 Ω POWER OUTPUT *", "value": "4 X 1200 W " },
       { "label": "2 Ω POWER OUTPUT *", "value": "N/A" },
-      { "label": "8 Ω POWER OUTPUT PEAK*", "value": "N/A" },
-      { "label": "4 Ω POWER OUTPUT PEAK *", "value": "N/A" },
-      { "label": "CLASS", "value": "PWM" },
+      { "label": "CLASS", "value": "D+" },
       { "label": "8 Ω BRIDGE *", "value": "N / A" },
       { "label": "4 Ω BRIDGE *", "value": "N / A" },
       { "label": "FREQUENCY RESPONSE", "value": "+/- 0.1DB 20HZ - 20KHZ" },

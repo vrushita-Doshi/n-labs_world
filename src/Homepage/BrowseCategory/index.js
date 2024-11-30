@@ -8,7 +8,6 @@ import img6 from "./images/U1V2.png";
 import img7 from "./images/DJ56.png";
 import img8 from "./images/XP48.png";
 
-
 function BrowseCategory() {
   return (
     <div id="product-category" className="main-margin2">
@@ -28,7 +27,7 @@ function BrowseCategory() {
             <img src={img2} alt={"amplifiers"} />
             <h4>Amplifiers</h4>
           </div>
-           
+
           {/* <div onClick={() => (window.location = "/products/cabinets")}>
            <img src={img1} alt={"speakers and cabinets"} />
              <h4>

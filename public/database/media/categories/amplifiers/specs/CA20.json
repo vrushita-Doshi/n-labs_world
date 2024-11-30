@@ -67,8 +67,6 @@
       { "label": "8 Ω POWER OUTPUT *", "value": "2 X 1300 W" },
       { "label": "4 Ω POWER OUTPUT *", "value": "2 X 2500 W " },
       { "label": "2 Ω POWER OUTPUT *", "value": "2 X 2900 W" },
-      { "label": "8 Ω POWER OUTPUT PEAK*", "value": "N / A" },
-      { "label": "4 Ω POWER OUTPUT PEAK *", "value": "N / A" },
       { "label": "CLASS", "value": "H STAGE 3" },
       { "label": "8 Ω BRIDGE *", "value": "4500 W" },
       { "label": "4 Ω BRIDGE *", "value": "6500 W" },

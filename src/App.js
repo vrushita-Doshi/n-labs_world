@@ -37,7 +37,10 @@ function App() {
             <Route path="/support" element={<Support />} />
             <Route path="/press" element={<Press />} />
             <Route exact path="/oem" element={<Oem />} />
-            <Route path="/products/:category/:modalNo" element={<Specifications />} />
+            <Route
+              path="/products/:category/:modalNo"
+              element={<Specifications />}
+            />
             <Route path="/products/:category" element={<Category />} />
             <Route path="/products" element={<Products />} />
             <Route path="/" element={<Home />} />

@@ -65,7 +65,7 @@ function AppLayout({ children = <></> }) {
 //                 strokeWidth: 3,
 //                 strokeDasharray: "none",
 //                 strokeLinecap: "butt",
-//                 strokeDashoffset: 0, 
+//                 strokeDashoffset: 0,
 //                 strokeLinejoin: "miter",
 //                 strokeMiterlimit: 10,
 //                 fillRule: "nonzero",

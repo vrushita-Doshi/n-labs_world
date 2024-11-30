@@ -28,7 +28,7 @@ function KnowUs() {
       </Helmet>
       <div style={{ position: "relative" }}>
         <img alt={"about us"} src={imgAboutUs} className="banner" />
-             {/** <h1 className="heading"></h1> IF NEED HEADING RIGHT HERE */}
+        {/** <h1 className="heading"></h1> IF NEED HEADING RIGHT HERE */}
       </div>
 
       <div className="container main-margin">

@@ -37,11 +37,7 @@ function Header({ isVariant = false, activeIndex = 0 }) {
           <MobileMenu active={activeIndex} menu={links} />
         </div>
       </div>
-      <a
-        className="whatme"
-        href="https://wa.me/+919409767676"
-        target="__blank"
-      >
+      <a className="whatme" href="https://wa.me/+919409767676" target="__blank">
         <SvgWhatsApp />
       </a>
     </>

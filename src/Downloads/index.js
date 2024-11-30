@@ -10,20 +10,18 @@ function DownloadsPage() {
   const [downloadList, setDownloadList] = useState(null);
 
   useEffect(() => {
-   
-
-  const getDataFromApi = async () => {
-    let res = await fetch("/database/downloads.json", {
-      method: "GET",
-    });
-    let data = await res.json();
-    setDownloadList(data["data"]);
-    setLoading(false);
-    setVariant(true);
-    setActiveIndex(2);
-  };
-  getDataFromApi();
-}, [setLoading, setVariant, setActiveIndex]);
+    const getDataFromApi = async () => {
+      let res = await fetch("/database/downloads.json", {
+        method: "GET",
+      });
+      let data = await res.json();
+      setDownloadList(data["data"]);
+      setLoading(false);
+      setVariant(true);
+      setActiveIndex(2);
+    };
+    getDataFromApi();
+  }, [setLoading, setVariant, setActiveIndex]);
   if (downloadList == null) return null;
 
   return (
@@ -41,7 +39,7 @@ function DownloadsPage() {
       </Helmet>
       <div style={{ position: "relative" }}>
         <img alt={"downloads"} className="banner" src={imgDownloads} />
-      {/** <h1 className="heading"></h1> IF NEED HEADING RIGHT HERE */}
+        {/** <h1 className="heading"></h1> IF NEED HEADING RIGHT HERE */}
       </div>
 
       <div className="container main-margin2">

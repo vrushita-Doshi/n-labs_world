@@ -19,38 +19,36 @@ function CategoryPage() {
   const [selectedFilter, setSelectedFilter] = useState("All");
 
   useEffect(() => {
-   
+    const getDataFromApi = async () => {
+      setActiveIndex(1);
+      setVariant(false);
+      let api = "/database/category.json";
+      let res = await fetch(api, { method: "GET" });
+      let data = await res.json();
+      let Categories = data["Categories"];
 
-  const getDataFromApi = async () => {
-    setActiveIndex(1);
-    setVariant(false);
-    let api = "/database/category.json";
-    let res = await fetch(api, { method: "GET" });
-    let data = await res.json();
-    let Categories = data["Categories"];
+      Categories.forEach((item) => {
+        let label = String(item["category_name"]).toLowerCase();
+        let condition = String(category).replaceAll("+", " ");
+        if (condition === label) {
+          let keywords = item.data.map(({ title }) => {
+            return title;
+          });
+          setFilters(["All", ...(item["filter"] || [])]);
+          setKeywords(keywords);
+          setCategoryList(item["data"]);
+          setCategoryPhrase(item["text"]);
+          let mf = item["media_folder"];
+          setMediaFolder(mf);
+          setBannerImage(mf + item["banner"]);
+        }
+      });
 
-    Categories.forEach((item) => {
-      let label = String(item["category_name"]).toLowerCase();
-      let condition = String(category).replaceAll("+", " ");
-      if (condition === label) {
-        let keywords = item.data.map(({ title }) => {
-          return title;
-        });
-        setFilters(["All", ...(item["filter"] || [])]);
-        setKeywords(keywords);
-        setCategoryList(item["data"]);
-        setCategoryPhrase(item["text"]);
-        let mf = item["media_folder"];
-        setMediaFolder(mf);
-        setBannerImage(mf + item["banner"]);
-      }
-    });
+      setLoading(false);
+    };
 
-    setLoading(false);
-  };
-
-  getDataFromApi();
-}, [setLoading, setActiveIndex, setVariant, category]);
+    getDataFromApi();
+  }, [setLoading, setActiveIndex, setVariant, category]);
 
   return (
     <div className="category_page">
@@ -119,7 +117,7 @@ function CategoryPage() {
                       <img alt={title} src={imgUrl} />
                     </div>
                     <div className={flag ? "order-1" : ""}>
-                      <h1 >{title}</h1>
+                      <h1>{title}</h1>
                       <h3 className="text-normal">{sub_title}</h3>
                       <div className="vspacer3" />
                       <button>Learn More</button>

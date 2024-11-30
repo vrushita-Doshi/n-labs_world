@@ -21,22 +21,22 @@ const Specifications = () => {
   });
 
   useEffect(() => {
-      const getDataFromApi = async () => {
-    setVariant(true);
-    setActiveIndex(1);
-    let url = `/database/media/categories/${category.replaceAll(
-      "+",
-      " "
-    )}/specs/${String(modalNo).toUpperCase().replaceAll("+", " ")}.json`;
-    let res = await fetch(url, { method: "GET" });
-    let data = await res.json();
-    let productData = data.data;
-    setProductData(data.data);
-    setFolderLocation(productData["folder_location"]);
-    setLoading(false);
-  };
+    const getDataFromApi = async () => {
+      setVariant(true);
+      setActiveIndex(1);
+      let url = `/database/media/categories/${category.replaceAll(
+        "+",
+        " "
+      )}/specs/${String(modalNo).toUpperCase().replaceAll("+", " ")}.json`;
+      let res = await fetch(url, { method: "GET" });
+      let data = await res.json();
+      let productData = data.data;
+      setProductData(data.data);
+      setFolderLocation(productData["folder_location"]);
+      setLoading(false);
+    };
 
-  getDataFromApi();
+    getDataFromApi();
   }, [category, modalNo, setVariant, setActiveIndex, setLoading]);
 
   let {
@@ -117,7 +117,11 @@ const Specifications = () => {
           <div className="slider" style={{ width: sliderWidth }}>
             {images && (
               <div>
-                <a href={folderLocation + images[0]} target="_blank" rel="noreferrer">
+                <a
+                  href={folderLocation + images[0]}
+                  target="_blank"
+                  rel="noreferrer"
+                >
                   <img
                     alt={"n-labs " + productData["title"]}
                     src={folderLocation + images[0]}

@@ -8,7 +8,7 @@
       { "label": "SUBDRIVE", "value": "TECHNOLOGY" },
       { "label": "3 YEAR", "value": "WARRANTY" },
       { "label": "21195 - 96", "value": "TRANSISTORS" },
-      { "label": ">2000", "value": "DAMPING" },
+      { "label": ">2000", "value": "DAMPING FACTOR" },
       { "label": "21\" SUBS", "value": "IDEAL FOR" },
       { "label": "100V 18000uF", "value": "12PCS CAPACITORS" }
     ],
@@ -63,7 +63,7 @@
       },
       { "label": "3 U design with 19” rack mounting" },
       {
-        "label": "* 1 + 1 year extended warranty for purchase after 14 jan 2024 till 31st dec 2024"
+        "label": "3 year warranty"
       }
     ],
     "specifications": [
@@ -119,7 +119,7 @@
       }
     ],
     "peak_power": [
-      { "label": "8 OHMS", "value": "2 X 2500 W" },
+      { "label": "8 OHMS", "value": "2 X 2150 W" },
       { "label": "4 OHMS", "value": "2 X 4800 W" }
     ]
   }

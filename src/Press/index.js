@@ -25,7 +25,7 @@ function Presss() {
   return (
     <div className="press-page">
       <Helmet>
-        <title>Press  | N-Labs</title>
+        <title>Press | N-Labs</title>
         <meta
           name="keywords"
           content="history, hemona, company, support, address, headquarter, ratan, tata, sub, main, branch, office, n labs, mobile, number"
@@ -37,8 +37,7 @@ function Presss() {
       </Helmet>
       <div style={{ position: "relative" }}>
         <img alt={"press"} src={about} className="banner" />
-            {/** <h1 className="heading"></h1> IF NEED HEADING RIGHT HERE */}
-
+        {/** <h1 className="heading"></h1> IF NEED HEADING RIGHT HERE */}
       </div>
 
       <div className="container main-margin">

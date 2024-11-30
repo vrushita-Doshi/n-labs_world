@@ -5,11 +5,10 @@ import img2 from "../../Media/slider/webp-psd/XT1601.png";
 import img3 from "../../Media/slider/webp-psd/QLA.jpg";
 import img5 from "../../Media/slider/webp-psd/5.webp";
 import img7 from "../../Media/slider/webp-psd/Ca30.png";
-import img9 from "../../Media/slider/webp-psd/QLA.jpg";
+import img9 from "../../Media/slider/webp-psd/QX7D.png";
 import img29 from "../../Media/slider/webp-psd/2921.png";
 import AOS from "aos";
 import "aos/dist/aos.css";
-
 
 function MySlideShow() {
   const [slideImages] = useState([
@@ -72,9 +71,14 @@ function MySlideShow() {
       <Slider {...sliderSettings} className="slider" easing="ease">
         {slideImages.map(({ url, title, redirect }, index) => {
           return (
-            <div key={index} className="slider-item" data-aos="zoom-out" >
+            <div key={index} className="slider-item" data-aos="zoom-out">
               <img src={url} alt={title} />
-              <div className="text" data-aos="zoom-in" data-aos-offset="0" data-aos-delay="300">
+              <div
+                className="text"
+                data-aos="zoom-in"
+                data-aos-offset="0"
+                data-aos-delay="300"
+              >
                 <h1 dangerouslySetInnerHTML={{ __html: title }}></h1>
                 <div className="vspacer4" />
                 <div className="align-center">
