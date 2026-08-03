@@ -8,7 +8,7 @@
       { "label": "8", "value": "OUTPUTS" },
       { "label": "PEQ ", "value": "ON ALL IN - OUTS" },
       { "label": "8 X 4 ", "value": "ROUTING PATTERN" },
-      { "label": "192 KHZ", "value": "AD / DA CONVERSION" },
+      { "label": "192 bit", "value": "AD / DA CONVERSION" },
       { "label": "96 KHZ", "value": "DIGITAL AUDIO" },
       { "label": "GRAPHIC", "value": "EQ ON INPUTS" }
     ],

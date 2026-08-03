@@ -1,0 +1,87 @@
+{
+  "data": {
+    "title": "QSF",
+    "folder_location": "/database/media/categories/cabinets/",
+    "images": ["HDQSF.png"],
+    "features_top": [
+      { "label": "138", "value": "DB SPL" },
+      { "label": "15\" NEO", "value": "DRIVER" },
+      { "label": "D", "value": "CLASS" },
+      { "label": "3\" HF ", "value": "TITANIUM DIAPHRAGM" },
+      { "label": "2400W RMS", "value": "AMPLIFICATION" },
+      { "label": "Ai APC / iiR / FiR", "value": "ONBOARD" },
+      { "label": "48", "value": "PRESET BANK" }
+    ],
+     "features_bottom": [
+      {
+        "label": "DUAL 15\" Drivers with 3.5\" VC "
+      },
+      {
+        "label": " 3\" Titanium Diaphragm"
+      },
+      {
+        "label": "Class D Hybrid Amplifier"
+      },
+      {
+        "label": "Ai APC / iiR / FiR Advanced Control"
+      },
+      {
+        "label": "48 Preset Banks"
+      },
+      {
+        "label": "Automatic Temperature Adjustment with 5-Micro Forced Cooling"
+      },
+      {
+        "label": "Manual Input Signal Control with Indicators"
+      }
+    ],
+    "specifications": [
+      {
+        "label": "LMF DRIVER",
+        "value": "DUAL 15\" NEO DRIVER WITH 3.5\" VC"
+      },
+      {
+        "label": "HF DRIVER",
+        "value": "3\" TITANIUM DIAPHRAGM"
+      },
+      { "label": "SENSITIVITY @ 1W/1M", "value": "99 DB MF @ 1 M" },
+      { "label": "SPL PEAK  @ 1W/1M", "value": "138 DB" },
+      { "label": "FREQ RESPONSE -10DB", "value": "45 HZ TO 21 KHZ" },
+      { "label": "FREQ RESPONSE  +6 DB", "value": "80 HZ TO 19 KHZ" },
+      { "label": " CROSSOVER", "value": "48 dB/Octave" },
+      { "label": "AMPLIFIER TYPE", "value": "CLASS D HYBRID" },
+      { "label": "INPUT POWER ", "value": "90 - 263 VAC" },
+      { "label": "FINISH", "value": "SAND TEX SPLASHPROOF FINISH" },
+      { "label": "CONNECTORS", "value": "XLR IN / OUT" },
+      { "label": "DATA CONNECTOR", "value": "ALL IN ONE USB" },
+      { "label": "PRESET BANK ", "value": "48" },
+      { "label": "HF PROTECTION", "value": "YES" },
+      { "label": "WORKING TEMPERATURE", "value": "10°C TO 45° C" },
+      { "label": "HANDLES", "value": "2 WOODEN ENGRAVED" },
+      { "label": "VENUE", "value": "MINIMUM 10 X 6 METERS" },
+      { "label": "CABINET", "value": "RUSSIAN BIRCH PLYWOOD "},
+      { "label": "Net Weight", "value": "60 KG"}
+   ],
+    "applications": [
+       {
+        "label": "DJ SYSTEM",
+        "value": "CRYSTAL CLEAR MIDS & HIGHS FOR YOUR MUSIC"
+      },
+      { "label": "LIVE SOUND",
+        "value": "WORKHOUSE FOR EXTREME CONDITIONS" },
+      {
+        "label": "PORTABLE AUDIO",
+        "value": "EASY TO SET UP WITH USER FRIENDLY DESIGN"
+      },
+      {
+        "label": "INSTALLATIONS",
+        "value": "4-SIDE MOUNTING MAKES IT DEAL FOR RACK INSTALLATIONS"
+      }
+    ],
+    "power_title": "POWER OUTPUT",
+    "peak_power": [
+      { "label": "LF RMS", "value": "1600W" },
+      { "label": "HF RMS", "value": "160W" }
+    ]
+  }
+}

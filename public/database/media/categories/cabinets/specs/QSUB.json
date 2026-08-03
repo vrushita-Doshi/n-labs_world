@@ -1,0 +1,82 @@
+{
+  "data": {
+    "title": "QSUB",
+    "folder_location": "/database/media/categories/cabinets/",
+     "images": ["QSUB.png"],
+    "features_top": [
+      { "label": "125", "value": "DB SPL" },
+      { "label": "15\"", "value": " DRIVER" },
+       { "label": "CLASS D", "value": "ACTIVE AMPLIFIER" },
+        { "label": "4\"", "value": "VOICE COIL" },
+      { "label": "18 MM", "value": "RUSSIAN BIRCH PLYWOOD" },
+      { "label": "SANDTEX", "value": "COATING" },
+       { "label": "Ai APC / iiR / FiR", "value": "ONBOARD" },
+      { "label": "IP50", "value": "RATED" }
+    ],
+     "features_bottom": [
+      {
+        "label": "15\" Single Active Subwoofer with 4\" Voice coil"
+      },
+      {
+        "label": "Additional 2 Ch Speaker Out for Tops , stage Monitors & line arrays (Configurable with v12, I Serise, QSM ) upto 800w per Channels"
+      },
+      {
+        "label": "Eqs, Limiter, Delay & Thermal RMS control on both Input & outputs"
+      },
+      {
+        "label": "Loaded with Original Neutrik  powercons & Speakons"
+      },
+      {
+        "label": "Balanced Light  Weight Design with 18mm Russian Birch Plywood with SandTex with Powder Coating"
+      },
+      {
+        "label": "Forced Cooling with Temperature Control"
+      }
+    ],
+    "specifications": [
+      { "label": "DRIVERS", "value": "15\"" },
+      { "label": "VOICE COIL", "value": "4\" COPPER" },
+      { "label": "SENSITIVITY @1W/1M", "value": "98 dB LF @ 1M" },
+      { "label": "SPL PEAK @1W/1M", "value": "125 dB" },
+      { "label": "FREQUENCY RESPONSE", "value": "30 Hz - 180 Hz" },
+      { "label": "SUB AMP POWER", "value": "1200W" },
+      { "label": "FINISH", "value": "SAND TEX SPLASHPROOF FINISH" },
+      { "label": "GLL SUPPORT", "value": "YES" },
+      { "label": "CONNECTORS", "value": "NL4" },
+      { "label": "RIGGING POINTS", "value": "YES" },
+      { "label": "BRACKET POINTS", "value": "4" },
+      { "label": "WORKING TEMPERATURE:", "value": "10°C TO 45°C" },
+      { "label": "CABINET", "value": "18mm RUSSIAN BIRCH PLYWOOD" },
+      { "label": "ONBOARD", "value": "DSP, FiR, IIR, Ai APC" },
+      { "label": "INPUT POWER ", "value": "90 - 263 VA - 900W" },
+      { "label": "COLOR ", "value": "BLACK / WHITE" },
+      { "label": "PRESET BANK ", "value": "5 + 5 Customized Presets" }
+    ],
+    "applications": [
+      {
+        "label": "LIVE SOUND",
+        "value": "IDEALLY SUITED FOR OPEN AIR CONCERTS"
+      },
+      {
+        "label": "DJ SYSTEM",
+        "value": "CRYSTAL CLEAR MIDS & HIGHS FOR YOUR MUSICS"
+      },
+
+      {
+        "label": "PORTABLE AUDIO",
+        "value": "EASY TO FLY AND CARRY, THANKS TO OUR OWN MADE RIGGING"
+      },
+      {
+        "label": "INSTALLATIONS",
+        "value": "FAIL SAFE HARD DESIGNED FOR USER SAFETY"
+      }
+    ],
+    "power_title": "POWER OUTPUT",
+    "peak_power": [
+      {
+        "label": "RMS",
+        "value": "2 X 800W"
+      }
+    ]
+  }
+}

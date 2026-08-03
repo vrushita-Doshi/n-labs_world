@@ -3,6 +3,7 @@ import { lazy, useContext, useEffect } from "react";
 import { DataContext } from "../AppLayout";
 
 const WhyNLabs = lazy(() => import("./WhyNLabs"));
+const Detail = lazy(() => import("./Detail"));
 const MySlideShow = lazy(() => import("./SlideShow"));
 const EnjoySound = lazy(() => import("./EnjoySound"));
 const LatestProduct = lazy(() => import("./LatestProduct"));
@@ -31,6 +32,7 @@ function Home() {
         />
       </Helmet>
       <MySlideShow />
+      <Detail />
       <WhyNLabs />
       <EnjoySound />
       <LatestProduct />

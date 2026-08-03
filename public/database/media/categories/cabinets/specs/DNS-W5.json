@@ -1,0 +1,80 @@
+{
+  "data": {
+    "title": "DNS-W5",
+    "folder_location": "/database/media/categories/cabinets/",
+    "images": ["W5.png"],
+    "features_top": [
+      { "label": "117", "value": "DB SPL" },
+      { "label": "5.25\"", "value": "NEO DRIVER" },
+      { "label": "2\"", "value": "COPPER VOICE COIL" },
+      { "label": "1.5\" HF ", "value": "TITANIUM DIAPHRAGM" },
+      { "label": "30W POE", "value": "POWER" },
+      { "label": "GLL", "value": "READY" },
+      { "label": "ABS", "value": "CABINET" },
+      { "label": "IP68", "value": "RATED" }
+    ],
+    "features_bottom": [
+      {
+        "label": "5.25\" DRIVER WITH 2\" COPPER VOICE COIL"
+      },
+      {
+        "label": "1.5\" HF DRIVER WITH 1\" THROAT SIZE"
+      },
+      {
+        "label": "ABS WALL MOUNT CABINET"
+      },
+      {
+        "label": "60 X 110 COVERAGE PATTERN"
+      },
+      {
+        "label": "ARP / TCP-IP / UDP / ICMP / IGMP @ 1G"
+      },
+      {
+        "label": "30W POE - CAT5 / CAT6 / CAT6A - IEEE802.AT / AF"
+      },
+      {
+        "label": "BLACK / WHITE / BLUE FINISH"
+      },
+      {
+        "label": "RANGE 10 - 25 METERS"
+      }
+    ],
+    "specifications": [
+      { "label": "COMPONENTS LF", "value": "5.25\" DRIVER WITH 2\" VC" },
+      { "label": "COMPONENTS HF", "value": "1.5\" HF DRIVER" },
+      { "label": "RMS POWER", "value": "30W POE" },
+      { "label": "WARRANTY", "value": "7 YEARS" },
+      { "label": "SPL PEAK", "value": "117 DB" },
+      { "label": "FREQ RESPONSE", "value": "50 HZ TO 20 KHZ" },
+      { "label": "FINISH", "value": "BLACK / WHITE / BLUE" },
+      { "label": "COVERAGE", "value": "60 X 110" },
+      { "label": "CONNECTORS", "value": "CAT5 / CAT6 / CAT6A" },
+      { "label": "PROTOCOL", "value": "ARP / TCP-IP / UDP / ICMP / IGMP @ 1G" }
+    ],
+    "applications": [
+      {
+        "label": "INSTALLATIONS",
+        "value": "IDEALLY SUITED FOR WALL MOUNT APPLICATIONS"
+      },
+      {
+        "label": "NETWORK AUDIO",
+        "value": "SUPPORTED THROUGH POE CONNECTIVITY"
+      },
+      {
+        "label": "OUTDOOR",
+        "value": "IP68 RATED FOR WEATHER PROTECTION"
+      },
+      {
+        "label": "IMMERSIVE AUDIO",
+        "value": "SUPPORTED"
+      }
+    ],
+    "power_title": "POWER OUTPUT",
+    "peak_power": [
+      {
+        "label": "RMS",
+        "value": "30 W"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "data": {
+    "title": "QSM-12",
+    "folder_location": "/database/media/categories/cabinets/",
+    "images": ["HDQSM12.png"],
+    "features_top": [
+
+      { "label": "134", "value": "DB SPL" },
+      { "label": "12\" NEO COAX", "value": "DRIVER" },
+      { "label": "800W @ 8Ω", "value": "RMS" },
+      { "label": "3\" HF ", "value": "TITANIUM DIAPHRAGM" },
+      { "label": "GLL", "value": "AVAILABLE" },
+      { "label": "STAGE", "value": "MONITOR" }
+    ],
+     "features_bottom": [
+
+      {
+        "label": "Single 12\" NEO CO-AXIAL Driver with 3.5\" VC"
+      },
+      {
+        "label": " 3\" Titanium Diaphragm"
+      },
+      {
+        "label": "XOVER POINT - 1.2 KHZ"
+      },
+      {
+        "label": "RECOMENDED AMPLIFIER - DNA54"
+      },
+      {
+        "label": "READY PRESET FOR XP48 / DNA / QX-D"
+      },
+      {
+        "label": "LINEAR WAVEGUIDE"
+      },
+      {
+        "label": "DUAL INPUT CONNECTORS"
+      },
+      {
+        "label": "POLE-MOUNT SOCKETS"
+      }
+    ],
+    "specifications": [
+      {
+        "label": "LF DRIVER",
+        "value": "SINGLE 12\" NEO COAXIAL DRIVER WITH 3\" VC"
+      },
+      {
+        "label": "HF DRIVER",
+        "value": "3\" TITANIUM DIAPHRAGM"
+      },
+      { "label": "SENSITIVITY @ 1W/1M", "value": "99 DB LF @ 1 M" },
+      { "label": "SENSITIVITY @ 1W/1M", "value": "108 DB HF @ 1 M" },
+      { "label": "SPL PEAK ", "value": "134 DB" },
+      { "label": "FREQ RESPONSE -10DB", "value": "38 HZ TO 21 KHZ" },
+      { "label": "FREQ RESPONSE  +6 DB", "value": "80 HZ TO 19 KHZ" },
+      { "label": " CROSSOVER", "value": "24 dB/Octave" },
+      { "label": "FINISH", "value": "SAND TEX SPLASHPROOF FINISH" },
+      { "label": "CONNECTORS", "value": "NL4" },
+      { "label": "POLE-MOUNT", "value": "YES" },
+      { "label": "HF PROTECTION", "value": "YES" },
+      { "label": "WORKING TEMPERATURE", "value": "10°C TO 45° C" },
+      { "label": "HANDLES", "value": "1 WOODEN ENGRAVED" },
+      { "label": "STAGE DIMENSIONS", "value": "MINIMUM 10 X 6 METERS" },
+      { "label": "CABINET", "value": "RUSSIAN BIRCH PLYWOOD "},  
+      { "label": "L X W X H", "value": "46 X 40 X 35" },
+      { "label": "NET WEIGHT", "value": "16 KG" }
+    ],
+    "applications": [
+       {
+        "label": "DJ SYSTEM",
+        "value": "CRYSTAL CLEAR MIDS & HIGHS FOR YOUR MUSICS"
+      },
+      { "label": "LIVE SOUND",
+       "value": " WORKHOUSE FOR EXTREME CONDITIONS "
+       },
+      {
+        "label": "PORTABLE AUDIO",
+        "value": "EASY TO SET UP WITH USER-FRIENDLY DESIGN"
+      },
+      {
+        "label": "INSTALLATIONS",
+        "value": "4-SIDE MOUNTING MAKES IT IDEAL FOR RACK INSTALLATIONS"
+      }
+    ],
+    "power_title": "POWER OUTPUT",
+    "peak_power": [
+      { "label": "LF RMS", "value": "700W" },
+      { "label": "HF RMS", "value": "110W" }
+    ]
+  }
+}

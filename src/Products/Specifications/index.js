@@ -18,6 +18,7 @@ const Specifications = () => {
     applications: [],
     specifications: [],
     features_bottom: [],
+    core_specs: [],
   });
 
   useEffect(() => {
@@ -48,6 +49,7 @@ const Specifications = () => {
     applications,
     specifications,
     features_bottom,
+    core_specs,
   } = productData;
 
   let specTableRow = "";
@@ -233,6 +235,31 @@ const Specifications = () => {
                     );
                   })}
               </ul>
+            </div>
+          </div>
+        </>
+      )}
+
+{core_specs && (
+    <>
+          <div className="vspacer4" />
+          <div className="vspacer4" />
+
+          <div className="ideal_for">
+            <h3>CORE SPECS</h3>
+            <div className="vspacer4" />
+            <div className="vspacer3" />
+
+            <div className="fixWithGrid col3">
+              {core_specs &&
+                core_specs.map(({ label, value }, index) => {
+                  return (
+                    <div key={"if_" + index}>
+                      <h4 className="info">{label}</h4>
+                      <p>{value}</p>
+                    </div>
+                  );
+                })}
             </div>
           </div>
         </>

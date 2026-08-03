@@ -1,63 +1,52 @@
+import React from "react";
 import "./style.scss";
-// import img1 from "./images/1.png";
-import img2 from "./images/QX7D.png";
-// import img3 from "./images/3.png";
-import img4 from "./images/QLA122.png";
-import img5 from "./images/N18XL.png";
-import img6 from "./images/U1V2.png";
-import img7 from "./images/DJ56.png";
-import img8 from "./images/XP48.png";
 
 function BrowseCategory() {
   return (
     <div id="product-category" className="main-margin2">
       <div className="browse_category_container">
-        <h2>BROWSE CATEGORIES</h2>
+        <h2>MADE IN INDIA</h2>
         <div className="vspacer1" />
         <h4 className="text-normal">
-          Our products satisfies Indian market needs
+          Innovation with International Reliability
         </h4>
 
-        <div className="hide-space">
-          <div className="vspacer4" />
-        </div>
+        {/* --- NEW LOGO CAROUSEL SECTION --- */}
+        <div className="client-carousel">
+          <h5 className="text-normal">Experience What’s Next — Only at the Upcoming N-Labs Event!</h5>
 
-        <div className="fixWithGrid col3">
-          <div onClick={() => (window.location = "/products/amplifiers")}>
-            <img src={img2} alt={"amplifiers"} />
-            <h4>Amplifiers</h4>
-          </div>
-
-          {/* <div onClick={() => (window.location = "/products/cabinets")}>
-           <img src={img1} alt={"speakers and cabinets"} />
-             <h4>
-              SPEAKER
-               <br />
-              CABINETS
-            </h4>
-            </div> */}
-
-          <div onClick={() => (window.location = "/products/line+array")}>
-            <img src={img4} alt={"line array"} />
-            <h4>LINE ARRAY</h4>
-          </div>
-
-          <div onClick={() => (window.location = "/products/speakers+and+hfs")}>
-            <img src={img5} alt={"speakers and high frequency drivers or hf"} />
-            <h4>TRANSDUCERS</h4>
-          </div>
-
-          <div onClick={() => (window.location = "/products/microphones")}>
-            <img src={img6} alt={"microphones"} />
-            <h4>MICROPHONES</h4>
-          </div>
-          <div onClick={() => (window.location = "/products/processors")}>
-            <img src={img8} alt={"processors"} />
-            <h4>Processors </h4>
-          </div>
-          <div onClick={() => (window.location = "/products/mixers")}>
-            <img src={img7} alt={"mixers"} />
-            <h4>mixers </h4>
+          <div className="carousel-track">
+            {/* Replace image urls with real logos */}
+            <div className="logo-item">
+              <img src="/logos/a1.png" alt="brand" />
+            </div>
+            <div className="logo-item">
+              <img src="/logos/a5.png" alt="brand" />
+            </div>
+            <div className="logo-item">
+              <img src="/logos/a3.png" alt="brand" />
+            </div>
+            <div className="logo-item">
+              <img src="/logos/a4.png" alt="brand" />
+            </div>
+            <div className="logo-item">
+              <img src="/logos/a2.png" alt="brand" />
+            </div>
+            <div className="logo-item">
+              <img src="/logos/a6.png" alt="brand" />
+            </div>
+            <div className="logo-item">
+              <img src="/logos/a7.png" alt="brand" />
+            </div>
+            <div className="logo-item">
+              <img src="/logos/a8.png" alt="brand" />
+            </div>
+            <div className="logo-item">
+              <img src="/logos/a4.png" alt="brand" />
+            </div>
+            <div className="logo-item">
+              <img src="/logos/a2.png" alt="brand" />
+            </div>
           </div>
         </div>
       </div>
@@ -66,3 +55,4 @@ function BrowseCategory() {
 }
 
 export default BrowseCategory;
+

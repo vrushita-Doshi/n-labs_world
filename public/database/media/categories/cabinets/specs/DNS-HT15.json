@@ -1,0 +1,79 @@
+{
+  "data": {
+    "title": "DNS-HT15",
+    "folder_location": "/database/media/categories/cabinets/",
+    "images": ["HT15.png"],
+    "features_top": [
+      { "label": "119", "value": "DB SPL" },
+      { "label": "HORN", "value": "TYPE" },
+      { "label": "1.5\" HF ", "value": "TITANIUM DIAPHRAGM" },
+      { "label": "30W POE", "value": "POWER" },
+      { "label": "GLL", "value": "READY" },
+      { "label": "ABS", "value": "CABINET" },
+      { "label": "IP68", "value": "RATED" }
+    ],
+    "features_bottom": [
+      {
+        "label": "HORN TYPE SPEAKER"
+      },
+      {
+        "label": "1.5\" HF DRIVER WITH 1\" THROAT SIZE"
+      },
+      {
+        "label": "ABS CABINET"
+      },
+      {
+        "label": "130 X 45 COVERAGE PATTERN"
+      },
+      {
+        "label": "ARP / TCP-IP / UDP / ICMP / IGMP @ 1G"
+      },
+      {
+        "label": "30W POE - CAT5 / CAT6 / CAT6A - IEEE802.AT / AF"
+      },
+      {
+        "label": "BLACK / WHITE / BLUE FINISH"
+      },
+      {
+        "label": "RANGE 20 - 45 METERS"
+      }
+    ],
+    "specifications": [
+
+      { "label": "COMPONENTS HF", "value": "1.5\" HF DRIVER" },
+      { "label": "RMS POWER", "value": "30W POE" },
+      { "label": "SPL PEAK", "value": "119 DB" },
+       { "label": "WARRANTY", "value": "7 YEARS" },
+      { "label": "FREQ RESPONSE", "value": "400 HZ TO 16 KHZ" },
+      { "label": "FINISH", "value": "BLACK / WHITE / BLUE" },
+      { "label": "COVERAGE", "value": "130 X 45" },
+      { "label": "CONNECTORS", "value": "CAT5 / CAT6 / CAT6A" },
+      { "label": "PROTOCOL", "value": "ARP / TCP-IP / UDP / ICMP / IGMP @ 1G" }
+    ],
+    "applications": [
+      {
+        "label": "PAGING",
+        "value": "IDEALLY SUITED FOR LONG RANGE VOICE APPLICATIONS"
+      },
+      {
+        "label": "NETWORK AUDIO",
+        "value": "SUPPORTED THROUGH POE CONNECTIVITY"
+      },
+      {
+        "label": "OUTDOOR",
+        "value": "IP68 RATED FOR WEATHER PROTECTION"
+      },
+      {
+        "label": "IMMERSIVE AUDIO",
+        "value": "SUPPORTED"
+      }
+    ],
+    "power_title": "POWER OUTPUT",
+    "peak_power": [
+      {
+        "label": "RMS",
+        "value": "30 W"
+      }
+    ]
+  }
+}

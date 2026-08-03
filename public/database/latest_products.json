@@ -1,28 +1,34 @@
 {
   "data": [
     {
-      "banner": "/database/media/categories/amplifiers/QX7D.png",
-      "title": "QX7D",
-      "subtitle": "7000 WATT LIMITING AMPLIFIER",
-      "link": "/products/amplifiers/QX7D"
+      "banner": "/database/media/categories/amplifiers/DNA54.png",
+      "title": "DNA54",
+      "subtitle": "5400 WATT NETWORK AMPLIFIER",
+      "link": "/products/amplifiers/dna54"
     },
     {
-      "banner": "/database/media/categories/speakers and hfs/N18XL.png",
-      "title": "N18XL",
-      "subtitle": "1800 WATT SPEAKER",
-      "link": "/products/speakers+and+hfs/N18XL"
+      "banner": "/database/media/categories/cabinets/BB15A.jpg",
+      "title": "BB15A",
+      "subtitle": "DUAL 15\" SUBWOOFER",
+      "link": "/products/cabinets/bb15a"
     },
     {
-      "banner": "/database/media/categories/line array/QLA122.png",
+      "banner": "/database/media/categories/cabinets/QLA122.png",
       "title": "QLA122",
-      "subtitle": "1400 WATT LINE ARRAY",
-      "link": "/products/line+array/qla122"
+      "subtitle": "1400 WATT ACTIVE LINE ARRAY",
+      "link": "/products/cabinets/qla122"
     },
-    {
-      "banner": "/database/media/categories/microphones/U1V2.png",
-      "title": "U1 v2",
-      "subtitle": "UHF MICROPHONE",
-      "link": "/products/processors/U1 v2"
+      {
+      "banner": "/database/media/categories/cabinets/HDQSM12.png",
+      "title": "QSM12",
+      "subtitle": "SINGLE 12\" STAGE MONITOR",
+      "link": "/products/cabinets/qsm12"
+    },
+     {
+      "banner": "/database/media/categories/cabinets/i8.JPG",
+      "title": "I8",
+      "subtitle": "450 WATT COAXIAL CABINET",
+      "link": "/products/cabinets/i8"
     }
   ]
 }

@@ -1,0 +1,79 @@
+{
+  "data": {
+    "title": "BB15",
+    "folder_location": "/database/media/categories/cabinets/",
+    "images": ["BB15.JPG"],
+    "features_top": [
+      { "label": "129", "value": "DB SPL" },
+      { "label": "15\"", "value": " DRIVER" },
+       { "label": "1000W", "value": "RMS POWER" },
+        { "label": "4\"", "value": "VOICE COIL" },
+      { "label": "18 MM", "value": "RUSSIAN BIRCH PLYWOOD" },
+      { "label": "SANDTEX", "value": "COATING" },
+      { "label": "IP50", "value": "RATED" }
+    ],
+     "features_bottom": [
+      {
+        "label": "15\" Single Active Subwoofer with 4\" Voice coil"
+      },
+      {
+        "label": "Ready Presets for Dna-Series, QX-Series & XP48"
+      },
+      {
+        "label": "Freq. Response  overall - 30 - 180 Hz"
+      },
+      {
+        "label": "PoleMount Sockets For Top Cabinets"
+      },
+      {
+        "label": "Loaded with Original Neutrik  powercons & Speakons"
+      },
+      {
+        "label": "Balanced Light  Weight Design with 18mm Russian Birch Plywood with SandTex Coating"
+      },
+      {
+        "label": "All Wether & Splash proof"
+      },
+      {
+        "label": "1.2 mm Grill with Powder Coating"
+      }
+    ],
+    "specifications": [
+      { "label": "VOICE COIL", "value": "4\" COPPER" },
+      { "label": "SENSITIVITY @1W/1M", "value": "98 dB LF @ 1M" },
+      { "label": "SPL PEAK @1W/1M", "value": "129 dB" },
+      { "label": "FREQUENCY RESPONSE", "value": "30 Hz - 180 Hz" },
+       { "label": "INPUT POWER ", "value": "90 - 263 VAC" },
+      { "label": "FINISH", "value": "SAND TEX SPLASHPROOF FINISH" },
+      { "label": "CONNECTORS", "value": "NL4" },
+      { "label": "WORKING TEMPERATURE:", "value": "10°C TO 45°C" },
+      { "label": "CABINET", "value": "18mm RUSSIAN BIRCH PLYWOOD" }
+    ],
+    "applications": [
+      {
+        "label": "LIVE SOUND",
+        "value": "IDEALLY SUITED FOR OPEN AIR CONCERTS"
+      },
+      {
+        "label": "DJ SYSTEM",
+        "value": "CRYSTAL CLEAR MIDS & HIGHS FOR YOUR MUSICS"
+      },
+
+      {
+        "label": "PORTABLE AUDIO",
+        "value": "EASY TO FLY AND CARRY, THANKS TO OUR OWN MADE RIGGING"
+      },
+      {
+        "label": "INSTALLATIONS",
+        "value": "FAIL SAFE HARD DESIGNED FOR USER SAFETY"
+      }
+    ],
+    "power_title": "POWER OUTPUT",
+    "peak_power": [
+      {
+        "label": "RMS",
+        "value": "1000W"
+      }
+    ]
+  }
+}

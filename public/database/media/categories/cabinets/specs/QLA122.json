@@ -1,0 +1,96 @@
+{
+  "data": {
+    "title": "QLA122",
+    "folder_location": "/database/media/categories/cabinets/",
+    "images": ["QLA122.png"],
+    "features_top": [
+      { "label": "146.3*", "value": "DB SPL" },
+      { "label": "12\" NEO", "value": "LMF DRIVER" },
+      { "label": "CLASS D HYBRID", "value": "ACTIVE AMPLIFIER" },
+      { "label": "90-263 VAC", "value": "POWERSUPPLY" },
+      { "label": "3\" HF ", "value": "TITANIUM DIAPHRAGM" },
+      { "label": "Ai APC / iiR / FiR", "value": "ONBOARD" },
+    { "label": "GLL", "value": "AVAILABLE" }
+    ],
+    "features_bottom": [
+      {
+        "label": "Dual 12\" NEO Driver with 3\" IDC Cone"
+      },
+      {
+        "label": "3\" Titanium Diaphragm"
+      },
+      {
+        "label": "READY GLL FILES FOR VENUE SIMULATIONS"
+      },
+      {
+        "label": "Ai APC / iiR / FiR Advanced Control"
+      },
+      {
+        "label": "Class D Hybrid Amplifier"
+      },
+      {
+        "label": "48 Preset Banks"
+      },
+      {
+        "label": "AUTOMATICALLY ADJUSTS THE TEMPERATURE WITH 8 MM ANODISED THICK CONVACTION HEATSINKS & FORCED COOLING WITH SENSOR CONTROLS"
+      },
+      {
+        "label": "MANUAL INPUT SIGNAL CONTROL WITH INDICATIONS"
+      },
+      {
+        "label": "AL. HARDWARE WITH 30 & 28 MM PINS"
+      },
+      {
+        "label": "2 MM PERFORATED GRILL WITH 6 MM HEX HOLES"
+      }
+    ],
+    "specifications": [
+     { "label": "LMF DRIVER", "value": "DUAL 12\" NEO DRIVER WITH 3\" IDC CONE"},
+      { "label": "HF DRIVER", "value": "3\" TITANIUM DIAPHRAGM"},
+      { "label": "CABINET SENSITIVITY @ 1W/1M", "value": "136.9 DB @ 1 M" },
+      { "label": "SPL PEAK @ 1W/1M", "value": "146.3 DB" },
+      { "label": "FREQ RESPONSE -10DB", "value": "58 HZ TO 21 KHZ" },
+      { "label": "FREQ RESPONSE  +6 DB", "value": "110 HZ TO 19 KHZ" },
+      { "label": "XOVER POINT", "value": "PRESET 1800HZ / FULLY ADJUSTABLE" },
+      { "label": "AMPLIFIER TYPE", "value": "CLASS D HYBRID" },
+      { "label": "INPUT POWER ", "value": "90 - 263 VAC" },
+      { "label": "NET WEIGHT", "value": "120 KG PAIR WITH FLIGHT CASE" },
+      { "label": "FINISH", "value": "SAND TEX SPLASHPROOF FINISH" },
+      { "label": "FLY ANGLES", "value": "13" },
+      { "label": "DANTE /MILAN / AES 67", "value": "AVAILABLE AS AN OPTION"},
+      { "label": "CONNECTORS", "value": "XLR IN / OUT" },
+      { "label": "DATA CONNECTOR", "value": "ALL IN ONE USB" },
+      { "label": "HF PROTECTION", "value": "YES" },
+      { "label": "MAX ARRAY PER FRAME", "value": "18" },
+      { "label": "WORKING TEMPERATURE", "value": "10°C TO 45° C" },
+      { "label": "HANDLES", "value": "2 WOODEN ENGRAVED" },
+      { "label": "RECOMMENDED CONFIGURATION", "value": "4 + 4 TOPS MINIMUM" },
+      { "label": "RECOMMENDED VENUE", "value": "MINIMUM 34 METERS" },
+      { "label": "CABINET", "value": "RUSSIAN BIRCH PLYWOOD Bb//bb" },
+      { "label": "L X W X H", "value": "94 X 34 X 53" },
+      { "label": "NET WEIGHT", "value": "38 KG" }
+    ],
+    "applications": [
+      {
+        "label": "DJ SYSTEM",
+        "value": "CRYSTAL CLEAR MIDS & HIGHS FOR YOUR MUSICS"
+      },
+      { "label": "LIVE SOUND",
+       "value": " WORKHOUSE FOR EXTREME CONDITIONS "
+       },
+      {
+        "label": "PORTABLE AUDIO",
+        "value": "EASY TO FLY THANKS TO OUR OWN MADE RIGGING"
+      },
+      {
+        "label": "INSTALLATIONS",
+        "value": "3-SIDE MOUNTING MAKES IT IDEAL FOR RACK INSTALLATION"
+      }
+    ],
+    "power_title": "POWER OUTPUT",
+    "peak_power": [
+      { "label": "1200W", "value": "LMF RMS" },
+      { "label": "600W", "value": "HF RMS" }
+    ]
+  }
+}

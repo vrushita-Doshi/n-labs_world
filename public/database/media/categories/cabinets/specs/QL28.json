@@ -1,0 +1,90 @@
+{
+  "data": {
+    "title": "QL28",
+    "folder_location": "/database/media/categories/cabinets/",
+    "images": ["QL28F.png"],            
+    "features_top": [
+      { "label": "136", "value": "SPL DB" },
+      { "label": "DUAL 8\" LF", "value": "DRIVER" },
+      { "label": "810W", "value": "RMS" },
+      { "label": "1.8\" HF ", "value": "TITANIUM DIAPHRAGM" },
+      { "label": "GLL", "value": "AVAILABLE" }
+    ],
+    "features_bottom": [
+       {
+        "label": "DUAL 8\" NEO Driver with 2.5\" VC"
+      },
+      {
+        "label": "1.8\" Titanium Diaphragm"
+      },
+      {
+        "label": "XOVER POINT - 1.5KHZ"
+      },
+      {
+        "label": "RECOMMENDED AMPLIFIER - DNA54/ 72"
+      },
+      {
+        "label": "READY PRESET FOR XP48/ DNA / QX-D"
+      },
+      {
+        "label": "LINEAR WAVEGUIDE"
+      }
+    ],
+    "specifications": [
+      { "label": "LMF DRIVER", "value": "DUAL 8\"  DRIVERS WITH 2.5\" VC"},
+      { "label": "HF DRIVER", "value": "1.8\" TITANIUM DIAPHRAGM"},
+      { "label": "SENSITIVITY @ 1W/1M", "value": "99 DB LF@ 1 M" },
+      { "label": "SENSITIVITY @ 1W/1M", "value": "113 DB HF @ 1 M" },
+      { "label": "SPL PEAK @ 1W/1M", "value": "136 DB" },
+      { "label": "FREQ RESPONSE -10DB", "value": "38 HZ TO 21 KHZ" },
+      { "label": "FREQ RESPONSE  +6 DB", "value": "80 HZ TO 19 KHZ" },
+      { "label": "CROSSOVER", "value": "1.5KHZ @ 24 DB/OCTAVE" },
+      { "label": "FINISH", "value": "SAND TEX SPLASHPROOF FINISH" },
+      { "label": "CONNECTORS", "value": "NL4 / NL8" },
+      { "label": "HF PROTECTION", "value": "OPTIONAL" },
+      { "label": "WORKING TEMPERATURE", "value": "10°C TO 45° C" },
+      { "label": "HANDLES", "value": "2 WOODEN ENGRAVED" },
+      { "label": "RECOMMENDED VENUE", "value": "MINIMUM 10 X 6 METERS" },
+      { "label": "CABINET", "value": "RUSSIAN BIRCH PLYWOOD " },
+      { "label": "L X W X H",   "value": "60 X 36.5 X 26"},
+      { "label": "NET WEIGHT",   "value": "17 KG"}
+    ],
+   "ideal_for": [
+        {
+        "label": "DJ SYSTEM",
+        "value": "CRYSTAL CLEAR MIDS & HIGHS FOR YOUR MUSICS"
+      },
+      {
+        "label": "LIVE SOUND",
+        "value": "Workhorse for extreme conditions"
+      },
+      {
+        "label": "PORTABLE AUDIO",
+        "value": "Easy to set up with user-friendly design"
+      },
+      {
+        "label": "INSTALLATIONS",
+        "value": "3-side mounting makes it ideal for rack installations"
+      }
+      ],
+    "applications": [
+         {
+          "label": "PASSIVE DUAL",
+          "value": "PAIR OF PASSIVE LINE ARRAY"
+        },
+        {
+          "label": "PASSIVE",
+          "value": "AVAILABLE WITHOUT AMPLIFIER"
+        },
+        {
+          "label": "STANDARD VARIANT",
+          "value": "PASSIVE CABINET"
+        }
+        
+    ],
+    "power_title": "POWER OUTPUT",
+    "peak_power": [
+      { "label": "810W", "value": "LMF RMS" }
+    ]
+  }
+}

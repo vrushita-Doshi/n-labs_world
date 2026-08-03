@@ -1,6 +1,8 @@
 import "./style.scss";
-import imgProduct from "./qa-series.png";
-import svgRightArrow from "./right-arrow.svg";
+import "react-responsive-carousel/lib/styles/carousel.min.css";
+import { Carousel } from "react-responsive-carousel";
+import imgMain from "./DNA.png";
+import imgOverlay from "./QLA122.png";
 
 export default function EnjoySound() {
   return (
@@ -9,35 +11,26 @@ export default function EnjoySound() {
 
       <div className="enjoy_sound_container main-margin container">
         <div className="fixWithGrid col2">
-          <div>
+          <div className="order-2 text-content">
             <h3>ENJOY SOUND TO THE FULLEST</h3>
             <div className="vspacer2" />
             <p>
-              People love to be heard, whether they are speaking or playing
-              music. At a weekend party, or to celebrate a personal milestone,
-              festival time, weddings, corporate events, political rallies, or
-              sports events; whether you want to play music for all to swing it,
-              or just make announcements, deliver speeches, offer felicitations
-              or prayers, you need a superb and professional sound system with
-              wireless microphones, best.
+              People love to be heard, whether they are speaking or playing music.
+              From auditoriums and houses of worship to stadiums, corporate spaces,
+              and public venues, every installation demands clear, reliable, and
+              powerful sound that brings every moment to life.
             </p>
             <p style={{ fontWeight: "bold", fontSize: 18 }}>
-              All of our major amplifiers are proudly made in India and
-              registered with the Bureau of Indian Standards (BIS) under
-              R-72006394.
+              All of our major amplifiers are proudly designed and built in INDIA
+              for the global market, fulfilling international demands and complying
+              with global standards.
             </p>
-
             <div className="vspacer3" />
-            <a
-              target="_blank"
-              href="/database/media/pdf/Print Catlouge 2023.pdf"
-            >
-              DOWNLOAD CATALOGUE <img src={svgRightArrow} alt={"right arrow"} />
-            </a>
           </div>
 
-          <div className="align-right">
-            <img src={imgProduct} alt={"n-labs amplifiers"} />
+          <div className="image-showcase order-1">
+            <img src={imgMain} alt="Main Amplifier" className="main-img" />
+        
           </div>
         </div>
       </div>

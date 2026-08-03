@@ -1,7 +1,26 @@
+.image-showcase {
+  position: relative;
+  width: 100%;
+  margin-left: auto;
+  margin-right: 0;
+  margin-top: 30px;
+
+  .main-img {
+    width: 100%;
+    border-radius: 20px;
+    object-fit: contain;
+    display: block;
+  }
+
+    &:hover {
+      transform: translateY(-5px);
+    }
+  }
+
 .enjoy_sound_container{
 
-    // padding: 20px;
-    text-align: center !important;
+    
+    text-align: left !important;
 
     @media only screen and (max-width: 768px){
     
@@ -26,5 +45,24 @@
         font-size: 22px;
         margin-left: 10px;
     }
+
+      /* ✅ Mobile fix */
+  @media only screen and (max-width: 768px) {
+    text-align: center !important;
+
+    .image-showcase {
+      margin: 0 auto;
+      margin-bottom: 20px;
+    }
+
+    h3 {
+      line-height: 36px;
+    }
+
+    p {
+      text-align: left;
+    }
+  }
+
 
 }

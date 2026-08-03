@@ -1,0 +1,248 @@
+{
+    "data": {
+      "title": "DNA9",
+      "folder_location": "/database/media/categories/amplifiers/hd/",
+      "images": ["HDDNA9.png"],
+      "features_top": [
+        {
+          "label": "H+",
+          "value": "CLASS"
+        },
+        {
+          "label": "ADJUSTABLE",
+          "value": "LIMITER"
+        },
+        {
+          "label": "5 YEARS",
+          "value": "WARRANTY"
+        },
+        {
+          "label": "DIGITAL",
+          "value": "TOUCH SCREEN"
+        },
+        {
+          "label": "2 X 2",
+          "value": "CHANNELS"
+        },
+        {
+          "label": "1G TCP/IP",
+          "value": "NETWORK PORT"
+        },
+        {
+          "label": "DSP",
+          "value": "ON BOARD"
+        },
+        {
+          "label": "FLIGHT CASE",
+          "value": "FREE"
+        },
+        {
+          "label": "DANTE/ AES67",
+          "value": "SUPPORT"
+        }
+      ],
+      "features_bottom": [
+        {
+          "label": "Short circuit, overload, over heat, high Voltage, output Dc, Over current fuse protections with the soft start",
+          "value": ""
+        },
+        {
+          "label": "Separate fuse boards inside to protect input and output supplies from damage",
+          "value": ""
+        },
+        {
+          "label": "Automatic temperature Sensors inside which regulates the Fan speed reducing noise",
+          "value": ""
+        },
+        {
+          "label": "PURE CLASS H+ TECHNOLOGY for higher output and efficiency and ideal for Low Frequency Response",
+          "value": ""
+        },
+        {
+          "label": "The unique TITR Circuit design loaded with 4 special Variable speed Coil Fans with High density Radiator Design Used in Aviation helps amplifiers stay cool and Stable for Long term usage",
+          "value": ""
+        },
+        {
+          "label": "Highest Possible Damping Factor to Create Extended Low Straight Force Response",
+          "value": ""
+        },
+        {
+          "label": "New and Unique SMT circuit design to improve the Long Duration Operations without any issues.",
+          "value": ""
+        },
+        {
+          "label": "Digital Touch Screen Display",
+          "value": ""
+        },
+        {
+          "label": "4 step Output power Circuit which works Perfect even at lower Voltage without any Issue",
+          "value": ""
+        },
+        {
+          "label": "ON-BOARD AIR / iiR / FiR / Ai Apc",
+          "value": ""
+        },
+        {
+          "label": "Inbuilt switchable Limiter function which Protect the amplifier from Delivering Over Voltage output",
+          "value": ""
+        },
+        {
+          "label": "Balance XLR input / output and Speakon / wire terminals Output Connectors",
+          "value": ""
+        },
+        {
+          "label": "Multiple operation modes and Sensitivity Selector switches backside",
+          "value": ""
+        },
+        {
+          "label": "3 U design with 19” rack mounting",
+          "value": ""
+        }
+      ],
+      "specifications": [
+        {
+          "label": "8 Ω POWER OUTPUT *",
+          "value": "2 X 1800 W"
+        },
+        {
+          "label": "4 Ω POWER OUTPUT *",
+          "value": "2 X 3600 W"
+        },
+        {
+          "label": "2 Ω POWER OUTPUT *",
+          "value": "2 X 4000 W"
+        },
+        {
+          "label": "CLASS",
+          "value": "H+"
+        },
+        {
+          "label": "FREQUENCY RESPONSE",
+          "value": "+/- 0.1DB 20HZ - 20KHZ"
+        },
+        {
+          "label": "THD",
+          "value": "<0.01 DB @ 8Ω 1 KHZ"
+        },
+        {
+          "label": "SN RATIO",
+          "value": "109 DB"
+        },
+        {
+          "label": "SLEW RATE",
+          "value": "63V / US"
+        },
+        {
+          "label": "Damping Factor",
+          "value": ">5000"
+        },
+        {
+          "label": "Crosstalk",
+          "value": "<-70 DB"
+        },
+        {
+          "label": "NETWORK CATEGORY",
+          "value": "TCP-IP / USB / COM PORT WITH PRIMARY / SEC. & AUTO FAILOVER"
+        },
+        {
+          "label": "AUDIO OVER IP",
+          "value": "ON BOARD DANTE / MILAN AVB / AES67 / ANALOGUE with 2X2 INTERFACE"
+        },
+        {
+          "label": "PROCESSING",
+          "value": "192 BIT AD-DA with 96KHZ SR ON BOARD DSP WITH iiR / FiR / DYNAMIC EQ & RTA SUPPORT"
+        },
+        {
+          "label": "CONTROL UI",
+          "value": "LINUX BASED OEM CONTROL Ui WITH TOUCH SCREEN OF 400 X 250 PX with ENCODER"
+        },
+        {
+          "label": "LIMITER CATEGORY",
+          "value": "SENSOR CONTROLLED LIMITING RMS & PEAK - ADJUSTABLE / DC / SHORT-CIRCUIT / THERMAL"
+        },
+        {
+          "label": "TOTAL FANS",
+          "value": "4"
+        },
+        {
+          "label": "Input Impedance",
+          "value": "10K / 20K"
+        },
+        {
+          "label": "Input Sensitivity",
+          "value": "ADJUSTABLE"
+        },
+        {
+          "label": "PEAK OUTPUT VOLTAGE",
+          "value": "ADJUSTABLE"
+        },
+        {
+          "label": "Working voltage",
+          "value": "190V - 263 V 50/60 HZ"
+        }
+      ],
+       "core_specs": [
+        {
+          "label": "NETWORK CATEGORY",
+          "value": "TCP-IP / USB / COM WITH PRIMARY & SEC. WITH AUTO FAILOVER"
+        },
+        {
+          "label": "AUDIO OVER IP",
+          "value": "ON BOARD DANTE / MILAN AVB / AES67 / ANALOGUE with 2X2 & 4X4 INTERFACE"
+        },
+          {
+          "label": "PROCESSING",
+          "value": "96KHZ SAMPLING RATE / UP TO 192 BIT AD-DA ON BOARD DSP WITH iiR / FiR / DYNAMIC EQ & RTA FEATURE"
+       },
+        {
+          "label": "CONTROL UI",
+          "value": "LINUX BASED OEM CONTROL Ui WITH TOUCH SCREEN OF 400 X 250 PX with ENCODER"
+       },
+       {
+          "label": "LIMITER CATEGORY",
+          "value": "SENSOR CONTROLLED LIMITING RMS & PEAK - ADJUSTABLE / DC / SHORT-CIRCUIT / THERMAL"
+       }
+      ],
+
+      "ideal_for": [
+        {
+          "label": "SUBWOOFERS",
+          "value": "HUGE POWER OUTPUT GIVE EXCEPTIONALLY POWERFUL BASS"
+        },
+        {
+          "label": "IMMERSIVE AUDIO ",
+          "value": "SUPPORTED"
+        },
+        {
+          "label": "PREMIUM HIGHPOWER TRANSDUCERS",
+          "value": "LOWEST DISTORTION"
+        }
+      ],
+      "applications": [
+        {
+          "label": "PORTABLE AUDIO",
+          "value": "EASY TO TRANSPORT DUE TO LIGHT WEIGHT"
+        },
+        {
+          "label": "INSTALLATIONS",
+          "value": "4 SIDE MOUNTING MAKES IT IDEAL TO BE INSTALLED IN RACKS"
+        },
+        {
+          "label": "TOURING",
+          "value": "IDEAL FOR CONCERTS "
+        }
+      ],
+      "peak_power": [
+        {
+          "label": "8Ω",
+          "value": "2 X 1800W"
+        },
+        {
+          "label": "4Ω",
+          "value": "2 X 3600 W"
+        }
+        
+      ]
+    }
+  }
+  

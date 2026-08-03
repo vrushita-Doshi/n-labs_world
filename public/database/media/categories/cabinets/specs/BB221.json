@@ -1,0 +1,73 @@
+{
+  "data": {
+    "title": "BB221",
+    "folder_location": "/database/media/categories/cabinets/",
+    "images": ["BB218.png"],
+    "features_top": [
+      { "label": "149", "value": "DB SPL" },
+      { "label": "21\"", "value": " DRIVER" },
+      { "label": "5400 @ 4Ω", "value": "RMS" },
+        { "label": "6\"", "value": "VOICE COIL" },
+      { "label": "GLL", "value": "AVAILABLE" },
+      { "label": "SANDTEX", "value": "COATING" },
+      { "label": "DUAL SUB", "value": "ENCLOSURE" },
+      { "label": "IP50", "value": "RATED" }
+    ],
+     "features_bottom": [
+      {
+        "label": "DUAL 21\" Drivers"
+      },
+      {
+        "label": "6\" COPPER VOICE COIL"
+      },
+      {
+        "label": "READY PRESET FOR XP48 / DNA / QX-D"
+      },
+      {
+        "label": "DUAL INPUT CONNECTORS"
+      }
+    ],
+    "specifications": [
+      { "label": "VOICE COIL", "value": "6\" COPPER" },
+      { "label": "CABINET SENSITIVITY @1W/1M", "value": "113 dB LF @ 1M" },
+      { "label": "SPL PEAK @1W/1M", "value": "149 dB" },
+      { "label": "FREQUENCY RESPONSE -10DB", "value": "39 Hz - 210 Hz" },
+      { "label": "FREQUENCY RESPONSE +6 DB", "value": "42 Hz - 150 Hz" },
+      { "label": "FINISH", "value": "SAND TEX SPLASHPROOF FINISH" },
+      { "label": "CONNECTORS", "value": "NL4" },
+      { "label": "WORKING TEMPERATURE:", "value": "10°C TO 45°C" },
+      { "label": "HANDLES", "value": "6 WOODEN ENGRAVED" },
+      { "label": "CABINET", "value": "RUSSIAN BIRCH PLYWOOD" },
+      { "label": "L X W X H", "value": "123 X 81 X 61" },
+      { "label": "NET WEIGHT", "value": "125" }
+    ],
+    "applications": [
+       {
+        "label": "DJ SYSTEM",
+        "value": "CRYSTAL CLEAR MIDS & HIGHS FOR YOUR MUSICS"
+      },
+      { "label": "LIVE SOUND",
+       "value": " WORKHOUSE FOR EXTREME CONDITIONS "
+       },
+      {
+        "label": "PORTABLE AUDIO",
+        "value": "EASY TO SET UP WITH USER-FRIENDLY DESIGN "
+      },
+      {
+        "label": "INSTALLATIONS",
+        "value": "4-SIDE MOUNTING MAKES IT IDEAL FOR RACK INSTALLATION"
+      }
+    ],
+    "power_title": "POWER OUTPUT",
+    "peak_power": [
+      {
+        "label": "RMS / PGM POWER",
+        "value": "5400W / 10800W"
+      },
+      {
+        "label": "EACH LF RMS",
+        "value": "2700W"
+      }
+    ]
+  }
+}

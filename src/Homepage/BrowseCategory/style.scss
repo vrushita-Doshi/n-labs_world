@@ -1,3 +1,6 @@
+/* =========================================
+   MAIN CONTAINER
+========================================= */
 .browse_category_container {
   text-align: center;
 
@@ -9,20 +12,11 @@
 
   .title {
     font-size: 24px;
-    font-family: DM Sans;
+    font-family: DM Sans, sans-serif;
   }
 
   .col3 {
     text-transform: uppercase;
-
-    & > div:hover {
-      img {
-        opacity: 0.9;
-      }
-      h4 {
-        color: var(--color2);
-      }
-    }
 
     & > div {
       cursor: pointer;
@@ -34,14 +28,106 @@
       grid-template-rows: 300px 1fr;
 
       img {
-        transition: 500ms;
+        transition: 0.5s;
         margin: 0 auto;
       }
 
       h4 {
-        transition: 500ms;
+        transition: 0.5s;
         line-height: 30px;
       }
+
+      &:hover {
+        img {
+          opacity: 0.9;
+        }
+        h4 {
+          color: var(--color2);
+        }
+      }
     }
+  }
+}
+
+/* =========================================
+   AUTO SCROLL STRIP (IF USED)
+========================================= */
+.brand-strip {
+  width: 100%;
+  overflow: hidden;
+  padding: 10px 0;
+  margin-top: 20px;
+
+  .logo-track {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    animation: logo-scroll 22s linear infinite;
+    white-space: nowrap;
+
+    img {
+      width: 55px;
+      height: auto;
+      filter: grayscale(100%);
+      opacity: 0.7;
+      transition: 0.3s;
+      cursor: pointer;
+
+      &:hover {
+        filter: grayscale(0);
+        opacity: 1;
+        transform: scale(1.05);
+      }
+    }
+  }
+}
+
+@keyframes logo-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* =========================================
+   CLIENT CAROUSEL (NOW AUTO SCROLL)
+========================================= */
+.client-carousel {
+  margin-top: 30px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 80px;
+  width: max-content;
+  align-items: center;
+  animation: auto-scroll 30s linear infinite;
+}
+
+@keyframes auto-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* =========================================
+   LOGO ITEMS
+========================================= */
+.logo-item img {
+  width: 210px;
+  height: auto;
+  max-width: 100%;
+  image-rendering: crisp-edges;
+  filter: grayscale(100%);
+  opacity: 0.8;
+  transition: 0.3s;
+
+  &:hover {
+    filter: grayscale(0);
+    opacity: 1;
+    transform: scale(1.05);
   }
 }

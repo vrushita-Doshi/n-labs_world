@@ -1,20 +1,40 @@
 {
   "data": [
     {
-      "title": "catalogue 2023",
-      "url": "/database/media/pdf/Print Catlouge 2023.pdf"
+      "title": "Installation catalogue 2026",
+      "url": "/database/media/pdf/CABINET CATLOUGE 2026 V2.0 - FINAL.pdf"
     },
     {
-      "title": "SOFTWARE - X8D/X5.5D/X3.5D ",
-      "url": "/database/media/pdf/XD.zip"
+      "title": "Speaker Catalogue 2026",
+      "url": "/database/media/pdf/SPEAKER.pdf"
+    },
+     {
+      "title": "GLL FILES",
+      "url": "/database/media/pdf/GLL.zip"
+    },
+     {
+      "title": "EASE FOCUS",
+      "url": "/database/media/pdf/EASE_Focus_v3.1.260.zip"
     },
     {
       "title": "SOFTWARE - XP48 SOFTWARE  ",
       "url": "/database/media/pdf/EQLine.zip"
     },
+       {
+      "title": "PRESET FILTER FILES - I SERIES ",
+      "url": "/database/media/pdf/I SERIES FILTER FILES.zip"
+    },
     {
-      "title": "DSP QLA122",
-      "url": "/database/media/pdf/DSP.zip"
+      "title": "PRESET FILTER FiR / iiR - DNA SERIES ",
+      "url": "/database/media/pdf/I series FiR iiR DNA.zip"
+    },
+    {
+      "title": "PRESET FILTER QSM FiR / iiR ",
+      "url": "/database/media/pdf/QSM FiR iiR.zip"
+    },
+    {
+      "title": "DSP QLA / BB",
+      "url": "/database/media/pdf/QLA FINAL.zip"
     }
   ]
 }

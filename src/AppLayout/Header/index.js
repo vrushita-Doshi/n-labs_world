@@ -5,11 +5,22 @@ function Header({ isVariant = false, activeIndex = 0 }) {
     { title: "Home", url: "/" },
     { title: "Products", url: "/products" },
     { title: "Downloads", url: "/downloads" },
-    { title: "Support", url: "/support" },
     { title: "Know Us", url: "/about" },
     { title: "Press", url: "/press" },
     { title: "OEM", url: "/oem" },
   ];
+
+  // Function to handle tracking of the WhatsApp click
+  const trackWhatsAppClick = () => {
+    // For example, you can log the event to the console or integrate with Google Analytics
+    console.log('WhatsApp link clicked!');
+    
+    // Optionally, you could send the event to Google Analytics or another service:
+    // gtag('event', 'click', { 'event_category': 'social', 'event_label': 'WhatsApp' });
+
+    // Then, navigate to the WhatsApp link
+    window.open("https://wa.me/+919409767676", "_blank");
+  };
 
   return (
     <>
@@ -23,26 +34,35 @@ function Header({ isVariant = false, activeIndex = 0 }) {
         </div>
         <div className="fgrow"></div>
         <div className="menu">
-          {links.map((item, index) => {
-            return (
-              <a
-                key={"header_link_" + index}
-                href={item["url"]}
-                className={index === activeIndex ? "active" : ""}
-              >
-                {item["title"]}
-              </a>
-            );
-          })}
+      {links.map((item, index) => {
+  const isExternal = item.url.startsWith("http");
+  return (
+    <a
+      key={"header_link_" + index}
+      href={item.url}
+      className={index === activeIndex ? "active" : ""}
+      target={isExternal ? "_blank" : "_self"}
+      rel={isExternal ? "noreferrer" : undefined}
+    >
+      {item.title}
+    </a>
+  );
+})}
+        
           <MobileMenu active={activeIndex} menu={links} />
         </div>
       </div>
-      <a className="whatme" href="https://wa.me/+919409767676" target="__blank">
+      <a className="whatme"
+  href="https://wa.me/+919409767676"
+  target="_blank"
+  rel="noopener noreferrer"
+  onClick={() => { console.log("WhatsApp link clicked!"); }}>
         <SvgWhatsApp />
       </a>
     </>
   );
 }
+
 
 function MobileMenu(props) {
   let menu = props["menu"];

@@ -1,0 +1,92 @@
+{
+  "data": {
+    "title": "QLA54",
+    "folder_location": "/database/media/categories/cabinets/",
+    "images": ["QLA54.png"],
+    "features_top": [
+     { "label": "151*", "value": "DB SPL" },
+      { "label": "12\" NEO", "value": "LF DRIVER" },
+       { "label": "10\" NEO", "value": "SUPER MID" },
+      { "label": "CLASS D HYBRID", "value": "ACTIVE AMPLIFIER" },
+      { "label": "4800W RMS", "value": "AMPLIFICATION" },
+      { "label": "DUAL 3\" HF ", "value": "TITANIUM DIAPHRAGM" },
+      { "label": "Ai APC / iiR / FiR / TCP-IP", "value": "ONBOARD" },
+    { "label": "GLL", "value": "AVAILABLE" }
+    ],
+    "features_bottom": [
+      {
+        "label": "Dual 12\" NEO Driver with 4\" VC"
+      },
+      {
+        "label": "Dual 3\" Titanium Diaphragm"
+      },
+      {
+        "label": "READY GLL FILES FOR VENUE SIMULATIONS"
+      },
+      {
+        "label": "Class D Hybrid Amplifier"
+      },
+      {
+        "label": "Ai APC / iiR / FiR Onboard"
+      },
+      {
+        "label": "48 Preset Bank"
+      },
+      {
+        "label": "AUTOMATICALLY ADJUSTS THE TEMPERATURE WITH DUAL 5-MICRO FORCED COOLING"
+      },
+      {
+        "label": "MANUAL INPUT SIGNAL CONTROL WITH INDICATIONS"
+      }
+    ],
+    "specifications": [
+      { "label": "LF DRIVER",   "value": "DUAL 12\" NEO DRIVER WITH 4\" VC"},
+      { "label": "MF DRIVER",   "value": "10\" NEO COAX DRIVER"},
+      { "label": "HF DRIVER",   "value": "DUAL 3\" TITANIUM DIAPHRAGM"},
+      { "label": "CABINET SENSITIVITY @ 1W/1M", "value": "137 DB @ 1 M" },
+      { "label": "SPL PEAK @ 1W/1M", "value": "151* DB" },
+      { "label": "FREQ RESPONSE -10DB",   "value": "63 HZ TO 21 KHZ"},
+      { "label": "FREQ RESPONSE +6 DB",   "value": "90 HZ TO 20 KHZ"},
+      { "label": "AMPLIFIER TYPE",   "value": "CLASS D HYBRID"},
+      { "label": "INPUT POWER ",   "value": "220 - 263 VAC"},
+      { "label": "FINISH",   "value": "SAND TEX SPLASHPROOF FINISH"},
+      { "label": "FLY ANGLES",   "value": 13},
+       { "label": "DANTE /MILAN / AES 67", "value": "AVAILABLE AS AN OPTION"},
+      { "label": "CONNECTORS",   "value": "XLR IN / OUT"},
+      { "label": "DATA CONNECTOR",   "value": "USB / TCP-IP"},
+      { "label": "PRESET BANK",   "value": 48},
+      { "label": "HF PROTECTION",   "value": "YES"},
+      { "label": "MAX ARRAY PER FRAME",   "value": 24},
+      { "label": "WORKING TEMPERATURE",   "value": "5°C TO 45° C"},
+      { "label": "HANDLES",   "value": "2 WOODEN ENGRAVED"},
+      { "label": "RECOMMENDED CONFIGURATION",   "value": "6 + 6 TOPS MINIMUM"},
+      { "label": "VENUE",   "value": "MINIMUM 60 METERS"},
+      { "label": "CABINET",   "value": "RUSSIAN BIRCH PLYWOOD"},
+      { "label": "L X W X H",   "value": "118 X 46 X 37"},
+      { "label": "NET WEIGHT",   "value": "58 KG"}
+    ],
+    "applications": [
+      {
+        "label": "DJ SYSTEM",
+        "value": "CRYSTAL CLEAR MIDS & HIGHS FOR YOUR MUSIC"
+      },
+      { "label": "LIVE SOUND", "value": "Workhorse for extreme conditions" },
+      {
+        "label": "PORTABLE AUDIO",
+        "value": "EASY TO FLY THANKS TO OUR OWN MADE RIGGING"
+      },
+      {
+        "label": "INSTALLATIONS",
+        "value": " 4-side mounting makes it ideal for rack installations "
+      }
+    ],
+    "power_title": "POWER OUTPUT",
+    "peak_power": [
+      
+      { "label": "LF RMS", "value": "1200W" },
+       { "label": "MF RMS", "value": "800W" },
+         { "label": "HF RMS", "value": "660W" }
+
+    ]
+  }
+}

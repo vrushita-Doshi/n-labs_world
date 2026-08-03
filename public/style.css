@@ -25,6 +25,7 @@
 }
 
 html {
+   overflow-x: hidden;
   scroll-behavior: smooth;
 }
 
@@ -91,6 +92,7 @@ body {
   letter-spacing: 0.5px;
   font-size: var(--fsize6);
   font-family: DM Sans;
+  overflow-x: hidden; /* ADD THIS LINE */
 }
 
 .text-normal {
@@ -250,5 +252,6 @@ select {
 .svg-bg-logos {
   position: absolute;
   width: 900px;
+  max-width: 100vw; /* ADD THIS LINE */
   z-index: -1;
 }

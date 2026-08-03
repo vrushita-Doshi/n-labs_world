@@ -17,7 +17,7 @@ function LatestProduct() {
   };
 
   return (
-    <div className="latest_product_container main-margin ">
+    <div  className="latest_product_container main-margin ">
       <div className="container">
         <h2>LATEST PRODUCTS</h2>
 
@@ -26,7 +26,7 @@ function LatestProduct() {
 
           return (
             <div key={"latest_product_" + index}>
-              <div className="vspacer4" />
+              <div id="caategory" className="vspacer4" />
               <div className="fixWithGrid col2">
                 <div>
                   <img alt={title} src={banner} />

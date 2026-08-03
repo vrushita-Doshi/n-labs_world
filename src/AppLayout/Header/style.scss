@@ -44,25 +44,28 @@
 }
 
 .whatme {
-  right: 0;
-  bottom: 0;
-  z-index: 1;
-  cursor: pointer;
   position: fixed;
-  transition: 500ms;
-  padding-right: var(--spacing3);
-  padding-bottom: var(--spacing3);
-  background-color: transparent;
+  bottom: 24px;
+  right: 24px;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
 }
 
 .header {
   top: 0;
-  left: 50%;
+  left: 0;
+  right: 0; 
   z-index: 1;
   display: flex;
   position: absolute;
   align-items: center;
-  transform: translateX(-50%);
+  width: 100%;    
+  box-sizing: border-box;
+  padding: 0 40px;  
+
 
   @media only screen and (max-width: 931px) {
     padding: 0px 30px;

@@ -1,0 +1,89 @@
+{
+  "data": {
+    "title": "I82",
+    "folder_location": "/database/media/categories/cabinets/",
+    "images": ["i82.jpg"],
+    "features_top": [
+      { "label": "123", "value": "DB SPL" },
+      { "label": "8\"", "value": "NEO DRIVER" },
+      { "label": "2.5\"", "value": "COPPER VOICE COIL" }, 
+      { "label": "1.8\" HF ", "value": "TITANIUM DIAPHRAGM" },
+      { "label": "8Ω", "value": "IMPEDANCE" },
+      { "label": "GLL", "value": "READY" },
+      { "label": "SANDTEX", "value": "COATING" },
+      { "label": "IP50", "value": "RATED" }
+    ],
+         "features_bottom": [
+      {
+        "label": "DUAL 8\" Driver with 2.5\" Copper Voice Coil FOR SPEAKER"
+      },
+      {
+        "label": "DUAL 1.8\" Titanium Voice coil for HF"
+      },
+      {
+        "label": "RUSSIAN BIRCH PLYWOOD CABINET WITH SPLASH PROOF SANDTEX COATING"
+      },
+      {
+        "label": "2 PIN MOUNTING POINTS IN ALL 4 SIDES"
+      },
+      {
+        "label": "NEUTRIK SPEAKON CONNECTORS"
+      },
+       {
+        "label": "STAINLESS STEEL GRILL WITH HEX CUTTING & MATT BLACK FINISH"
+      },
+      {
+        "label": "SINGLE POLE STAND MOUNT PLUG"
+      },
+      {
+        "label": "COVERAGE RANGE 20 - 40 METERS"
+      }
+    ],
+    "specifications":
+    [
+      { "label": "COMPONENTS", "value": "DUAL 8\" DRIVER WITH 2.5\" VC" },
+      { "label": "COMPONENTS",  "value": "DUAL 1.8\" HF WITH TITANIUM DIAPHRAGM"   },
+      { "label": "RMS POWER", "value": "810 W" },
+      { "label": "IMPEDANCE", "value": "8Ω" },
+      { "label": "SPL PEAK ", "value": "123 DB" },
+      { "label": "FREQ RESPONSE", "value": "70 HZ TO 20 KHZ" },
+      { "label": "FINISH", "value": "SANDTEX COATING" },
+      { "label": "RIGGING POINT", "value": "3" },
+        { "label": "TYPE", "value": "2 WAY" },
+      { "label": "CONNECTORS", "value": "NEUTRIK  SPEAKON" }
+    ],
+    "applications": [
+      {
+        "label": "LIVE SOUND",
+        "value": "IDEALLY SUITED FOR OPEN AIR CONCERTS"
+      },
+      {
+        "label": "DJ SYSTEM",
+        "value": "CRYSTAL CLEAR MIDS & HIGHS FOR YOUR MUSICS"
+      },
+      {
+        "label": "ROAD SHOWS",
+        "value": "CAPACITY TO PERFORM IN EVERY VENUE "
+      },
+      {
+        "label": "PORTABLE AUDIO",
+        "value": "EASY TO FLY THANKS TO OUR OWN MADE RIGGING"
+      },
+      {
+        "label": "INSTALLATIONS",
+        "value": "FAIL SAFE HARD DESIGNED FOR USER SAFETY"
+      },
+      {
+           "label": "IMMERSIVE AUDIO ",
+          "value": "SUPPORTED"
+      }
+    ],
+    "power_title": "POWER OUTPUT",
+    "peak_power": [
+      {
+        "label": "RMS",
+        "value": "810 W"
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "data": {
+    "title": "P15A",
+    "folder_location": "/database/media/categories/cabinets/",
+     "images": ["P12.png"],
+    "features_top": [
+      { "label": "137", "value": "DB SPL" },
+      { "label": "15\" NEO LF", "value": " DRIVER" },
+       { "label": "CLASS D HYBRID", "value": "ACTIVE AMPLIFIER" },
+         { "label": "90 - 263 VAC", "value": "POWERSUPPLY" },
+        { "label": "3\" HF NEO", "value": "TITANIUM DIAPHRAGM" },
+       { "label": "Ai APC / iiR / FiR", "value": "ONBOARD" },
+      { "label": "DANTE / AES67", "value": "ONBOARD" }
+    ],
+     "features_bottom": [
+      {
+        "label": "Single 15\" NEO Driver with 3.5\" Voice coil"
+      },
+      {
+        "label": "3\" HF NEO Driver with Titanium Diaphragm"
+      },
+      {
+        "label": "Class D Hybrid Amplifier"
+      },
+      {
+        "label": "Ai APC / iiR / FiR Advanced control" 
+      },
+      {
+        "label": "48 Preset Banks" 
+      },
+      {
+        "label": "Automatic Temperature Adjustment with 5-Micro Forced Cooling"
+      },
+      {
+        "label": "Manual Input Signal Control with Indicators"
+      },
+      {
+        "label": "ONBOARD DANTE, AES67 & NETWORK SUPPORT"
+      },
+      {
+        "label": "2 MM PERFORATED GRILL WITH 6 MM HEX HOLES"
+      },
+      {
+        "label": "MULTIPLE RIGGING & MOUNTING OPTIONS"
+      }
+    ],
+    "specifications": [
+      { "label": "LMF DRIVERS", "value": "15\" NEO Drover with 3.5\" VC" },
+      { "label": "HF DRIVERS", "value": "3\" NEO Titanium Diaphragm" },
+      { "label": "SPL PEAK @1W/1M", "value": "137 dB" }, 
+      { "label": "FREQUENCY RESPONSE -10 DB", "value": "58 Hz - 21 KHz" },
+      { "label": "FREQUENCY RESPONSE +6 DB", "value": "70 Hz - 19 KHz" },
+      { "label": "XOVER POINT", "value": "PRESET 1500HZ / FULLY ADJUSTABLE" },
+      { "label": "AMPLIFIER TYPE", "value": "CLASS D Hybrid" },
+      { "label": "INPUT POWER ", "value": "90 - 263 VAC" },
+      { "label": "FINISH", "value": "SAND TEX SPLASHPROOF FINISH" },
+      { "label": "FLY ANGLES", "value": "ADJUSTABLE" },
+      { "label": "CONNECTORS", "value": "XLR IN / OUT / RJ45 IN / OUT" },
+      { "label": "DATA CONNECTOR", "value": "HYBRID USB / 1G NETWORK PORT" },
+      { "label": "PRESET BANK ", "value": "48" },
+      { "label": "HF PROTECTION ", "value": "YES" },
+      { "label": "WORKING TEMPERATURE:", "value": "10°C TO 45°C" },
+      { "label": "HANDLES", "value": "2 WOODEN ENGRAVED" },
+      { "label": "RECOMMENDED CONFIGURATION", "value": "2 + 2 TOPS" },
+      { "label": "VENUE ", "value": "MINIMUM 30 METERS" },
+      { "label": "CABINET", "value": "18MM RUSSIAN BIRCH PLYWOOD BB/BB" },
+      { "label": "DANTE / AES67", "value": "AVAILABLE BY DEFAULT" }
+    ],
+     "ideal_for": [
+        {
+        "label": "DJ SYSTEM & LIVE SOUND",
+        "value": "CRYSTAL CLEAR MIDS & HIGHS FOR YOUR MUSICS"
+      },
+      {
+        "label": "PORTABLE AUDIO",
+        "value": "Easy to set up with user-friendly design"
+      },
+      {
+        "label": "INSTALLATIONS",
+        "value": "3-side mounting makes it ideal for rack installations"
+      }
+      ],
+    "applications": [
+        {
+          "label": "ACTIVE DUAL",
+          "value": "PAIR OF ACTIVE & A PASSIVE CABINT"
+        },
+        {
+          "label": "PASSIVE",
+          "value": "AVAILABLE WITHOUT AMPLIFIRE"
+        },
+        {
+          "label": "STANDARD VARIANT",
+          "value": "ACTIVE CABINET"
+        }
+        
+    ],
+    "power_title": "POWER OUTPUT",
+    "peak_power": [
+      {
+        "label": "LMF RMS",
+        "value": "1000W"
+      },
+      {
+        "label": "HF RMS",
+        "value": "220W"
+      }
+    ]
+  }
+}

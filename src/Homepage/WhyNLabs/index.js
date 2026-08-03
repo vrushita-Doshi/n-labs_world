@@ -76,9 +76,10 @@ export default function WhyNLabs() {
 
         <div className="vspacer4" />
 
-        <button onClick={() => (window.location = "#product-category")}>
-          BROWSE PRODUCTS
-        </button>
+       <button onClick={() => (window.location = "https://www.n-labs.in/products")}>
+  BROWSE PRODUCTS
+</button>
+
       </div>
     </>
   );
